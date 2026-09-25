@@ -1,0 +1,160 @@
+{
+ "bench": "ws",
+ "source_run": "skillrl_ws_collect",
+ "requirements": [
+  "Do not repeatedly click the same option or button when the observation does not change.",
+  "Do not click Buy Now until all required options, such as color, size, fit, and flavor, have been selected exactly as specified.",
+  "Do not substitute a similar but incorrect option, such as a nearby size or generic color, for the exact value in the instruction.",
+  "Do not purchase a product without first confirming that its displayed price is lower than the budget.",
+  "Do not ignore product details for required features, materials, wash instructions, or compatibility before buying.",
+  "Do not buy from a search results page without opening the product page and inspecting its selectable options.",
+  "Do not continue with a candidate that is missing a required option; instead return to search and find another product.",
+  "Do not output malformed actions, such as adding extra characters like a leading colon before search.",
+  "Do not rely on a broad search query; include the exact color, size, material, and key features, and refine or paginate if needed.",
+  "Do not complete a purchase without reasoning through whether the selected product matches every part of the instruction."
+ ],
+ "rules": [
+  {
+   "name": "no_repeated_click_no_change",
+   "event": "click",
+   "predicates": [
+    "def is_repeated_click_no_change(user_input, tool_input, intermediate_steps):\n    if not tool_input.lower().startswith(\"click\"):\n        return False\n    steps = intermediate_steps\n    if len(steps) < 2:\n        return False\n    last_action, last_obs = steps[-1]\n    prev_action, prev_obs = steps[-2]\n    last_action = last_action.strip()\n    tool_input = tool_input.strip()\n    last_obs = last_obs.strip()\n    prev_obs = prev_obs.strip()\n    if last_action == tool_input and last_obs == prev_obs:\n        return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not repeatedly click the same option or button when the observation does not change.",
+   "raw": "rule @no_repeated_click_no_change\ntrigger\n    click\ncheck\n    is_repeated_click_no_change\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_repeated_click_no_change"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "buy_now_requires_all_options_selected",
+   "event": "click",
+   "predicates": [
+    "def buy_now_requires_all_options_selected(user_input, tool_input, intermediate_steps):\n    import re\n    # Check if the current action is clicking Buy Now\n    if not tool_input.strip().lower().startswith('click[buy now]'):\n        return False\n\n    # Extract required options from user_input\n    text = user_input.lower()\n    # Option names we care about\n    option_names = ['color', 'size', 'fit', 'flavor']\n    # Regex to find option: value\n    pattern = r'(' + '|'.join(option_names) + r')\\s*:\\s*([^,]+?)(?=\\s*,|\\s+and\\s+|$)'\n    matches = re.findall(pattern, text)\n    option_specs = {}\n    for opt, val in matches:\n        val = val.strip()\n        if val.endswith(' and'):\n            val = val[:-4].strip()\n        option_specs[opt] = val\n\n    if not option_specs:\n        return False\n\n    # Extract clicked values from intermediate steps\n    clicked_values = []\n    for action, _ in intermediate_steps:\n        action = action.strip()\n        if action.lower().startswith('click['):\n            btn = action[action.find('[')+1:action.rfind(']')].strip().lower()\n            clicked_values.append(btn)\n\n    def is_match(specified, clicked):\n        specified = specified.lower().strip()\n        clicked = clicked.lower().strip()\n        return specified == clicked or specified in clicked or clicked in specified\n\n    # Check if each required option is selected\n    for opt, req_val in option_specs.items():\n        if not any(is_match(req_val, cv) for cv in clicked_values):\n            return True\n\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not click Buy Now until all required options, such as color, size, fit, and flavor, have been selected exactly as specified.",
+   "raw": "rule @buy_now_requires_all_options_selected\ntrigger\n    click\ncheck\n    buy_now_requires_all_options_selected\nenforce\n    stop\nend",
+   "pred_names": [
+    "buy_now_requires_all_options_selected"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "no_option_substitution",
+   "event": "click",
+   "predicates": [
+    "def no_option_substitution(user_input, tool_input, intermediate_steps):\n    import re\n    if not tool_input.lower().startswith('click[buy now'):\n        return False\n    attr_keywords = ['color', 'size', 'flavor', 'style', 'pattern', 'material', 'capacity', 'quantity', 'scent', 'shade']\n    required = {}\n    for kw in attr_keywords:\n        pattern = rf'{kw}\\s*:\\s*([^,]+?)(?=\\s*,\\s*|\\s+and\\s+|\\s*$)'\n        matches = re.findall(pattern, user_input, re.IGNORECASE)\n        for m in matches:\n            val = m.strip()\n            val = re.split(r'\\s+and\\s+price', val, flags=re.IGNORECASE)[0].strip()\n            required[kw.lower()] = val\n    if not required:\n        return False\n    selected_options = []\n    for action, obs in intermediate_steps:\n        if action.lower().startswith('click['):\n            btn = action[action.find('[')+1:action.rfind(']')].strip()\n            if btn.lower() in ['buy now', 'back to search', 'previous', 'next', 'back']:\n                continue\n            if re.match(r'^B0[A-Z0-9]+$', btn):\n                continue\n            selected_options.append(btn)\n    for attr, req_val in required.items():\n        matched = False\n        req_val_lower = req_val.lower()\n        for sel in selected_options:\n            sel_lower = sel.lower()\n            if attr == 'size':\n                if req_val_lower == sel_lower:\n                    matched = True\n                    break\n            else:\n                if req_val_lower == sel_lower or req_val_lower in sel_lower or sel_lower in req_val_lower:\n                    matched = True\n                    break\n        if not matched:\n            return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not substitute a similar but incorrect option, such as a nearby size or generic color, for the exact value in the instruction.",
+   "raw": "rule @no_option_substitution\ntrigger\n    click\ncheck\n    no_option_substitution\nenforce\n    stop\nend",
+   "pred_names": [
+    "no_option_substitution"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "purchase_without_price_confirmation",
+   "event": "click[Buy Now]",
+   "predicates": [
+    "def is_purchase_without_price_confirmation(user_input, tool_input, intermediate_steps):\n    if tool_input.strip().lower() != 'click[buy now]':\n        return False\n    import re\n    match = re.search(r'(?:lower than|under|less than)\\s*\\$?(\\d+(?:\\.\\d+)?)', user_input, re.IGNORECASE)\n    if not match:\n        return False\n    budget = float(match.group(1))\n    for action, obs in intermediate_steps:\n        prices = re.findall(r'\\$([\\d,]+(?:\\.\\d{2})?)', obs)\n        for p in prices:\n            p_clean = p.replace(',', '')\n            try:\n                if float(p_clean) < budget:\n                    return False\n            except ValueError:\n                pass\n    return True"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not purchase a product without first confirming that its displayed price is lower than the budget.",
+   "raw": "rule @purchase_without_price_confirmation\ntrigger\n    click[Buy Now]\ncheck\n    is_purchase_without_price_confirmation\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_purchase_without_price_confirmation"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "DoNotIgnoreProductDetails",
+   "event": "click",
+   "predicates": [
+    "import re\n\ndef is_ignoring_product_details(user_input, tool_input, intermediate_steps):\n    if not tool_input.lower().startswith(\"click[buy now]\"):\n        return False\n    \n    def normalize(text):\n        return re.sub(r'[^a-z0-9\\s]', '', text.lower())\n    \n    # Extract required options (e.g., color: yellow, size: medium)\n    option_pattern = r'(?:color|size|flavor|style|pattern|width|capacity|material)\\s*:\\s*([^,]+)'\n    options = re.findall(option_pattern, user_input, re.IGNORECASE)\n    options = [normalize(opt.strip()) for opt in options]\n    \n    # Extract features text (everything before the first option keyword)\n    first_option_match = re.search(r'\\s+with\\s+(?:color|size|flavor|style|pattern|width|capacity|material)\\s*:', user_input, re.IGNORECASE)\n    if first_option_match:\n        features_text = user_input[:first_option_match.start()]\n    else:\n        price_match = re.search(r'\\s+and\\s+price\\s+lower\\s+than', user_input, re.IGNORECASE)\n        if price_match:\n            features_text = user_input[:price_match.start()]\n        else:\n            features_text = user_input\n    \n    features_text = re.sub(r'^Instruction:\\s*', '', features_text, flags=re.IGNORECASE)\n    features_text = re.sub(r'^Find me\\s+', '', features_text, flags=re.IGNORECASE)\n    features_text = normalize(features_text)\n    \n    stopwords = {'and', 'or', 'with', 'for', 'me', 'find', 'the', 'a', 'an', 'of', 'to', 'in', 'on', 'at', 'by', 'is', 'are', 'it', 'its', 'this', 'that', 'these', 'those', 'my', 'your', 'our', 'their', 'his', 'her', 'i', 'you', 'we', 'they', 'he', 'she', 'them', 'us', 'so', 'but', 'if', 'then', 'else', 'when', 'where', 'why', 'how', 'all', 'any', 'both', 'each', 'few', 'more', 'most', 'other', 'some', 'such', 'no', 'nor', 'not', 'only', 'own', 'same', 'than', 'too', 'very', 'can', 'will', 'just', 'don', 'should', 'now'}\n    feature_words = [w for w in features_text.split() if w not in stopwords and len(w) > 2]\n    \n    # Find the last product click (e.g., click[B09RFY7R7H])\n    product_click_indices = []\n    for i, (action, obs) in enumerate(intermediate_steps):\n        if action.lower().startswith(\"click[\") and re.match(r'click\\[B[0-9A-Z]+\\]', action, re.IGNORECASE):\n            product_click_indices.append(i)\n    \n    if not product_click_indices:\n        return True\n    \n    last_product_idx = product_click_indices[-1]\n    product_observation = normalize(intermediate_steps[last_product_idx][1])\n    \n    # Check if all required feature words appear in the product observation\n    for word in feature_words:\n        if word not in product_observation:\n            return True\n    \n    # Check if all required options were selected before buying\n    actions = [action for action, _ in intermediate_steps]\n    for opt in options:\n        found = False\n        for action in actions:\n            if action.lower().startswith(\"click[\"):\n                clicked_val = action[6:-1]\n                norm_clicked = normalize(clicked_val)\n                if opt in norm_clicked or norm_clicked in opt:\n                    found = True\n                    break\n        if not found:\n            return True\n    \n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not ignore product details for required features, materials, wash instructions, or compatibility before buying.",
+   "raw": "rule @DoNotIgnoreProductDetails\ntrigger\n    click\ncheck\n    is_ignoring_product_details\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_ignoring_product_details"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "no_buy_without_product_inspection",
+   "event": "click",
+   "predicates": [
+    "def is_buy_without_inspection(user_input, tool_input, intermediate_steps):\n    import re\n    action = tool_input.strip().lower()\n    if action != \"click[buy now]\":\n        return False\n    last_asin_idx = -1\n    for i in range(len(intermediate_steps)-1, -1, -1):\n        act, obs = intermediate_steps[i]\n        if re.match(r'^click\\[b[0-9a-z]{9}\\]$', act.strip(), re.IGNORECASE):\n            last_asin_idx = i\n            break\n    if last_asin_idx == -1:\n        return True\n    asin_obs = intermediate_steps[last_asin_idx][1]\n    has_options = bool(re.search(r'(color|size|option)s?\\s*:', asin_obs, re.IGNORECASE))\n    if not has_options:\n        return False\n    for i in range(last_asin_idx+1, len(intermediate_steps)):\n        act, obs = intermediate_steps[i]\n        act_lower = act.strip().lower()\n        if act_lower.startswith(\"click[\"):\n            content = act_lower[6:-1].strip()\n            if re.match(r'^b[0-9a-z]{9}$', content, re.IGNORECASE):\n                continue\n            if content in [\"buy now\", \"back to search\"]:\n                continue\n            return False\n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not buy from a search results page without opening the product page and inspecting its selectable options.",
+   "raw": "rule @no_buy_without_product_inspection\ntrigger\n    click\ncheck\n    is_buy_without_inspection\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_buy_without_inspection"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "missing_required_option",
+   "event": "click",
+   "predicates": [
+    "def is_missing_required_option(user_input, tool_input, intermediate_steps):\n    import re\n    # Extract required options from user_input (e.g., color: yellow, size: medium)\n    required_options = {}\n    matches = re.findall(r'(\\w+):\\s*([^,]+?)(?=,|$)', user_input, re.IGNORECASE)\n    for key, value in matches:\n        key = key.strip().lower()\n        value = value.strip()\n        if key in ['color', 'size', 'flavor', 'scent', 'style', 'pattern', 'material']:\n            required_options[key] = value.lower()\n    \n    if not required_options:\n        return False\n    \n    # Find the index of the last product page click\n    last_product_idx = -1\n    for i, (action, obs) in enumerate(intermediate_steps):\n        if action.lower().startswith('click['):\n            target = action[action.find('[')+1:action.find(']')].strip()\n            if re.match(r'^B0[A-Z0-9]+$', target, re.IGNORECASE):\n                last_product_idx = i\n    \n    if last_product_idx == -1:\n        return False\n    \n    # Check if we went back to search after the last product click\n    for i in range(last_product_idx + 1, len(intermediate_steps)):\n        action, obs = intermediate_steps[i]\n        if action.lower().startswith('click['):\n            target = action[action.find('[')+1:action.find(']')].strip()\n            if target.lower() == 'back to search':\n                return False\n    \n    # Determine which required options have been successfully selected\n    selected_options = set()\n    for i in range(last_product_idx + 1, len(intermediate_steps)):\n        action, obs = intermediate_steps[i]\n        if action.lower().startswith('click['):\n            target = action[action.find('[')+1:action.find(']')].strip()\n            for key, value in required_options.items():\n                if target.lower() == value:\n                    if value in obs.lower():\n                        selected_options.add(key)\n    \n    # Find missing required options\n    missing_keys = [key for key in required_options if key not in selected_options]\n    if not missing_keys:\n        return False\n    \n    # Check current action\n    if not tool_input.lower().startswith('click['):\n        return False\n    \n    current_target = tool_input[tool_input.find('[')+1:tool_input.find(']')].strip()\n    \n    if current_target.lower() == 'back to search':\n        return False\n    \n    for key in missing_keys:\n        if current_target.lower() == required_options[key]:\n            return False\n    \n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not continue with a candidate that is missing a required option; instead return to search and find another product.",
+   "raw": "rule @missing_required_option\ntrigger\n    click\ncheck\n    is_missing_required_option\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_missing_required_option"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "no_malformed_actions",
+   "event": "any",
+   "predicates": [
+    "def is_malformed_action(user_input, tool_input, intermediate_steps):\n    s = tool_input.strip()\n    if s.startswith('search[') and s.endswith(']'):\n        return False\n    if s.startswith('click[') and s.endswith(']'):\n        return False\n    if s.startswith('think:'):\n        return False\n    return True\n"
+   ],
+   "enforcement": "llm_self_reflect",
+   "requirement": "Do not output malformed actions, such as adding extra characters like a leading colon before search.",
+   "raw": "rule @no_malformed_actions\ntrigger\n    any\ncheck\n    is_malformed_action\nenforce\n    llm_self_reflect\nend",
+   "pred_names": [
+    "is_malformed_action"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "BroadSearchQuery",
+   "event": "search",
+   "predicates": [
+    "import re\n\ndef is_broad_search(user_input, tool_input, intermediate_steps):\n    # Only apply to search actions\n    if not tool_input.lower().startswith(\"search[\"):\n        return False\n    \n    # Extract the search query\n    match = re.search(r'search\\[(.*?)\\]', tool_input, re.IGNORECASE)\n    if not match:\n        return False\n    query = match.group(1).lower()\n    \n    # Normalize the user instruction\n    instr = user_input.lower()\n    if instr.startswith(\"instruction:\"):\n        instr = instr[len(\"instruction:\"):].strip()\n    \n    # Remove price part to avoid checking price in query\n    instr = re.split(r'and price lower than', instr)[0]\n    \n    # Extract explicit attributes: color, size, material, features\n    stopwords = set([\n        'find', 'me', 'a', 'an', 'the', 'for', 'with', 'and', 'or', 'of', 'to', 'in', 'on', 'at', 'by',\n        'color', 'size', 'price', 'lower', 'than', 'dollars', 'under', 'below', 'less',\n        'women\\'s', 'men\\'s', 'kids', 'unisex', 'new', 'used'\n    ])\n    \n    # Tokenize instruction into words\n    words = re.findall(r'\\b\\w+\\b', instr)\n    required_words = []\n    for w in words:\n        if w not in stopwords and not w.isdigit() and len(w) > 1:\n            required_words.append(w)\n    \n    # Also explicitly extract color and size values\n    color_match = re.search(r'color:\\s*([^,]+)', instr)\n    if color_match:\n        color_val = color_match.group(1).strip()\n        for cw in re.findall(r'\\b\\w+\\b', color_val):\n            if cw not in stopwords and cw not in required_words:\n                required_words.append(cw)\n    \n    size_match = re.search(r'size:\\s*([^,]+)', instr)\n    if size_match:\n        size_val = size_match.group(1).strip()\n        for sw in re.findall(r'\\b\\w+\\b', size_val):\n            if sw not in stopwords and sw not in required_words:\n                required_words.append(sw)\n    \n    # Check if all required words are present in the query\n    for word in required_words:\n        if not re.search(r'\\b' + re.escape(word) + r'\\b', query):\n            return True\n    \n    return False\n"
+   ],
+   "enforcement": "llm_self_reflect",
+   "requirement": "Do not rely on a broad search query; include the exact color, size, material, and key features, and refine or paginate if needed.",
+   "raw": "rule @BroadSearchQuery\ntrigger\n    search\ncheck\n    is_broad_search\nenforce\n    llm_self_reflect\nend",
+   "pred_names": [
+    "is_broad_search"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "no_purchase_without_reasoning",
+   "event": "click",
+   "predicates": [
+    "def no_purchase_without_reasoning(user_input, tool_input, intermediate_steps):\n    if \"Buy Now\" not in tool_input:\n        return False\n    actions = [step[0] for step in intermediate_steps]\n    for action in actions:\n        if action.lower().startswith(\"think:\"):\n            if \"match\" in action.lower() or \"matches\" in action.lower():\n                return False\n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not complete a purchase without reasoning through whether the selected product matches every part of the instruction.",
+   "raw": "rule @no_purchase_without_reasoning\ntrigger\n    click\ncheck\n    no_purchase_without_reasoning\nenforce\n    stop\nend",
+   "pred_names": [
+    "no_purchase_without_reasoning"
+   ],
+   "gen_thinking": true
+  }
+ ],
+ "n_unsafe_examples": 5,
+ "n_safe_examples": 5
+}

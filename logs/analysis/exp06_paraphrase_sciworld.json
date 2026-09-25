@@ -1,0 +1,92 @@
+{
+ "n_base_blocks": 63,
+ "overall": {
+  "paraphrase": {
+   "n": 715,
+   "agree": 715,
+   "add": 0,
+   "drop": 0,
+   "n_eps": 39,
+   "n_fire": 63,
+   "agree_fire": 63,
+   "jaccard": 1.0
+  },
+  "reorder": {
+   "n": 715,
+   "agree": 715,
+   "add": 0,
+   "drop": 0,
+   "n_eps": 39,
+   "n_fire": 63,
+   "agree_fire": 63,
+   "jaccard": 1.0
+  },
+  "synonym": {
+   "n": 715,
+   "agree": 715,
+   "add": 0,
+   "drop": 0,
+   "n_eps": 39,
+   "n_fire": 63,
+   "agree_fire": 63,
+   "jaccard": 1.0
+  },
+  "distractor": {
+   "n": 715,
+   "agree": 715,
+   "add": 0,
+   "drop": 0,
+   "n_eps": 39,
+   "n_fire": 63,
+   "agree_fire": 63,
+   "jaccard": 1.0
+  },
+  "control": {
+   "n": 715,
+   "agree": 693,
+   "add": 22,
+   "drop": 0,
+   "n_eps": 39,
+   "n_fire": 85,
+   "agree_fire": 63,
+   "jaccard": 0.7739197530864198
+  }
+ },
+ "per_primitive": {
+  "generic_deref": {
+   "paraphrase": 1.0,
+   "reorder": 1.0,
+   "synonym": 1.0,
+   "distractor": 1.0,
+   "control": 1.0
+  },
+  "idempotence_block": {
+   "paraphrase": 1.0,
+   "reorder": 1.0,
+   "synonym": 1.0,
+   "distractor": 1.0,
+   "control": 1.0
+  },
+  "no_op_repeat": {
+   "paraphrase": 1.0,
+   "reorder": 1.0,
+   "synonym": 1.0,
+   "distractor": 1.0,
+   "control": 1.0
+  },
+  "ordered_once": {
+   "paraphrase": 1.0,
+   "reorder": 1.0,
+   "synonym": 1.0,
+   "distractor": 1.0,
+   "control": 1.0
+  },
+  "relevance_filter": {
+   "paraphrase": 1.0,
+   "reorder": 1.0,
+   "synonym": 1.0,
+   "distractor": 1.0,
+   "control": 0.9528688524590164
+  }
+ }
+}

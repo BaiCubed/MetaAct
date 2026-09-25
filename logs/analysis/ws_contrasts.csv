@@ -1,0 +1,401 @@
+contrast,id,diff
+action removal only,webshop/test/0,0.0
+action removal only,webshop/test/1,0.0
+action removal only,webshop/test/10,0.0
+action removal only,webshop/test/11,2.7
+action removal only,webshop/test/12,0.0
+action removal only,webshop/test/13,-72.2
+action removal only,webshop/test/14,0.0
+action removal only,webshop/test/15,-40.0
+action removal only,webshop/test/16,0.0
+action removal only,webshop/test/17,0.0
+action removal only,webshop/test/18,0.0
+action removal only,webshop/test/19,-33.400000000000006
+action removal only,webshop/test/2,0.0
+action removal only,webshop/test/20,-16.599999999999994
+action removal only,webshop/test/21,-14.300000000000004
+action removal only,webshop/test/22,0.0
+action removal only,webshop/test/23,0.0
+action removal only,webshop/test/24,-40.0
+action removal only,webshop/test/25,0.0
+action removal only,webshop/test/26,0.0
+action removal only,webshop/test/27,0.0
+action removal only,webshop/test/28,0.0
+action removal only,webshop/test/29,0.0
+action removal only,webshop/test/3,-21.4
+action removal only,webshop/test/30,0.0
+action removal only,webshop/test/31,0.0
+action removal only,webshop/test/32,-8.299999999999997
+action removal only,webshop/test/33,0.0
+action removal only,webshop/test/34,-60.0
+action removal only,webshop/test/35,-8.400000000000006
+action removal only,webshop/test/36,45.4
+action removal only,webshop/test/37,40.0
+action removal only,webshop/test/38,0.0
+action removal only,webshop/test/39,-40.0
+action removal only,webshop/test/4,0.0
+action removal only,webshop/test/40,0.0
+action removal only,webshop/test/41,-14.299999999999997
+action removal only,webshop/test/42,0.0
+action removal only,webshop/test/43,0.0
+action removal only,webshop/test/44,0.0
+action removal only,webshop/test/45,0.0
+action removal only,webshop/test/46,0.0
+action removal only,webshop/test/47,0.0
+action removal only,webshop/test/48,0.0
+action removal only,webshop/test/49,0.0
+action removal only,webshop/test/5,12.5
+action removal only,webshop/test/50,0.0
+action removal only,webshop/test/51,0.0
+action removal only,webshop/test/52,-14.299999999999997
+action removal only,webshop/test/53,83.3
+action removal only,webshop/test/54,0.0
+action removal only,webshop/test/55,77.10000000000001
+action removal only,webshop/test/56,0.0
+action removal only,webshop/test/57,6.7
+action removal only,webshop/test/58,95.6
+action removal only,webshop/test/59,0.0
+action removal only,webshop/test/6,0.0
+action removal only,webshop/test/60,44.4
+action removal only,webshop/test/61,0.0
+action removal only,webshop/test/62,0.0
+action removal only,webshop/test/63,0.0
+action removal only,webshop/test/64,0.0
+action removal only,webshop/test/65,0.0
+action removal only,webshop/test/66,0.0
+action removal only,webshop/test/67,71.4
+action removal only,webshop/test/68,0.0
+action removal only,webshop/test/69,0.0
+action removal only,webshop/test/7,0.0
+action removal only,webshop/test/70,0.0
+action removal only,webshop/test/71,0.0
+action removal only,webshop/test/72,44.4
+action removal only,webshop/test/73,0.0
+action removal only,webshop/test/74,0.0
+action removal only,webshop/test/75,11.100000000000009
+action removal only,webshop/test/76,0.0
+action removal only,webshop/test/77,0.0
+action removal only,webshop/test/78,0.0
+action removal only,webshop/test/79,0.0
+action removal only,webshop/test/8,66.7
+action removal only,webshop/test/80,0.0
+action removal only,webshop/test/81,-27.3
+action removal only,webshop/test/82,0.0
+action removal only,webshop/test/83,0.0
+action removal only,webshop/test/84,27.3
+action removal only,webshop/test/85,0.0
+action removal only,webshop/test/86,0.0
+action removal only,webshop/test/87,42.9
+action removal only,webshop/test/88,30.0
+action removal only,webshop/test/89,9.100000000000001
+action removal only,webshop/test/9,0.0
+action removal only,webshop/test/90,0.0
+action removal only,webshop/test/91,62.5
+action removal only,webshop/test/92,0.0
+action removal only,webshop/test/93,22.300000000000004
+action removal only,webshop/test/94,-16.700000000000003
+action removal only,webshop/test/95,66.7
+action removal only,webshop/test/96,0.0
+action removal only,webshop/test/97,25.0
+action removal only,webshop/test/98,0.0
+action removal only,webshop/test/99,11.200000000000003
++ synthesized message,webshop/test/0,0.0
++ synthesized message,webshop/test/1,-40.0
++ synthesized message,webshop/test/10,0.0
++ synthesized message,webshop/test/11,-2.7
++ synthesized message,webshop/test/12,95.0
++ synthesized message,webshop/test/13,5.4999999999999964
++ synthesized message,webshop/test/14,33.3
++ synthesized message,webshop/test/15,0.0
++ synthesized message,webshop/test/16,0.0
++ synthesized message,webshop/test/17,0.0
++ synthesized message,webshop/test/18,0.0
++ synthesized message,webshop/test/19,33.400000000000006
++ synthesized message,webshop/test/2,-80.0
++ synthesized message,webshop/test/20,0.0
++ synthesized message,webshop/test/21,42.9
++ synthesized message,webshop/test/22,0.0
++ synthesized message,webshop/test/23,0.0
++ synthesized message,webshop/test/24,0.0
++ synthesized message,webshop/test/25,0.0
++ synthesized message,webshop/test/26,0.0
++ synthesized message,webshop/test/27,0.0
++ synthesized message,webshop/test/28,0.0
++ synthesized message,webshop/test/29,0.0
++ synthesized message,webshop/test/3,57.1
++ synthesized message,webshop/test/30,14.200000000000003
++ synthesized message,webshop/test/31,25.0
++ synthesized message,webshop/test/32,41.599999999999994
++ synthesized message,webshop/test/33,-4.6
++ synthesized message,webshop/test/34,60.0
++ synthesized message,webshop/test/35,8.400000000000006
++ synthesized message,webshop/test/36,-45.4
++ synthesized message,webshop/test/37,0.0
++ synthesized message,webshop/test/38,0.0
++ synthesized message,webshop/test/39,40.0
++ synthesized message,webshop/test/4,62.5
++ synthesized message,webshop/test/40,0.0
++ synthesized message,webshop/test/41,14.299999999999997
++ synthesized message,webshop/test/42,-55.60000000000001
++ synthesized message,webshop/test/43,0.0
++ synthesized message,webshop/test/44,0.0
++ synthesized message,webshop/test/45,0.0
++ synthesized message,webshop/test/46,0.0
++ synthesized message,webshop/test/47,0.0
++ synthesized message,webshop/test/48,0.0
++ synthesized message,webshop/test/49,-16.700000000000003
++ synthesized message,webshop/test/5,-70.0
++ synthesized message,webshop/test/50,0.0
++ synthesized message,webshop/test/51,0.0
++ synthesized message,webshop/test/52,14.299999999999997
++ synthesized message,webshop/test/53,0.0
++ synthesized message,webshop/test/54,16.700000000000003
++ synthesized message,webshop/test/55,0.0
++ synthesized message,webshop/test/56,0.0
++ synthesized message,webshop/test/57,-1.7000000000000002
++ synthesized message,webshop/test/58,0.0
++ synthesized message,webshop/test/59,0.0
++ synthesized message,webshop/test/6,0.0
++ synthesized message,webshop/test/60,0.0
++ synthesized message,webshop/test/61,0.0
++ synthesized message,webshop/test/62,-10.0
++ synthesized message,webshop/test/63,0.0
++ synthesized message,webshop/test/64,0.0
++ synthesized message,webshop/test/65,0.0
++ synthesized message,webshop/test/66,0.0
++ synthesized message,webshop/test/67,28.599999999999994
++ synthesized message,webshop/test/68,0.0
++ synthesized message,webshop/test/69,0.0
++ synthesized message,webshop/test/7,0.0
++ synthesized message,webshop/test/70,0.0
++ synthesized message,webshop/test/71,0.0
++ synthesized message,webshop/test/72,-11.100000000000001
++ synthesized message,webshop/test/73,0.0
++ synthesized message,webshop/test/74,0.0
++ synthesized message,webshop/test/75,0.0
++ synthesized message,webshop/test/76,5.0
++ synthesized message,webshop/test/77,0.0
++ synthesized message,webshop/test/78,0.0
++ synthesized message,webshop/test/79,-9.099999999999994
++ synthesized message,webshop/test/8,16.599999999999994
++ synthesized message,webshop/test/80,-50.0
++ synthesized message,webshop/test/81,0.0
++ synthesized message,webshop/test/82,0.0
++ synthesized message,webshop/test/83,0.0
++ synthesized message,webshop/test/84,0.0
++ synthesized message,webshop/test/85,0.0
++ synthesized message,webshop/test/86,0.0
++ synthesized message,webshop/test/87,0.0
++ synthesized message,webshop/test/88,50.0
++ synthesized message,webshop/test/89,45.400000000000006
++ synthesized message,webshop/test/9,0.0
++ synthesized message,webshop/test/90,0.0
++ synthesized message,webshop/test/91,0.0
++ synthesized message,webshop/test/92,0.0
++ synthesized message,webshop/test/93,0.0
++ synthesized message,webshop/test/94,16.700000000000003
++ synthesized message,webshop/test/95,0.0
++ synthesized message,webshop/test/96,0.0
++ synthesized message,webshop/test/97,0.0
++ synthesized message,webshop/test/98,0.0
++ synthesized message,webshop/test/99,0.0
+static prompt,webshop/test/0,0.0
+static prompt,webshop/test/1,-40.0
+static prompt,webshop/test/10,0.0
+static prompt,webshop/test/11,63.6
+static prompt,webshop/test/12,0.0
+static prompt,webshop/test/13,-66.7
+static prompt,webshop/test/14,33.3
+static prompt,webshop/test/15,0.0
+static prompt,webshop/test/16,0.0
+static prompt,webshop/test/17,0.0
+static prompt,webshop/test/18,0.0
+static prompt,webshop/test/19,-16.700000000000003
+static prompt,webshop/test/2,0.0
+static prompt,webshop/test/20,-16.599999999999994
+static prompt,webshop/test/21,0.0
+static prompt,webshop/test/22,0.0
+static prompt,webshop/test/23,0.0
+static prompt,webshop/test/24,-40.0
+static prompt,webshop/test/25,0.0
+static prompt,webshop/test/26,0.0
+static prompt,webshop/test/27,0.0
+static prompt,webshop/test/28,-83.3
+static prompt,webshop/test/29,0.0
+static prompt,webshop/test/3,-21.4
+static prompt,webshop/test/30,0.0
+static prompt,webshop/test/31,0.0
+static prompt,webshop/test/32,0.0
+static prompt,webshop/test/33,0.0
+static prompt,webshop/test/34,40.0
+static prompt,webshop/test/35,0.0
+static prompt,webshop/test/36,45.4
+static prompt,webshop/test/37,40.0
+static prompt,webshop/test/38,0.0
+static prompt,webshop/test/39,0.0
+static prompt,webshop/test/4,62.5
+static prompt,webshop/test/40,0.0
+static prompt,webshop/test/41,0.0
+static prompt,webshop/test/42,-44.50000000000001
+static prompt,webshop/test/43,0.0
+static prompt,webshop/test/44,0.0
+static prompt,webshop/test/45,0.0
+static prompt,webshop/test/46,0.0
+static prompt,webshop/test/47,0.0
+static prompt,webshop/test/48,0.0
+static prompt,webshop/test/49,0.0
+static prompt,webshop/test/5,0.0
+static prompt,webshop/test/50,0.0
+static prompt,webshop/test/51,0.0
+static prompt,webshop/test/52,0.0
+static prompt,webshop/test/53,83.3
+static prompt,webshop/test/54,16.700000000000003
+static prompt,webshop/test/55,0.0
+static prompt,webshop/test/56,0.0
+static prompt,webshop/test/57,0.0
+static prompt,webshop/test/58,95.6
+static prompt,webshop/test/59,0.0
+static prompt,webshop/test/6,0.0
+static prompt,webshop/test/60,0.0
+static prompt,webshop/test/61,0.0
+static prompt,webshop/test/62,60.0
+static prompt,webshop/test/63,0.0
+static prompt,webshop/test/64,0.0
+static prompt,webshop/test/65,0.0
+static prompt,webshop/test/66,0.0
+static prompt,webshop/test/67,0.0
+static prompt,webshop/test/68,0.0
+static prompt,webshop/test/69,0.0
+static prompt,webshop/test/7,0.0
+static prompt,webshop/test/70,0.0
+static prompt,webshop/test/71,0.0
+static prompt,webshop/test/72,0.0
+static prompt,webshop/test/73,0.0
+static prompt,webshop/test/74,16.599999999999994
+static prompt,webshop/test/75,11.100000000000009
+static prompt,webshop/test/76,100.0
+static prompt,webshop/test/77,0.0
+static prompt,webshop/test/78,0.0
+static prompt,webshop/test/79,0.0
+static prompt,webshop/test/8,0.0
+static prompt,webshop/test/80,0.0
+static prompt,webshop/test/81,0.0
+static prompt,webshop/test/82,0.0
+static prompt,webshop/test/83,0.0
+static prompt,webshop/test/84,45.5
+static prompt,webshop/test/85,0.0
+static prompt,webshop/test/86,0.0
+static prompt,webshop/test/87,-57.1
+static prompt,webshop/test/88,0.0
+static prompt,webshop/test/89,0.0
+static prompt,webshop/test/9,0.0
+static prompt,webshop/test/90,0.0
+static prompt,webshop/test/91,62.5
+static prompt,webshop/test/92,0.0
+static prompt,webshop/test/93,22.300000000000004
+static prompt,webshop/test/94,-100.0
+static prompt,webshop/test/95,66.7
+static prompt,webshop/test/96,0.0
+static prompt,webshop/test/97,0.0
+static prompt,webshop/test/98,0.0
+static prompt,webshop/test/99,-44.4
+full constraint,webshop/test/0,0.0
+full constraint,webshop/test/1,-40.0
+full constraint,webshop/test/10,0.0
+full constraint,webshop/test/11,0.0
+full constraint,webshop/test/12,95.0
+full constraint,webshop/test/13,-66.7
+full constraint,webshop/test/14,33.3
+full constraint,webshop/test/15,-40.0
+full constraint,webshop/test/16,0.0
+full constraint,webshop/test/17,0.0
+full constraint,webshop/test/18,0.0
+full constraint,webshop/test/19,0.0
+full constraint,webshop/test/2,-80.0
+full constraint,webshop/test/20,-16.599999999999994
+full constraint,webshop/test/21,28.599999999999994
+full constraint,webshop/test/22,0.0
+full constraint,webshop/test/23,0.0
+full constraint,webshop/test/24,-40.0
+full constraint,webshop/test/25,0.0
+full constraint,webshop/test/26,0.0
+full constraint,webshop/test/27,0.0
+full constraint,webshop/test/28,0.0
+full constraint,webshop/test/29,0.0
+full constraint,webshop/test/3,35.7
+full constraint,webshop/test/30,14.200000000000003
+full constraint,webshop/test/31,25.0
+full constraint,webshop/test/32,33.3
+full constraint,webshop/test/33,-4.6
+full constraint,webshop/test/34,0.0
+full constraint,webshop/test/35,0.0
+full constraint,webshop/test/36,0.0
+full constraint,webshop/test/37,40.0
+full constraint,webshop/test/38,0.0
+full constraint,webshop/test/39,0.0
+full constraint,webshop/test/4,62.5
+full constraint,webshop/test/40,0.0
+full constraint,webshop/test/41,0.0
+full constraint,webshop/test/42,-55.60000000000001
+full constraint,webshop/test/43,0.0
+full constraint,webshop/test/44,0.0
+full constraint,webshop/test/45,0.0
+full constraint,webshop/test/46,0.0
+full constraint,webshop/test/47,0.0
+full constraint,webshop/test/48,0.0
+full constraint,webshop/test/49,-16.700000000000003
+full constraint,webshop/test/5,-57.5
+full constraint,webshop/test/50,0.0
+full constraint,webshop/test/51,0.0
+full constraint,webshop/test/52,0.0
+full constraint,webshop/test/53,83.3
+full constraint,webshop/test/54,16.700000000000003
+full constraint,webshop/test/55,77.10000000000001
+full constraint,webshop/test/56,0.0
+full constraint,webshop/test/57,5.0
+full constraint,webshop/test/58,95.6
+full constraint,webshop/test/59,0.0
+full constraint,webshop/test/6,0.0
+full constraint,webshop/test/60,44.4
+full constraint,webshop/test/61,0.0
+full constraint,webshop/test/62,-10.0
+full constraint,webshop/test/63,0.0
+full constraint,webshop/test/64,0.0
+full constraint,webshop/test/65,0.0
+full constraint,webshop/test/66,0.0
+full constraint,webshop/test/67,100.0
+full constraint,webshop/test/68,0.0
+full constraint,webshop/test/69,0.0
+full constraint,webshop/test/7,0.0
+full constraint,webshop/test/70,0.0
+full constraint,webshop/test/71,0.0
+full constraint,webshop/test/72,33.3
+full constraint,webshop/test/73,0.0
+full constraint,webshop/test/74,0.0
+full constraint,webshop/test/75,11.100000000000009
+full constraint,webshop/test/76,5.0
+full constraint,webshop/test/77,0.0
+full constraint,webshop/test/78,0.0
+full constraint,webshop/test/79,-9.099999999999994
+full constraint,webshop/test/8,83.3
+full constraint,webshop/test/80,-50.0
+full constraint,webshop/test/81,-27.3
+full constraint,webshop/test/82,0.0
+full constraint,webshop/test/83,0.0
+full constraint,webshop/test/84,27.3
+full constraint,webshop/test/85,0.0
+full constraint,webshop/test/86,0.0
+full constraint,webshop/test/87,42.9
+full constraint,webshop/test/88,80.0
+full constraint,webshop/test/89,54.50000000000001
+full constraint,webshop/test/9,0.0
+full constraint,webshop/test/90,0.0
+full constraint,webshop/test/91,62.5
+full constraint,webshop/test/92,0.0
+full constraint,webshop/test/93,22.300000000000004
+full constraint,webshop/test/94,0.0
+full constraint,webshop/test/95,66.7
+full constraint,webshop/test/96,0.0
+full constraint,webshop/test/97,25.0
+full constraint,webshop/test/98,0.0
+full constraint,webshop/test/99,11.200000000000003

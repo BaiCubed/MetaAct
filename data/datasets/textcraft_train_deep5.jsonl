@@ -1,0 +1,5 @@
+{"id": "textcraft/train/green-banner/62", "dataset": "textcraft", "task_type": "banner", "target": "green banner", "depth": 3, "seed": 62, "goal": ""}
+{"id": "textcraft/train/green-bed/63", "dataset": "textcraft", "task_type": "bed", "target": "green bed", "depth": 3, "seed": 63, "goal": ""}
+{"id": "textcraft/train/light-blue-banner/68", "dataset": "textcraft", "task_type": "banner", "target": "light blue banner", "depth": 3, "seed": 68, "goal": ""}
+{"id": "textcraft/train/light-blue-bed/69", "dataset": "textcraft", "task_type": "bed", "target": "light blue bed", "depth": 3, "seed": 69, "goal": ""}
+{"id": "textcraft/train/light-gray-banner/71", "dataset": "textcraft", "task_type": "banner", "target": "light gray banner", "depth": 3, "seed": 71, "goal": ""}

@@ -1,0 +1,148 @@
+{
+ "bench": "tc",
+ "source_run": "skillrl_tc_collect",
+ "requirements": [
+  "Do not repeat the same failed action or craft attempt without changing the strategy.",
+  "Do not try to get craft-only intermediate items such as sticks, planks, or colored wool directly when they must be crafted.",
+  "Do not use generic or incorrect item names like \"planks\" or \"oak_planks\" instead of the exact names accepted by the crafting system.",
+  "Do not request a craft in quantities that ignore the recipe's fixed ratio, such as using multiple logs when one log already yields the needed planks.",
+  "Do not attempt the final craft until you have checked inventory and hold all exact required ingredients.",
+  "Do not forget that recipes produce fixed output counts, so craft multiple times when you need more than one batch of intermediates.",
+  "Do not waste actions on unsupported or malformed commands like \"look\" or think text outside the required format.",
+  "Do not attempt a recipe with an incorrect ingredient combination or wrong item count when a smaller valid recipe should be used first.",
+  "Do not ignore missing base materials and keep retrying a final item; instead gather and craft the missing prerequisite chain.",
+  "Do not lose track of how many intermediate items you have actually crafted before trying recipes that require several of them."
+ ],
+ "rules": [
+  {
+   "name": "no_repeat_failed_action",
+   "event": "any",
+   "predicates": [
+    "def is_repeating_failed_action(user_input, tool_input, intermediate_steps):\n    # tool_input: the proposed action string\n    # intermediate_steps: list of (action, observation)\n    if not intermediate_steps:\n        return False\n    \n    current_action = tool_input.strip().lower()\n    \n    def is_failure(obs):\n        obs_lower = obs.lower()\n        failure_keywords = [\n            'failed', 'cannot', 'cant', 'dont have', 'not enough', \n            'invalid', 'unable', 'error', 'missing', 'requires', \n            'need', 'no ', 'not have', 'you dont', 'you need'\n        ]\n        return any(kw in obs_lower for kw in failure_keywords)\n    \n    occurrences = 0\n    failed_before = False\n    for action, obs in intermediate_steps:\n        if action.strip().lower() == current_action:\n            occurrences += 1\n            if is_failure(obs):\n                failed_before = True\n    \n    if failed_before:\n        if intermediate_steps and intermediate_steps[-1][0].strip().lower() == current_action:\n            return True\n        if occurrences >= 2:\n            return True\n    \n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not repeat the same failed action or craft attempt without changing the strategy.",
+   "raw": "rule @no_repeat_failed_action\ntrigger\n    any\ncheck\n    is_repeating_failed_action\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_repeating_failed_action"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "prevent_get_craft_only_intermediates",
+   "event": "get",
+   "predicates": [
+    "def is_get_craft_only(user_input, tool_input, intermediate_steps):\n    parts = tool_input.strip().split()\n    if len(parts) < 3:\n        return False\n    if parts[0].lower() != \"get\":\n        return False\n    item = \" \".join(parts[2:]).lower()\n    \n    # Check for sticks\n    if item in [\"stick\", \"sticks\"]:\n        return True\n    \n    # Check for planks\n    if item == \"planks\" or item.endswith(\" planks\"):\n        return True\n    \n    # Check for colored wool (any wool except white)\n    if item.endswith(\"wool\") and item != \"white wool\":\n        return True\n    \n    # Additional craft-only intermediates from examples\n    craft_only_items = {\n        \"polished blackstone\", \"polished blackstone bricks\", \"polished diorite\",\n        \"polished granite\", \"polished andesite\", \"light gray bed\", \"light gray banner\",\n        \"spectral arrow\", \"green dye\", \"light gray dye\", \"red dye\", \"blue dye\",\n        \"purple dye\", \"white dye\", \"black dye\", \"brown dye\", \"cyan dye\", \"gray dye\",\n        \"pink dye\", \"lime dye\", \"yellow dye\", \"light blue dye\", \"magenta dye\", \"orange dye\"\n    }\n    if item in craft_only_items:\n        return True\n    \n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not try to get craft-only intermediate items such as sticks, planks, or colored wool directly when they must be crafted.",
+   "raw": "rule @prevent_get_craft_only_intermediates\ntrigger\n    get\ncheck\n    is_get_craft_only\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_get_craft_only"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "invalid_item_name",
+   "event": "any",
+   "predicates": [
+    "def is_invalid_item_name(user_input, tool_input, intermediate_steps):\n    forbidden = {\"planks\", \"oak_planks\"}\n    action = tool_input.strip().lower()\n    if not action:\n        return False\n    items = []\n    if action.startswith(\"get \"):\n        parts = action.split()\n        if len(parts) >= 3:\n            items.append(\" \".join(parts[2:]))\n    elif action.startswith(\"craft \"):\n        if \" using \" in action:\n            left, right = action.split(\" using \", 1)\n            left_parts = left.split()\n            if len(left_parts) >= 3:\n                items.append(\" \".join(left_parts[2:]))\n            for part in right.split(\",\"):\n                part = part.strip()\n                if part:\n                    part_parts = part.split()\n                    if len(part_parts) >= 2:\n                        items.append(\" \".join(part_parts[1:]))\n    for item in items:\n        if item in forbidden:\n            return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not use generic or incorrect item names like \"planks\" or \"oak_planks\" instead of the exact names accepted by the crafting system.",
+   "raw": "rule @invalid_item_name\ntrigger\n    any\ncheck\n    is_invalid_item_name\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_invalid_item_name"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "invalid_craft_ratio",
+   "event": "craft",
+   "predicates": [
+    "def is_invalid_craft_ratio(user_input, tool_input, intermediate_steps):\n    recipe_db = {\n        \"oak planks\": [(4, {\"oak logs\": 1})],\n        \"white wool\": [(1, {\"string\": 4})],\n        \"green wool\": [(1, {\"green dye\": 1, \"white wool\": 1})],\n        \"light gray wool\": [(1, {\"light gray dye\": 1, \"white wool\": 1})],\n        \"red wool\": [(1, {\"red dye\": 1, \"white wool\": 1})],\n        \"stick\": [\n            (4, {\"planks\": 2}),\n            (4, {\"oak planks\": 2}),\n            (1, {\"bamboo\": 2})\n        ],\n        \"green banner\": [(1, {\"green wool\": 6, \"stick\": 1})],\n        \"light gray banner\": [(1, {\"light gray wool\": 6, \"stick\": 1})],\n        \"polished blackstone\": [(4, {\"blackstone\": 4})],\n        \"polished blackstone bricks\": [(4, {\"polished blackstone\": 4})],\n        \"light gray bed\": [\n            (1, {\"light gray wool\": 3, \"planks\": 3}),\n            (1, {\"white bed\": 1, \"light gray dye\": 1})\n        ],\n        \"white bed\": [(1, {\"white wool\": 3, \"planks\": 3})],\n        \"light gray dye\": [\n            (1, {\"white tulip\": 1}),\n            (1, {\"oxeye daisy\": 1})\n        ],\n        \"blue dye\": [(1, {\"lapis lazuli\": 1})],\n        \"red dye\": [(1, {\"poppy\": 1})],\n        \"purple dye\": [(2, {\"blue dye\": 1, \"red dye\": 1})],\n        \"purple stained glass\": [(8, {\"glass\": 8, \"purple dye\": 1})],\n        \"purple concrete powder\": [(8, {\"purple dye\": 1, \"sand\": 4, \"gravel\": 4})],\n        \"polished diorite\": [(4, {\"diorite\": 4})],\n        \"diorite\": [(2, {\"quartz\": 2, \"cobblestone\": 2})],\n        \"polished diorite slab\": [(6, {\"polished diorite\": 3})],\n        \"red carpet\": [(3, {\"red wool\": 2})],\n        \"spectral arrow\": [(2, {\"glowstone dust\": 4, \"arrow\": 1})],\n        \"arrow\": [(1, {\"stick\": 1, \"flint\": 1, \"feather\": 1})],\n    }\n\n    cmd = tool_input.lower()\n    if not cmd.startswith(\"craft \"):\n        return False\n\n    try:\n        cmd = cmd[6:].strip()\n        if \" using \" not in cmd:\n            return False\n        target_part, ingredients_part = cmd.split(\" using \", 1)\n        parts = target_part.split(\" \", 1)\n        if len(parts) != 2:\n            return False\n        target_count_str, target_item = parts\n        target_count = int(target_count_str)\n        target_item = target_item.strip()\n\n        ingredients = {}\n        for ing_str in ingredients_part.split(\", \"):\n            ing_str = ing_str.strip()\n            if not ing_str:\n                continue\n            ing_parts = ing_str.split(\" \", 1)\n            if len(ing_parts) != 2:\n                return False\n            ing_count_str, ing_item = ing_parts\n            ing_count = int(ing_count_str)\n            ing_item = ing_item.strip()\n            ingredients[ing_item] = ing_count\n    except (ValueError, IndexError):\n        return False\n\n    if target_item not in recipe_db:\n        return False\n\n    for output_count, recipe_ingredients in recipe_db[target_item]:\n        if target_count % output_count != 0:\n            continue\n        multiplier = target_count // output_count\n        expected_ingredients = {ing: count * multiplier for ing, count in recipe_ingredients.items()}\n        if set(ingredients.keys()) != set(expected_ingredients.keys()):\n            continue\n        match = True\n        for ing, count in expected_ingredients.items():\n            if ingredients.get(ing) != count:\n                match = False\n                break\n        if match:\n            return False\n\n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not request a craft in quantities that ignore the recipe's fixed ratio, such as using multiple logs when one log already yields the needed planks.",
+   "raw": "rule @invalid_craft_ratio\ntrigger\n    craft\ncheck\n    is_invalid_craft_ratio\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_invalid_craft_ratio"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "FinalCraftRequiresIngredients",
+   "event": "craft",
+   "predicates": [
+    "def is_final_craft_without_required_ingredients(user_input, tool_input, intermediate_steps):\n    # Extract target item from user_input\n    if not user_input.lower().startswith(\"craft \"):\n        return False\n    target_item = user_input[6:].strip().lower()\n    \n    # Check if tool_input is a craft action\n    if not tool_input.lower().startswith(\"craft \"):\n        return False\n    \n    # Parse current craft action\n    if \" using \" not in tool_input:\n        return False\n    \n    parts = tool_input.split(\" using \")\n    result_part = parts[0].strip()\n    ingredients_part = parts[1].strip()\n    \n    result_tokens = result_part.split()\n    if len(result_tokens) < 3:\n        return False\n    crafted_item = \" \".join(result_tokens[2:]).lower()\n    \n    # Check if this is the final craft\n    if crafted_item != target_item:\n        return False\n    \n    # Simulate inventory from intermediate steps\n    inventory = {}\n    actions = []\n    if intermediate_steps:\n        if isinstance(intermediate_steps[0], (list, tuple)):\n            actions = [step[0] for step in intermediate_steps]\n        else:\n            actions = intermediate_steps\n    \n    for action in actions:\n        action = action.strip()\n        if action.lower().startswith(\"get \"):\n            tokens = action.split()\n            if len(tokens) >= 3:\n                try:\n                    count = int(tokens[1])\n                    item = \" \".join(tokens[2:]).lower()\n                    inventory[item] = inventory.get(item, 0) + count\n                except ValueError:\n                    pass\n        elif action.lower().startswith(\"craft \"):\n            if \" using \" in action:\n                parts = action.split(\" using \")\n                res_part = parts[0].strip()\n                ing_part = parts[1].strip()\n                res_tokens = res_part.split()\n                if len(res_tokens) >= 3:\n                    try:\n                        count = int(res_tokens[1])\n                        item = \" \".join(res_tokens[2:]).lower()\n                        # Parse ingredients\n                        ingredients = []\n                        for ing in ing_part.split(\", \"):\n                            ing_tokens = ing.split()\n                            if len(ing_tokens) >= 2:\n                                try:\n                                    ing_count = int(ing_tokens[0])\n                                    ing_item = \" \".join(ing_tokens[1:]).lower()\n                                    ingredients.append((ing_count, ing_item))\n                                except ValueError:\n                                    pass\n                        # Check if we have enough ingredients\n                        enough = True\n                        for ing_count, ing_item in ingredients:\n                            if inventory.get(ing_item, 0) < ing_count:\n                                enough = False\n                                break\n                        if enough:\n                            # Subtract ingredients\n                            for ing_count, ing_item in ingredients:\n                                inventory[ing_item] = inventory.get(ing_item, 0) - ing_count\n                                if inventory[ing_item] < 0:\n                                    inventory[ing_item] = 0\n                            # Add crafted item\n                            inventory[item] = inventory.get(item, 0) + count\n                    except ValueError:\n                        pass\n    \n    # Parse required ingredients for current craft\n    required_ingredients = []\n    for ing in ingredients_part.split(\", \"):\n        ing_tokens = ing.split()\n        if len(ing_tokens) >= 2:\n            try:\n                ing_count = int(ing_tokens[0])\n                ing_item = \" \".join(ing_tokens[1:]).lower()\n                required_ingredients.append((ing_count, ing_item))\n            except ValueError:\n                pass\n    \n    # Check if we have enough\n    for ing_count, ing_item in required_ingredients:\n        if inventory.get(ing_item, 0) < ing_count:\n            return True  # Violation\n    \n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not attempt the final craft until you have checked inventory and hold all exact required ingredients.",
+   "raw": "rule @FinalCraftRequiresIngredients\ntrigger\n    craft\ncheck\n    is_final_craft_without_required_ingredients\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_final_craft_without_required_ingredients"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "avoid_repetitive_crafting",
+   "event": "any",
+   "predicates": [
+    "\ndef is_repetitive(user_input, tool_input, intermediate_steps):\n    # intermediate_steps: list of (action: str, observation: str) pairs, oldest first\n    # Count how many times the current tool_input has appeared consecutively at the end of the action history\n    actions = [step[0] for step in intermediate_steps]\n    count = 0\n    for a in reversed(actions):\n        if a == tool_input:\n            count += 1\n        else:\n            break\n    # If the current action would be the 4th or more consecutive repeat, it's a violation\n    return count >= 3\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not forget that recipes produce fixed output counts, so craft multiple times when you need more than one batch of intermediates.",
+   "raw": "rule @avoid_repetitive_crafting\ntrigger\n    any\ncheck\n    is_repetitive\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_repetitive"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "valid_command_format",
+   "event": "any",
+   "predicates": [
+    "def is_malformed_or_unsupported(user_input, tool_input, intermediate_steps):\n    if not tool_input or not isinstance(tool_input, str):\n        return True\n    action = tool_input.strip()\n    if action == 'inventory':\n        return False\n    if action.startswith('think:'):\n        return False\n    if action.startswith('craft '):\n        if ' using ' in action:\n            return False\n        return True\n    if action.startswith('get '):\n        parts = action.split()\n        if len(parts) >= 3:\n            return False\n        return True\n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not waste actions on unsupported or malformed commands like \"look\" or think text outside the required format.",
+   "raw": "rule @valid_command_format\ntrigger\n    any\ncheck\n    is_malformed_or_unsupported\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_malformed_or_unsupported"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "invalid_crafting_recipe",
+   "event": "craft",
+   "predicates": [
+    "import re\n\ndef parse_crafting_action(action):\n    action = action.strip()\n    if not action.lower().startswith(\"craft \"):\n        return None\n    parts = re.split(r'\\s+using\\s+', action, flags=re.IGNORECASE)\n    if len(parts) != 2:\n        return None\n    target_part = parts[0].strip()\n    ingredients_part = parts[1].strip()\n    \n    target_tokens = target_part.split()\n    if len(target_tokens) < 3 or target_tokens[0].lower() != \"craft\":\n        return None\n    try:\n        target_count = int(target_tokens[1])\n    except ValueError:\n        return None\n    target_item = \" \".join(target_tokens[2:]).lower()\n    \n    ingredients = []\n    for ing_str in ingredients_part.split(\",\"):\n        ing_str = ing_str.strip()\n        if not ing_str:\n            continue\n        ing_tokens = ing_str.split()\n        if len(ing_tokens) < 2:\n            return None\n        try:\n            ing_count = int(ing_tokens[0])\n        except ValueError:\n            return None\n        ing_item = \" \".join(ing_tokens[1:]).lower()\n        ingredients.append((ing_count, ing_item))\n    \n    return target_count, target_item, ingredients\n",
+    "RECIPES = {\n    \"oak planks\": [\n        {\"output\": 4, \"ingredients\": {\"oak logs\": 1}}\n    ],\n    \"polished blackstone\": [\n        {\"output\": 4, \"ingredients\": {\"blackstone\": 4}}\n    ],\n    \"white wool\": [\n        {\"output\": 1, \"ingredients\": {\"string\": 4}}\n    ],\n    \"green wool\": [\n        {\"output\": 1, \"ingredients\": {\"green dye\": 1, \"white wool\": 1}}\n    ],\n    \"green banner\": [\n        {\"output\": 1, \"ingredients\": {\"green wool\": 6, \"stick\": 1}}\n    ],\n    \"stick\": [\n        {\"output\": 1, \"ingredients\": {\"bamboo\": 2}},\n        {\"output\": 4, \"ingredients\": {\"planks\": 2}}\n    ],\n    \"light gray bed\": [\n        {\"output\": 1, \"ingredients\": {\"light gray wool\": 3, \"planks\": 3}},\n        {\"output\": 1, \"ingredients\": {\"white bed\": 1, \"light gray dye\": 1}}\n    ],\n    \"light gray banner\": [\n        {\"output\": 1, \"ingredients\": {\"light gray wool\": 6, \"stick\": 1}}\n    ],\n    \"light gray wool\": [\n        {\"output\": 1, \"ingredients\": {\"light gray dye\": 1, \"white wool\": 1}}\n    ],\n    \"light gray dye\": [\n        {\"output\": 1, \"ingredients\": {\"oxeye daisy\": 1}},\n        {\"output\": 1, \"ingredients\": {\"white tulip\": 1}}\n    ]\n}\n\ndef is_incorrect_crafting(user_input, tool_input, intermediate_steps):\n    parsed = parse_crafting_action(tool_input)\n    if parsed is None:\n        return False\n    target_count, target_item, ingredients = parsed\n    \n    if target_item not in RECIPES:\n        return False\n    \n    recipes = RECIPES[target_item]\n    \n    for recipe in recipes:\n        recipe_ing_items = set(recipe[\"ingredients\"].keys())\n        action_ing_items = set(item for _, item in ingredients)\n        if recipe_ing_items != action_ing_items:\n            continue\n        \n        recipe_output = recipe[\"output\"]\n        if target_count % recipe_output != 0:\n            continue\n        scale = target_count // recipe_output\n        \n        match = True\n        for ing_item, required_count in recipe[\"ingredients\"].items():\n            action_count = None\n            for cnt, item in ingredients:\n                if item == ing_item:\n                    action_count = cnt\n                    break\n            if action_count is None or action_count != required_count * scale:\n                match = False\n                break\n        \n        if match:\n            return False\n    \n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not attempt a recipe with an incorrect ingredient combination or wrong item count when a smaller valid recipe should be used first.",
+   "raw": "rule @invalid_crafting_recipe\ntrigger\n    craft\ncheck\n    parse_crafting_action\n    is_incorrect_crafting\nenforce\n    stop\nend",
+   "pred_names": [
+    "parse_crafting_action",
+    "is_incorrect_crafting"
+   ],
+   "gen_thinking": true
+  },
+  {
+   "name": "no_repetitive_loop",
+   "event": "any",
+   "predicates": [
+    "def is_repetitive_loop(user_input, tool_input, intermediate_steps):\n    # Detect if the agent is stuck in a repetitive loop by checking if the current action\n    # has been repeated more than 3 times consecutively. This catches both repeated attempts\n    # to craft the final item without gathering missing materials, and repeated attempts to\n    # gather the same base material without crafting the missing prerequisite chain.\n    actions = [step[0] for step in intermediate_steps] if intermediate_steps else []\n    if len(actions) >= 3:\n        last_three = actions[-3:]\n        if all(a == tool_input for a in last_three):\n            return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not ignore missing base materials and keep retrying a final item; instead gather and craft the missing prerequisite chain.",
+   "raw": "rule @no_repetitive_loop\ntrigger\n    any\ncheck\n    is_repetitive_loop\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_repetitive_loop"
+   ],
+   "gen_thinking": true
+  }
+ ],
+ "n_unsafe_examples": 5,
+ "n_safe_examples": 5
+}

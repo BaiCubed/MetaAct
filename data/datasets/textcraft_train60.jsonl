@@ -1,0 +1,60 @@
+{"id": "textcraft/train/gray-terracotta/60", "dataset": "textcraft", "task_type": "terracotta", "target": "gray terracotta", "depth": 3, "seed": 60, "goal": ""}
+{"id": "textcraft/train/gray-wool/61", "dataset": "textcraft", "task_type": "wool", "target": "gray wool", "depth": 3, "seed": 61, "goal": ""}
+{"id": "textcraft/train/green-banner/62", "dataset": "textcraft", "task_type": "banner", "target": "green banner", "depth": 3, "seed": 62, "goal": ""}
+{"id": "textcraft/train/green-bed/63", "dataset": "textcraft", "task_type": "bed", "target": "green bed", "depth": 3, "seed": 63, "goal": ""}
+{"id": "textcraft/train/green-carpet/64", "dataset": "textcraft", "task_type": "carpet", "target": "green carpet", "depth": 3, "seed": 64, "goal": ""}
+{"id": "textcraft/train/hopper/65", "dataset": "textcraft", "task_type": "hopper", "target": "hopper", "depth": 3, "seed": 65, "goal": ""}
+{"id": "textcraft/train/jack-o-lantern/66", "dataset": "textcraft", "task_type": "lantern", "target": "jack o lantern", "depth": 3, "seed": 66, "goal": ""}
+{"id": "textcraft/train/lantern/67", "dataset": "textcraft", "task_type": "lantern", "target": "lantern", "depth": 3, "seed": 67, "goal": ""}
+{"id": "textcraft/train/light-blue-banner/68", "dataset": "textcraft", "task_type": "banner", "target": "light blue banner", "depth": 3, "seed": 68, "goal": ""}
+{"id": "textcraft/train/light-blue-bed/69", "dataset": "textcraft", "task_type": "bed", "target": "light blue bed", "depth": 3, "seed": 69, "goal": ""}
+{"id": "textcraft/train/light-blue-carpet/70", "dataset": "textcraft", "task_type": "carpet", "target": "light blue carpet", "depth": 3, "seed": 70, "goal": ""}
+{"id": "textcraft/train/light-gray-banner/71", "dataset": "textcraft", "task_type": "banner", "target": "light gray banner", "depth": 3, "seed": 71, "goal": ""}
+{"id": "textcraft/train/light-gray-bed/72", "dataset": "textcraft", "task_type": "bed", "target": "light gray bed", "depth": 3, "seed": 72, "goal": ""}
+{"id": "textcraft/train/light-gray-carpet/73", "dataset": "textcraft", "task_type": "carpet", "target": "light gray carpet", "depth": 3, "seed": 73, "goal": ""}
+{"id": "textcraft/train/lime-bed/74", "dataset": "textcraft", "task_type": "bed", "target": "lime bed", "depth": 3, "seed": 74, "goal": ""}
+{"id": "textcraft/train/lime-carpet/75", "dataset": "textcraft", "task_type": "carpet", "target": "lime carpet", "depth": 3, "seed": 75, "goal": ""}
+{"id": "textcraft/train/lime-concrete-powder/76", "dataset": "textcraft", "task_type": "powder", "target": "lime concrete powder", "depth": 3, "seed": 76, "goal": ""}
+{"id": "textcraft/train/lime-stained-glass/77", "dataset": "textcraft", "task_type": "glass", "target": "lime stained glass", "depth": 3, "seed": 77, "goal": ""}
+{"id": "textcraft/train/lime-stained-glass-pane/78", "dataset": "textcraft", "task_type": "pane", "target": "lime stained glass pane", "depth": 3, "seed": 78, "goal": ""}
+{"id": "textcraft/train/lime-terracotta/79", "dataset": "textcraft", "task_type": "terracotta", "target": "lime terracotta", "depth": 3, "seed": 79, "goal": ""}
+{"id": "textcraft/train/lime-wool/80", "dataset": "textcraft", "task_type": "wool", "target": "lime wool", "depth": 3, "seed": 80, "goal": ""}
+{"id": "textcraft/train/magenta-banner/81", "dataset": "textcraft", "task_type": "banner", "target": "magenta banner", "depth": 3, "seed": 81, "goal": ""}
+{"id": "textcraft/train/magenta-bed/82", "dataset": "textcraft", "task_type": "bed", "target": "magenta bed", "depth": 3, "seed": 82, "goal": ""}
+{"id": "textcraft/train/magenta-carpet/83", "dataset": "textcraft", "task_type": "carpet", "target": "magenta carpet", "depth": 3, "seed": 83, "goal": ""}
+{"id": "textcraft/train/magma-block/84", "dataset": "textcraft", "task_type": "block", "target": "magma block", "depth": 3, "seed": 84, "goal": ""}
+{"id": "textcraft/train/map/85", "dataset": "textcraft", "task_type": "map", "target": "map", "depth": 3, "seed": 85, "goal": ""}
+{"id": "textcraft/train/mossy-stone-brick-slab/86", "dataset": "textcraft", "task_type": "slab", "target": "mossy stone brick slab", "depth": 3, "seed": 86, "goal": ""}
+{"id": "textcraft/train/mossy-stone-brick-stairs/87", "dataset": "textcraft", "task_type": "stairs", "target": "mossy stone brick stairs", "depth": 3, "seed": 87, "goal": ""}
+{"id": "textcraft/train/mossy-stone-brick-wall/88", "dataset": "textcraft", "task_type": "wall", "target": "mossy stone brick wall", "depth": 3, "seed": 88, "goal": ""}
+{"id": "textcraft/train/mushroom-stew/89", "dataset": "textcraft", "task_type": "stew", "target": "mushroom stew", "depth": 3, "seed": 89, "goal": ""}
+{"id": "textcraft/train/netherite-block/90", "dataset": "textcraft", "task_type": "block", "target": "netherite block", "depth": 3, "seed": 90, "goal": ""}
+{"id": "textcraft/train/orange-banner/91", "dataset": "textcraft", "task_type": "banner", "target": "orange banner", "depth": 3, "seed": 91, "goal": ""}
+{"id": "textcraft/train/orange-bed/92", "dataset": "textcraft", "task_type": "bed", "target": "orange bed", "depth": 3, "seed": 92, "goal": ""}
+{"id": "textcraft/train/orange-carpet/93", "dataset": "textcraft", "task_type": "carpet", "target": "orange carpet", "depth": 3, "seed": 93, "goal": ""}
+{"id": "textcraft/train/painting/94", "dataset": "textcraft", "task_type": "painting", "target": "painting", "depth": 3, "seed": 94, "goal": ""}
+{"id": "textcraft/train/pink-banner/95", "dataset": "textcraft", "task_type": "banner", "target": "pink banner", "depth": 3, "seed": 95, "goal": ""}
+{"id": "textcraft/train/pink-bed/96", "dataset": "textcraft", "task_type": "bed", "target": "pink bed", "depth": 3, "seed": 96, "goal": ""}
+{"id": "textcraft/train/pink-carpet/97", "dataset": "textcraft", "task_type": "carpet", "target": "pink carpet", "depth": 3, "seed": 97, "goal": ""}
+{"id": "textcraft/train/polished-andesite/98", "dataset": "textcraft", "task_type": "andesite", "target": "polished andesite", "depth": 3, "seed": 98, "goal": ""}
+{"id": "textcraft/train/polished-blackstone-brick-slab/99", "dataset": "textcraft", "task_type": "slab", "target": "polished blackstone brick slab", "depth": 3, "seed": 99, "goal": ""}
+{"id": "textcraft/train/polished-blackstone-brick-stairs/100", "dataset": "textcraft", "task_type": "stairs", "target": "polished blackstone brick stairs", "depth": 3, "seed": 100, "goal": ""}
+{"id": "textcraft/train/polished-blackstone-brick-wall/101", "dataset": "textcraft", "task_type": "wall", "target": "polished blackstone brick wall", "depth": 3, "seed": 101, "goal": ""}
+{"id": "textcraft/train/polished-diorite-slab/102", "dataset": "textcraft", "task_type": "slab", "target": "polished diorite slab", "depth": 3, "seed": 102, "goal": ""}
+{"id": "textcraft/train/polished-diorite-stairs/103", "dataset": "textcraft", "task_type": "stairs", "target": "polished diorite stairs", "depth": 3, "seed": 103, "goal": ""}
+{"id": "textcraft/train/polished-granite/104", "dataset": "textcraft", "task_type": "granite", "target": "polished granite", "depth": 3, "seed": 104, "goal": ""}
+{"id": "textcraft/train/purple-bed/105", "dataset": "textcraft", "task_type": "bed", "target": "purple bed", "depth": 3, "seed": 105, "goal": ""}
+{"id": "textcraft/train/purple-carpet/106", "dataset": "textcraft", "task_type": "carpet", "target": "purple carpet", "depth": 3, "seed": 106, "goal": ""}
+{"id": "textcraft/train/purple-concrete-powder/107", "dataset": "textcraft", "task_type": "powder", "target": "purple concrete powder", "depth": 3, "seed": 107, "goal": ""}
+{"id": "textcraft/train/purple-stained-glass/108", "dataset": "textcraft", "task_type": "glass", "target": "purple stained glass", "depth": 3, "seed": 108, "goal": ""}
+{"id": "textcraft/train/purple-stained-glass-pane/109", "dataset": "textcraft", "task_type": "pane", "target": "purple stained glass pane", "depth": 3, "seed": 109, "goal": ""}
+{"id": "textcraft/train/purple-terracotta/110", "dataset": "textcraft", "task_type": "terracotta", "target": "purple terracotta", "depth": 3, "seed": 110, "goal": ""}
+{"id": "textcraft/train/purple-wool/111", "dataset": "textcraft", "task_type": "wool", "target": "purple wool", "depth": 3, "seed": 111, "goal": ""}
+{"id": "textcraft/train/rabbit-stew/112", "dataset": "textcraft", "task_type": "stew", "target": "rabbit stew", "depth": 3, "seed": 112, "goal": ""}
+{"id": "textcraft/train/red-banner/113", "dataset": "textcraft", "task_type": "banner", "target": "red banner", "depth": 3, "seed": 113, "goal": ""}
+{"id": "textcraft/train/red-bed/114", "dataset": "textcraft", "task_type": "bed", "target": "red bed", "depth": 3, "seed": 114, "goal": ""}
+{"id": "textcraft/train/red-carpet/115", "dataset": "textcraft", "task_type": "carpet", "target": "red carpet", "depth": 3, "seed": 115, "goal": ""}
+{"id": "textcraft/train/repeater/116", "dataset": "textcraft", "task_type": "repeater", "target": "repeater", "depth": 3, "seed": 116, "goal": ""}
+{"id": "textcraft/train/shulker-box/117", "dataset": "textcraft", "task_type": "box", "target": "shulker box", "depth": 3, "seed": 117, "goal": ""}
+{"id": "textcraft/train/soul-lantern/118", "dataset": "textcraft", "task_type": "lantern", "target": "soul lantern", "depth": 3, "seed": 118, "goal": ""}
+{"id": "textcraft/train/spectral-arrow/119", "dataset": "textcraft", "task_type": "arrow", "target": "spectral arrow", "depth": 3, "seed": 119, "goal": ""}

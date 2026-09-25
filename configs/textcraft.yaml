@@ -1,0 +1,41 @@
+llm:
+  provider: openai
+  model: deepseek-v4-flash
+  base_url: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  temperature: 0.0
+  max_tokens: 256
+  timeout_s: 120
+  max_retries: 4
+  backoff_s: 1.5
+
+env:
+  name: textcraft
+  max_steps: 50
+  retry_per_step: 2
+  history_window: 8
+  admissible_topk: 40
+
+thinking:
+  actor: false
+  planner: true
+  planner_effort: low
+  critic: true
+  critic_effort: low
+
+embodied:
+  planner_every_k: 10
+  critic_on_invalid: true
+
+eval:
+  dataset: data/datasets/textcraft_test60.jsonl
+  dev_dataset: data/datasets/textcraft_dev6.jsonl
+
+textcraft:
+  minecraft_dir: data/textcraft
+  admissible_cap: 2000
+
+
+embeddings:
+  provider: local
+  model: sentence-transformers/all-MiniLM-L6-v2

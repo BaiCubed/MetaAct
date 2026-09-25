@@ -1,0 +1,3014 @@
+{
+ "bench": "alf",
+ "K": 5,
+ "delta": 0.16,
+ "n_demos": 121,
+ "g_beh": {
+  "look_at_obj_in_light": {
+   "inventory()": [
+    "go to(shelf)",
+    "look()"
+   ],
+   "take(pillow, bed)": [
+    "go to(bed)",
+    "look(pillow, desklamp)",
+    "look()"
+   ],
+   "take(bowl, desk)": [
+    "go to(drawer)",
+    "go to(desk)"
+   ],
+   "take(cd, shelf)": [
+    "go to(shelf)",
+    "go to(sidetable)"
+   ],
+   "go to(garbagecan)": [
+    "go to(shelf)",
+    "go to(sidetable)"
+   ],
+   "go to(bed)": [
+    "look()",
+    "go to(shelf)"
+   ],
+   "go to(desk)": [
+    "go to(drawer)",
+    "open(drawer)",
+    "close(drawer)"
+   ],
+   "go to(dresser)": [
+    "go to(shelf)",
+    "go to(garbagecan)"
+   ],
+   "open(drawer)": [
+    "go to(drawer)"
+   ],
+   "look()": [
+    "go to(shelf)"
+   ],
+   "close(drawer)": [
+    "go to(drawer)",
+    "open(drawer)"
+   ],
+   "use(desklamp)": [
+    "go to(sidetable)"
+   ]
+  },
+  "pick_and_place_simple": {
+   "go to(sinkbasin)": [
+    "look()",
+    "go to(toilet)"
+   ],
+   "look()": [
+    "go to(shelf)",
+    "open(drawer)",
+    "close(drawer)"
+   ],
+   "take(spraybottle, toilet)": [
+    "look()",
+    "go to(toilet)"
+   ],
+   "go to(toilet)": [
+    "look()"
+   ],
+   "go to(coffeetable)": [
+    "go to(shelf)"
+   ],
+   "move(candle, toilet)": [
+    "go to(toilet)",
+    "look()"
+   ],
+   "move(mug, sidetable)": [
+    "go to(drawer)",
+    "go to(diningtable)",
+    "take(mug, diningtable)",
+    "go to(sidetable)"
+   ],
+   "move(spraybottle, toilet)": [
+    "go to(toilet)"
+   ],
+   "go to(sofa)": [
+    "look()",
+    "go to(sidetable)"
+   ],
+   "take(cellphone, dresser)": [
+    "go to(shelf)",
+    "go to(dresser)",
+    "look()"
+   ],
+   "go to(garbagecan)": [
+    "look()",
+    "go to(sidetable)",
+    "go to(toilet)"
+   ],
+   "open(drawer)": [
+    "go to(drawer)"
+   ],
+   "go to(microwave)": [
+    "look()",
+    "go to(sinkbasin)",
+    "take(egg, sinkbasin)",
+    "take(tomato, sinkbasin)"
+   ],
+   "take(mug, diningtable)": [
+    "go to(drawer)",
+    "close(drawer)",
+    "open(drawer)",
+    "go to(diningtable)"
+   ],
+   "close(drawer)": [
+    "open(drawer)",
+    "go to(drawer)"
+   ],
+   "go to(sidetable)": [
+    "look()"
+   ],
+   "move(toiletpaper, toiletpaperhanger)": [
+    "go to(toiletpaperhanger)"
+   ],
+   "go to(diningtable)": [
+    "go to(drawer)",
+    "close(drawer)",
+    "open(drawer)"
+   ],
+   "go to(toiletpaperhanger)": [
+    "look()"
+   ],
+   "go to(dresser)": [
+    "look()",
+    "go to(shelf)"
+   ],
+   "open(microwave)": [
+    "look()",
+    "go to(sinkbasin)",
+    "go to(microwave)"
+   ],
+   "go to(cart)": [
+    "go to(toilet)",
+    "go to(shelf)"
+   ],
+   "go to(countertop)": [
+    "look()",
+    "go to(toilet)",
+    "go to(drawer)"
+   ],
+   "go to(cabinet)": [
+    "go to(toilet)"
+   ],
+   "open(cabinet)": [
+    "go to(cabinet)"
+   ],
+   "go to(armchair)": [
+    "look()",
+    "go to(sofa)",
+    "go to(dresser)",
+    "go to(sidetable)"
+   ]
+  },
+  "pick_clean_then_place_in_recep": {
+   "go to(toaster)": [
+    "look()"
+   ],
+   "go to(toilet)": [
+    "look()",
+    "go to(sinkbasin)"
+   ],
+   "take(dishsponge, toilet)": [
+    "look()",
+    "go to(toilet)"
+   ],
+   "take(ladle, countertop)": [
+    "go to(countertop)"
+   ],
+   "go to(shelf)": [
+    "go to(stoveburner)",
+    "go to(sinkbasin)"
+   ],
+   "take(butterknife, countertop)": [
+    "go to(countertop)",
+    "close(drawer)"
+   ],
+   "clean(soapbar, sinkbasin)": [
+    "go to(sinkbasin)"
+   ],
+   "take(ladle, diningtable)": [
+    "close(drawer)",
+    "go to(drawer)",
+    "open(drawer)",
+    "go to(diningtable)"
+   ],
+   "move(ladle, diningtable)": [
+    "go to(diningtable)",
+    "take(ladle, diningtable)",
+    "go to(sinkbasin)",
+    "clean(ladle, sinkbasin)"
+   ],
+   "move(ladle, countertop)": [
+    "go to(countertop)",
+    "take(ladle, countertop)",
+    "go to(sinkbasin)",
+    "clean(ladle, sinkbasin)"
+   ],
+   "open(drawer)": [
+    "go to(drawer)"
+   ],
+   "close(drawer)": [
+    "go to(drawer)",
+    "open(drawer)"
+   ],
+   "go to(microwave)": [
+    "go to(stoveburner)",
+    "go to(sinkbasin)",
+    "go to(shelf)"
+   ],
+   "go to(garbagecan)": [
+    "go to(sinkbasin)",
+    "look()"
+   ],
+   "clean(butterknife, sinkbasin)": [
+    "go to(countertop)",
+    "go to(sinkbasin)"
+   ],
+   "clean(fork, sinkbasin)": [
+    "go to(countertop)",
+    "go to(sinkbasin)"
+   ],
+   "clean(plate, sinkbasin)": [
+    "go to(countertop)",
+    "go to(sinkbasin)"
+   ],
+   "move(soapbar, toilet)": [
+    "go to(toilet)",
+    "go to(sinkbasin)",
+    "clean(soapbar, sinkbasin)"
+   ],
+   "go to(stoveburner)": [
+    "look()",
+    "go to(toaster)"
+   ],
+   "clean(dishsponge, sinkbasin)": [
+    "look()",
+    "go to(toilet)",
+    "take(dishsponge, toilet)",
+    "go to(sinkbasin)"
+   ],
+   "close(cabinet)": [
+    "open(cabinet)",
+    "go to(cabinet)",
+    "look()"
+   ],
+   "clean(ladle, sinkbasin)": [
+    "go to(sinkbasin)"
+   ],
+   "open(microwave)": [
+    "go to(stoveburner)",
+    "go to(sinkbasin)",
+    "go to(microwave)",
+    "go to(shelf)"
+   ],
+   "go to(countertop)": [
+    "close(drawer)",
+    "open(drawer)"
+   ],
+   "open(cabinet)": [
+    "go to(cabinet)",
+    "look()"
+   ],
+   "go to(diningtable)": [
+    "close(drawer)",
+    "open(drawer)"
+   ],
+   "open(fridge)": [
+    "go to(fridge)"
+   ],
+   "close(microwave)": [
+    "go to(microwave)",
+    "open(microwave)"
+   ],
+   "go to(cabinet)": [
+    "look()"
+   ],
+   "move(butterknife, drawer)": [
+    "take(butterknife, countertop)",
+    "go to(sinkbasin)",
+    "clean(butterknife, sinkbasin)",
+    "go to(drawer)",
+    "open(drawer)"
+   ],
+   "close(fridge)": [
+    "go to(garbagecan)",
+    "go to(fridge)",
+    "open(fridge)"
+   ],
+   "clean(lettuce, sinkbasin)": [
+    "close(fridge)",
+    "go to(diningtable)",
+    "go to(sinkbasin)"
+   ],
+   "clean(cloth, sinkbasin)": [
+    "go to(sinkbasin)"
+   ],
+   "go to(fridge)": [
+    "go to(sinkbasin)",
+    "go to(garbagecan)"
+   ],
+   "go to(sinkbasin)": [
+    "look()"
+   ]
+  },
+  "pick_cool_then_place_in_recep": {
+   "go to(toaster)": [
+    "look()"
+   ],
+   "take(pan, stoveburner)": [
+    "go to(stoveburner)",
+    "go to(toaster)"
+   ],
+   "go to(shelf)": [
+    "go to(stoveburner)",
+    "go to(sinkbasin)"
+   ],
+   "go to(sinkbasin)": [
+    "go to(stoveburner)",
+    "look()"
+   ],
+   "cool(pan, fridge)": [
+    "go to(stoveburner)",
+    "take(pan, stoveburner)",
+    "go to(fridge)"
+   ],
+   "take(apple, countertop)": [
+    "go to(countertop)",
+    "go to(fridge)",
+    "open(fridge)",
+    "close(fridge)"
+   ],
+   "go to(sidetable)": [
+    "go to(stoveburner)",
+    "go to(sinkbasin)"
+   ],
+   "take(lettuce, countertop)": [
+    "go to(countertop)",
+    "close(fridge)"
+   ],
+   "cool(lettuce, fridge)": [
+    "go to(countertop)",
+    "take(lettuce, countertop)",
+    "go to(fridge)"
+   ],
+   "move(lettuce, countertop)": [
+    "go to(countertop)",
+    "take(lettuce, countertop)",
+    "go to(fridge)",
+    "cool(lettuce, fridge)"
+   ],
+   "open(drawer)": [
+    "go to(drawer)"
+   ],
+   "close(drawer)": [
+    "open(drawer)",
+    "go to(drawer)"
+   ],
+   "move(tomato, countertop)": [
+    "go to(countertop)",
+    "go to(fridge)",
+    "cool(tomato, fridge)"
+   ],
+   "go to(stoveburner)": [
+    "look()",
+    "go to(toaster)"
+   ],
+   "open(microwave)": [
+    "go to(microwave)",
+    "go to(sinkbasin)"
+   ],
+   "close(microwave)": [
+    "go to(microwave)",
+    "open(microwave)",
+    "go to(sinkbasin)",
+    "look()"
+   ],
+   "open(fridge)": [
+    "go to(garbagecan)",
+    "go to(fridge)",
+    "go to(microwave)",
+    "open(microwave)",
+    "close(microwave)"
+   ],
+   "close(fridge)": [
+    "go to(garbagecan)",
+    "go to(fridge)",
+    "open(fridge)"
+   ],
+   "cool(apple, fridge)": [
+    "go to(countertop)",
+    "go to(fridge)"
+   ],
+   "open(cabinet)": [
+    "go to(fridge)",
+    "go to(cabinet)"
+   ],
+   "cool(cup, fridge)": [
+    "go to(sinkbasin)",
+    "go to(fridge)"
+   ],
+   "cool(plate, fridge)": [
+    "go to(fridge)"
+   ],
+   "move(plate, cabinet)": [
+    "go to(fridge)",
+    "cool(plate, fridge)",
+    "go to(cabinet)"
+   ],
+   "take(tomato, garbagecan)": [
+    "go to(sinkbasin)",
+    "go to(microwave)",
+    "open(microwave)",
+    "close(microwave)",
+    "go to(garbagecan)"
+   ],
+   "cool(tomato, fridge)": [
+    "go to(fridge)"
+   ],
+   "move(tomato, microwave)": [
+    "go to(fridge)",
+    "cool(tomato, fridge)",
+    "go to(microwave)",
+    "open(microwave)"
+   ],
+   "move(apple, microwave)": [
+    "go to(fridge)",
+    "cool(apple, fridge)",
+    "go to(microwave)",
+    "open(microwave)"
+   ],
+   "go to(microwave)": [
+    "go to(sinkbasin)",
+    "look()"
+   ],
+   "go to(garbagecan)": [
+    "close(microwave)",
+    "go to(microwave)",
+    "open(microwave)"
+   ],
+   "go to(diningtable)": [
+    "go to(fridge)"
+   ]
+  },
+  "pick_heat_then_place_in_recep": {
+   "go to(toaster)": [
+    "look()"
+   ],
+   "go to(sidetable)": [
+    "go to(stoveburner)"
+   ],
+   "close(cabinet)": [
+    "look()",
+    "go to(cabinet)",
+    "open(cabinet)"
+   ],
+   "go to(sinkbasin)": [
+    "look()",
+    "go to(stoveburner)"
+   ],
+   "open(drawer)": [
+    "go to(drawer)"
+   ],
+   "close(drawer)": [
+    "go to(drawer)",
+    "open(drawer)"
+   ],
+   "go to(coffeemachine)": [
+    "go to(diningtable)",
+    "look()"
+   ],
+   "heat(potato, microwave)": [
+    "go to(countertop)",
+    "go to(microwave)"
+   ],
+   "go to(stoveburner)": [
+    "look()",
+    "go to(toaster)"
+   ],
+   "open(microwave)": [
+    "go to(sinkbasin)",
+    "go to(microwave)",
+    "look()"
+   ],
+   "open(cabinet)": [
+    "look()",
+    "go to(cabinet)"
+   ],
+   "close(microwave)": [
+    "go to(microwave)",
+    "open(microwave)",
+    "go to(sinkbasin)"
+   ],
+   "go to(cabinet)": [
+    "look()"
+   ],
+   "go to(garbagecan)": [
+    "go to(microwave)",
+    "open(microwave)",
+    "close(microwave)",
+    "go to(sinkbasin)"
+   ],
+   "go to(fridge)": [
+    "go to(microwave)"
+   ],
+   "open(fridge)": [
+    "go to(microwave)",
+    "go to(fridge)",
+    "go to(garbagecan)"
+   ],
+   "close(fridge)": [
+    "open(microwave)",
+    "close(microwave)",
+    "go to(garbagecan)",
+    "go to(fridge)",
+    "open(fridge)"
+   ],
+   "heat(mug, microwave)": [
+    "go to(microwave)"
+   ],
+   "move(mug, cabinet)": [
+    "go to(microwave)",
+    "heat(mug, microwave)",
+    "go to(cabinet)"
+   ],
+   "move(potato, fridge)": [
+    "go to(microwave)",
+    "heat(potato, microwave)",
+    "go to(fridge)"
+   ],
+   "take(tomato, fridge)": [
+    "open(microwave)",
+    "close(microwave)",
+    "go to(garbagecan)",
+    "go to(fridge)",
+    "open(fridge)"
+   ],
+   "heat(tomato, microwave)": [
+    "go to(microwave)"
+   ],
+   "move(tomato, fridge)": [
+    "go to(microwave)",
+    "heat(tomato, microwave)",
+    "go to(fridge)"
+   ],
+   "heat(egg, microwave)": [
+    "go to(countertop)",
+    "go to(microwave)"
+   ],
+   "take(mug, countertop)": [
+    "close(drawer)",
+    "go to(drawer)",
+    "go to(countertop)",
+    "go to(stoveburner)"
+   ],
+   "go to(shelf)": [
+    "close(drawer)",
+    "go to(stoveburner)",
+    "go to(sinkbasin)"
+   ],
+   "heat(plate, microwave)": [
+    "go to(countertop)",
+    "go to(microwave)"
+   ]
+  },
+  "pick_two_obj_and_place": {
+   "move(creditcard, dresser)": [
+    "look()",
+    "go to(dresser)"
+   ],
+   "take(creditcard, sidetable)": [
+    "go to(sidetable)"
+   ],
+   "go to(sidetable)": [
+    "look()"
+   ],
+   "help()": [
+    "look()",
+    "go to(garbagecan)"
+   ],
+   "inventory()": [
+    "look()",
+    "go to(garbagecan)"
+   ],
+   "go to(armchair)": [
+    "go to(dresser)",
+    "look()"
+   ],
+   "go to(bathtubbasin)": [
+    "look()"
+   ],
+   "take(soapbar, sinkbasin)": [
+    "go to(sinkbasin)"
+   ],
+   "take(spraybottle, shelf)": [
+    "look()",
+    "go to(shelf)"
+   ],
+   "examine(desk)": [
+    "look()",
+    "go to(desk)"
+   ],
+   "move(toiletpaper, toilet)": [
+    "look()",
+    "go to(toilet)",
+    "go to(toiletpaperhanger)"
+   ],
+   "go to(cabinet)": [
+    "go to(toilet)",
+    "look()"
+   ],
+   "open(cabinet)": [
+    "look()",
+    "go to(toilet)",
+    "go to(cabinet)"
+   ],
+   "open(drawer)": [
+    "go to(drawer)"
+   ],
+   "close(drawer)": [
+    "go to(drawer)",
+    "open(drawer)"
+   ],
+   "go to(toiletpaperhanger)": [
+    "look()"
+   ],
+   "go to(garbagecan)": [
+    "look()"
+   ],
+   "move(soapbar, garbagecan)": [
+    "look()",
+    "go to(garbagecan)"
+   ],
+   "take(watch, diningtable)": [
+    "go to(diningtable)",
+    "close(drawer)"
+   ],
+   "move(watch, dresser)": [
+    "go to(dresser)",
+    "go to(diningtable)",
+    "look()"
+   ],
+   "move(spraybottle, toilet)": [
+    "look()",
+    "go to(toilet)"
+   ],
+   "go to(toilet)": [
+    "look()"
+   ],
+   "go to(shelf)": [
+    "look()"
+   ],
+   "go to(sinkbasin)": [
+    "go to(toilet)"
+   ],
+   "take(book, bed)": [
+    "go to(bed)"
+   ],
+   "move(book, desk)": [
+    "look()",
+    "go to(desk)"
+   ],
+   "go to(dresser)": [
+    "look()"
+   ],
+   "go to(bed)": [
+    "go to(sidetable)",
+    "go to(desk)"
+   ],
+   "go to(diningtable)": [
+    "close(drawer)",
+    "go to(dresser)"
+   ],
+   "close(cabinet)": [
+    "go to(toilet)",
+    "look()",
+    "go to(cabinet)",
+    "open(cabinet)"
+   ],
+   "go to(desk)": [
+    "look()"
+   ]
+  }
+ },
+ "edge_strength": {
+  "look_at_obj_in_light::go to(shelf)->inventory()": 0.625,
+  "look_at_obj_in_light::go to(bed)->take(pillow, bed)": 0.6,
+  "look_at_obj_in_light::go to(drawer)->take(bowl, desk)": 0.6,
+  "look_at_obj_in_light::go to(shelf)->take(cd, shelf)": 0.571,
+  "look_at_obj_in_light::go to(shelf)->go to(garbagecan)": 0.542,
+  "look_at_obj_in_light::look()->go to(bed)": 0.444,
+  "look_at_obj_in_light::go to(drawer)->go to(desk)": 0.409,
+  "look_at_obj_in_light::go to(shelf)->go to(dresser)": 0.393,
+  "look_at_obj_in_light::go to(drawer)->open(drawer)": 0.38,
+  "look_at_obj_in_light::look()->inventory()": 0.375,
+  "look_at_obj_in_light::go to(shelf)->look()": 0.366,
+  "look_at_obj_in_light::go to(drawer)->close(drawer)": 0.36,
+  "look_at_obj_in_light::open(drawer)->close(drawer)": 0.32,
+  "look_at_obj_in_light::go to(sidetable)->take(cd, shelf)": 0.286,
+  "look_at_obj_in_light::open(drawer)->go to(desk)": 0.227,
+  "look_at_obj_in_light::close(drawer)->go to(desk)": 0.227,
+  "look_at_obj_in_light::go to(shelf)->go to(bed)": 0.222,
+  "look_at_obj_in_light::look(pillow, desklamp)->take(pillow, bed)": 0.2,
+  "look_at_obj_in_light::look()->take(pillow, bed)": 0.2,
+  "look_at_obj_in_light::go to(desk)->take(bowl, desk)": 0.2,
+  "look_at_obj_in_light::go to(sidetable)->use(desklamp)": 0.182,
+  "look_at_obj_in_light::go to(garbagecan)->go to(dresser)": 0.179,
+  "look_at_obj_in_light::go to(sidetable)->go to(garbagecan)": 0.167,
+  "pick_and_place_simple::look()->go to(sinkbasin)": 0.8,
+  "pick_and_place_simple::go to(shelf)->look()": 0.5,
+  "pick_and_place_simple::look()->take(spraybottle, toilet)": 0.5,
+  "pick_and_place_simple::go to(toilet)->take(spraybottle, toilet)": 0.5,
+  "pick_and_place_simple::look()->go to(toilet)": 0.459,
+  "pick_and_place_simple::go to(shelf)->go to(coffeetable)": 0.4,
+  "pick_and_place_simple::go to(toilet)->move(candle, toilet)": 0.4,
+  "pick_and_place_simple::go to(drawer)->move(mug, sidetable)": 0.4,
+  "pick_and_place_simple::go to(toilet)->move(spraybottle, toilet)": 0.4,
+  "pick_and_place_simple::look()->go to(sofa)": 0.375,
+  "pick_and_place_simple::go to(shelf)->take(cellphone, dresser)": 0.375,
+  "pick_and_place_simple::go to(dresser)->take(cellphone, dresser)": 0.375,
+  "pick_and_place_simple::look()->go to(garbagecan)": 0.333,
+  "pick_and_place_simple::go to(drawer)->open(drawer)": 0.333,
+  "pick_and_place_simple::look()->go to(microwave)": 0.333,
+  "pick_and_place_simple::go to(sinkbasin)->go to(microwave)": 0.333,
+  "pick_and_place_simple::go to(drawer)->take(mug, diningtable)": 0.333,
+  "pick_and_place_simple::open(drawer)->close(drawer)": 0.331,
+  "pick_and_place_simple::go to(drawer)->close(drawer)": 0.325,
+  "pick_and_place_simple::look()->go to(sidetable)": 0.306,
+  "pick_and_place_simple::go to(toiletpaperhanger)->move(toiletpaper, toiletpaperhanger)": 0.3,
+  "pick_and_place_simple::go to(drawer)->go to(diningtable)": 0.295,
+  "pick_and_place_simple::look()->go to(toiletpaperhanger)": 0.273,
+  "pick_and_place_simple::close(drawer)->take(mug, diningtable)": 0.267,
+  "pick_and_place_simple::look()->go to(dresser)": 0.261,
+  "pick_and_place_simple::go to(sidetable)->go to(sofa)": 0.25,
+  "pick_and_place_simple::close(drawer)->go to(diningtable)": 0.25,
+  "pick_and_place_simple::look()->take(cellphone, dresser)": 0.25,
+  "pick_and_place_simple::look()->open(microwave)": 0.25,
+  "pick_and_place_simple::go to(sinkbasin)->open(microwave)": 0.25,
+  "pick_and_place_simple::go to(microwave)->open(microwave)": 0.25,
+  "pick_and_place_simple::go to(toilet)->go to(cart)": 0.25,
+  "pick_and_place_simple::go to(shelf)->go to(cart)": 0.25,
+  "pick_and_place_simple::look()->go to(countertop)": 0.238,
+  "pick_and_place_simple::go to(toilet)->go to(countertop)": 0.238,
+  "pick_and_place_simple::go to(sidetable)->go to(garbagecan)": 0.233,
+  "pick_and_place_simple::go to(toilet)->go to(cabinet)": 0.231,
+  "pick_and_place_simple::open(drawer)->go to(diningtable)": 0.227,
+  "pick_and_place_simple::go to(cabinet)->open(cabinet)": 0.214,
+  "pick_and_place_simple::look()->move(candle, toilet)": 0.2,
+  "pick_and_place_simple::go to(toilet)->go to(sinkbasin)": 0.2,
+  "pick_and_place_simple::open(drawer)->take(mug, diningtable)": 0.2,
+  "pick_and_place_simple::go to(diningtable)->take(mug, diningtable)": 0.2,
+  "pick_and_place_simple::go to(diningtable)->move(mug, sidetable)": 0.2,
+  "pick_and_place_simple::take(mug, diningtable)->move(mug, sidetable)": 0.2,
+  "pick_and_place_simple::go to(sidetable)->move(mug, sidetable)": 0.2,
+  "pick_and_place_simple::go to(drawer)->go to(countertop)": 0.19,
+  "pick_and_place_simple::go to(shelf)->go to(dresser)": 0.174,
+  "pick_and_place_simple::go to(toilet)->go to(garbagecan)": 0.167,
+  "pick_and_place_simple::open(drawer)->look()": 0.167,
+  "pick_and_place_simple::close(drawer)->look()": 0.167,
+  "pick_and_place_simple::take(egg, sinkbasin)->go to(microwave)": 0.167,
+  "pick_and_place_simple::take(tomato, sinkbasin)->go to(microwave)": 0.167,
+  "pick_and_place_simple::look()->go to(armchair)": 0.167,
+  "pick_and_place_simple::go to(sofa)->go to(armchair)": 0.167,
+  "pick_and_place_simple::go to(dresser)->go to(armchair)": 0.167,
+  "pick_and_place_simple::go to(sidetable)->go to(armchair)": 0.167,
+  "pick_clean_then_place_in_recep::look()->go to(toaster)": 1.0,
+  "pick_clean_then_place_in_recep::look()->go to(toilet)": 0.5,
+  "pick_clean_then_place_in_recep::look()->take(dishsponge, toilet)": 0.5,
+  "pick_clean_then_place_in_recep::go to(toilet)->take(dishsponge, toilet)": 0.5,
+  "pick_clean_then_place_in_recep::go to(countertop)->take(ladle, countertop)": 0.5,
+  "pick_clean_then_place_in_recep::go to(stoveburner)->go to(shelf)": 0.474,
+  "pick_clean_then_place_in_recep::go to(countertop)->take(butterknife, countertop)": 0.467,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->clean(soapbar, sinkbasin)": 0.421,
+  "pick_clean_then_place_in_recep::close(drawer)->take(ladle, diningtable)": 0.4,
+  "pick_clean_then_place_in_recep::go to(diningtable)->move(ladle, diningtable)": 0.4,
+  "pick_clean_then_place_in_recep::go to(countertop)->move(ladle, countertop)": 0.4,
+  "pick_clean_then_place_in_recep::go to(drawer)->open(drawer)": 0.381,
+  "pick_clean_then_place_in_recep::go to(drawer)->close(drawer)": 0.374,
+  "pick_clean_then_place_in_recep::open(drawer)->close(drawer)": 0.367,
+  "pick_clean_then_place_in_recep::go to(stoveburner)->go to(microwave)": 0.353,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->go to(garbagecan)": 0.308,
+  "pick_clean_then_place_in_recep::go to(countertop)->clean(butterknife, sinkbasin)": 0.3,
+  "pick_clean_then_place_in_recep::go to(countertop)->clean(fork, sinkbasin)": 0.3,
+  "pick_clean_then_place_in_recep::go to(countertop)->clean(plate, sinkbasin)": 0.3,
+  "pick_clean_then_place_in_recep::go to(toilet)->move(soapbar, toilet)": 0.3,
+  "pick_clean_then_place_in_recep::close(drawer)->take(butterknife, countertop)": 0.267,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->go to(shelf)": 0.263,
+  "pick_clean_then_place_in_recep::look()->go to(stoveburner)": 0.26,
+  "pick_clean_then_place_in_recep::look()->clean(dishsponge, sinkbasin)": 0.25,
+  "pick_clean_then_place_in_recep::go to(toilet)->clean(dishsponge, sinkbasin)": 0.25,
+  "pick_clean_then_place_in_recep::take(dishsponge, toilet)->clean(dishsponge, sinkbasin)": 0.25,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->clean(dishsponge, sinkbasin)": 0.25,
+  "pick_clean_then_place_in_recep::open(cabinet)->close(cabinet)": 0.25,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->clean(ladle, sinkbasin)": 0.24,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->go to(microwave)": 0.235,
+  "pick_clean_then_place_in_recep::go to(cabinet)->close(cabinet)": 0.225,
+  "pick_clean_then_place_in_recep::go to(stoveburner)->open(microwave)": 0.222,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->open(microwave)": 0.222,
+  "pick_clean_then_place_in_recep::go to(microwave)->open(microwave)": 0.222,
+  "pick_clean_then_place_in_recep::close(drawer)->go to(countertop)": 0.221,
+  "pick_clean_then_place_in_recep::go to(cabinet)->open(cabinet)": 0.218,
+  "pick_clean_then_place_in_recep::close(drawer)->go to(diningtable)": 0.217,
+  "pick_clean_then_place_in_recep::go to(fridge)->open(fridge)": 0.211,
+  "pick_clean_then_place_in_recep::go to(microwave)->close(microwave)": 0.211,
+  "pick_clean_then_place_in_recep::open(microwave)->close(microwave)": 0.211,
+  "pick_clean_then_place_in_recep::look()->go to(cabinet)": 0.204,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->clean(butterknife, sinkbasin)": 0.2,
+  "pick_clean_then_place_in_recep::take(butterknife, countertop)->move(butterknife, drawer)": 0.2,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->move(butterknife, drawer)": 0.2,
+  "pick_clean_then_place_in_recep::clean(butterknife, sinkbasin)->move(butterknife, drawer)": 0.2,
+  "pick_clean_then_place_in_recep::go to(drawer)->move(butterknife, drawer)": 0.2,
+  "pick_clean_then_place_in_recep::open(drawer)->move(butterknife, drawer)": 0.2,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->clean(fork, sinkbasin)": 0.2,
+  "pick_clean_then_place_in_recep::go to(drawer)->take(ladle, diningtable)": 0.2,
+  "pick_clean_then_place_in_recep::open(drawer)->take(ladle, diningtable)": 0.2,
+  "pick_clean_then_place_in_recep::go to(diningtable)->take(ladle, diningtable)": 0.2,
+  "pick_clean_then_place_in_recep::take(ladle, diningtable)->move(ladle, diningtable)": 0.2,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->move(ladle, diningtable)": 0.2,
+  "pick_clean_then_place_in_recep::clean(ladle, sinkbasin)->move(ladle, diningtable)": 0.2,
+  "pick_clean_then_place_in_recep::go to(garbagecan)->close(fridge)": 0.2,
+  "pick_clean_then_place_in_recep::go to(fridge)->close(fridge)": 0.2,
+  "pick_clean_then_place_in_recep::open(fridge)->close(fridge)": 0.2,
+  "pick_clean_then_place_in_recep::close(fridge)->clean(lettuce, sinkbasin)": 0.2,
+  "pick_clean_then_place_in_recep::go to(diningtable)->clean(lettuce, sinkbasin)": 0.2,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->clean(lettuce, sinkbasin)": 0.2,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->clean(plate, sinkbasin)": 0.2,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->clean(cloth, sinkbasin)": 0.2,
+  "pick_clean_then_place_in_recep::take(ladle, countertop)->move(ladle, countertop)": 0.2,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->move(ladle, countertop)": 0.2,
+  "pick_clean_then_place_in_recep::clean(ladle, sinkbasin)->move(ladle, countertop)": 0.2,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->move(soapbar, toilet)": 0.2,
+  "pick_clean_then_place_in_recep::clean(soapbar, sinkbasin)->move(soapbar, toilet)": 0.2,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->go to(fridge)": 0.194,
+  "pick_clean_then_place_in_recep::look()->open(cabinet)": 0.182,
+  "pick_clean_then_place_in_recep::go to(toaster)->go to(stoveburner)": 0.18,
+  "pick_clean_then_place_in_recep::look()->go to(garbagecan)": 0.179,
+  "pick_clean_then_place_in_recep::open(drawer)->go to(countertop)": 0.176,
+  "pick_clean_then_place_in_recep::go to(shelf)->go to(microwave)": 0.176,
+  "pick_clean_then_place_in_recep::look()->close(cabinet)": 0.175,
+  "pick_clean_then_place_in_recep::look()->go to(sinkbasin)": 0.172,
+  "pick_clean_then_place_in_recep::go to(sinkbasin)->go to(toilet)": 0.167,
+  "pick_clean_then_place_in_recep::open(drawer)->go to(diningtable)": 0.167,
+  "pick_clean_then_place_in_recep::go to(garbagecan)->go to(fridge)": 0.167,
+  "pick_clean_then_place_in_recep::go to(shelf)->open(microwave)": 0.167,
+  "pick_cool_then_place_in_recep::look()->go to(toaster)": 1.0,
+  "pick_cool_then_place_in_recep::go to(stoveburner)->take(pan, stoveburner)": 0.615,
+  "pick_cool_then_place_in_recep::go to(stoveburner)->go to(shelf)": 0.6,
+  "pick_cool_then_place_in_recep::go to(stoveburner)->go to(sinkbasin)": 0.574,
+  "pick_cool_then_place_in_recep::go to(stoveburner)->cool(pan, fridge)": 0.467,
+  "pick_cool_then_place_in_recep::go to(countertop)->take(apple, countertop)": 0.4,
+  "pick_cool_then_place_in_recep::go to(stoveburner)->go to(sidetable)": 0.4,
+  "pick_cool_then_place_in_recep::go to(countertop)->take(lettuce, countertop)": 0.4,
+  "pick_cool_then_place_in_recep::go to(countertop)->cool(lettuce, fridge)": 0.4,
+  "pick_cool_then_place_in_recep::go to(countertop)->move(lettuce, countertop)": 0.4,
+  "pick_cool_then_place_in_recep::go to(drawer)->open(drawer)": 0.374,
+  "pick_cool_then_place_in_recep::open(drawer)->close(drawer)": 0.365,
+  "pick_cool_then_place_in_recep::go to(drawer)->close(drawer)": 0.357,
+  "pick_cool_then_place_in_recep::go to(countertop)->move(tomato, countertop)": 0.3,
+  "pick_cool_then_place_in_recep::look()->go to(sinkbasin)": 0.298,
+  "pick_cool_then_place_in_recep::look()->go to(stoveburner)": 0.29,
+  "pick_cool_then_place_in_recep::go to(toaster)->go to(stoveburner)": 0.269,
+  "pick_cool_then_place_in_recep::go to(microwave)->open(microwave)": 0.256,
+  "pick_cool_then_place_in_recep::go to(microwave)->close(microwave)": 0.237,
+  "pick_cool_then_place_in_recep::open(microwave)->close(microwave)": 0.237,
+  "pick_cool_then_place_in_recep::go to(toaster)->take(pan, stoveburner)": 0.231,
+  "pick_cool_then_place_in_recep::go to(garbagecan)->open(fridge)": 0.212,
+  "pick_cool_then_place_in_recep::go to(fridge)->open(fridge)": 0.212,
+  "pick_cool_then_place_in_recep::go to(garbagecan)->close(fridge)": 0.203,
+  "pick_cool_then_place_in_recep::go to(fridge)->close(fridge)": 0.203,
+  "pick_cool_then_place_in_recep::open(fridge)->close(fridge)": 0.203,
+  "pick_cool_then_place_in_recep::go to(fridge)->take(apple, countertop)": 0.2,
+  "pick_cool_then_place_in_recep::open(fridge)->take(apple, countertop)": 0.2,
+  "pick_cool_then_place_in_recep::close(fridge)->take(apple, countertop)": 0.2,
+  "pick_cool_then_place_in_recep::go to(countertop)->cool(apple, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->cool(apple, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::go to(sinkbasin)->go to(shelf)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->open(cabinet)": 0.2,
+  "pick_cool_then_place_in_recep::go to(cabinet)->open(cabinet)": 0.2,
+  "pick_cool_then_place_in_recep::go to(sinkbasin)->go to(sidetable)": 0.2,
+  "pick_cool_then_place_in_recep::go to(sinkbasin)->cool(cup, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->cool(cup, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::close(fridge)->take(lettuce, countertop)": 0.2,
+  "pick_cool_then_place_in_recep::take(lettuce, countertop)->cool(lettuce, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->cool(lettuce, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::take(lettuce, countertop)->move(lettuce, countertop)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->move(lettuce, countertop)": 0.2,
+  "pick_cool_then_place_in_recep::cool(lettuce, fridge)->move(lettuce, countertop)": 0.2,
+  "pick_cool_then_place_in_recep::take(pan, stoveburner)->cool(pan, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->cool(pan, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->cool(plate, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->move(plate, cabinet)": 0.2,
+  "pick_cool_then_place_in_recep::cool(plate, fridge)->move(plate, cabinet)": 0.2,
+  "pick_cool_then_place_in_recep::go to(cabinet)->move(plate, cabinet)": 0.2,
+  "pick_cool_then_place_in_recep::go to(sinkbasin)->take(tomato, garbagecan)": 0.2,
+  "pick_cool_then_place_in_recep::go to(microwave)->take(tomato, garbagecan)": 0.2,
+  "pick_cool_then_place_in_recep::open(microwave)->take(tomato, garbagecan)": 0.2,
+  "pick_cool_then_place_in_recep::close(microwave)->take(tomato, garbagecan)": 0.2,
+  "pick_cool_then_place_in_recep::go to(garbagecan)->take(tomato, garbagecan)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->cool(tomato, fridge)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->move(tomato, countertop)": 0.2,
+  "pick_cool_then_place_in_recep::cool(tomato, fridge)->move(tomato, countertop)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->move(tomato, microwave)": 0.2,
+  "pick_cool_then_place_in_recep::cool(tomato, fridge)->move(tomato, microwave)": 0.2,
+  "pick_cool_then_place_in_recep::go to(microwave)->move(tomato, microwave)": 0.2,
+  "pick_cool_then_place_in_recep::open(microwave)->move(tomato, microwave)": 0.2,
+  "pick_cool_then_place_in_recep::go to(fridge)->move(apple, microwave)": 0.2,
+  "pick_cool_then_place_in_recep::cool(apple, fridge)->move(apple, microwave)": 0.2,
+  "pick_cool_then_place_in_recep::go to(microwave)->move(apple, microwave)": 0.2,
+  "pick_cool_then_place_in_recep::open(microwave)->move(apple, microwave)": 0.2,
+  "pick_cool_then_place_in_recep::go to(sinkbasin)->go to(microwave)": 0.197,
+  "pick_cool_then_place_in_recep::go to(sinkbasin)->close(microwave)": 0.186,
+  "pick_cool_then_place_in_recep::go to(sinkbasin)->open(microwave)": 0.183,
+  "pick_cool_then_place_in_recep::close(microwave)->go to(garbagecan)": 0.179,
+  "pick_cool_then_place_in_recep::look()->go to(microwave)": 0.171,
+  "pick_cool_then_place_in_recep::look()->close(microwave)": 0.169,
+  "pick_cool_then_place_in_recep::go to(microwave)->go to(garbagecan)": 0.167,
+  "pick_cool_then_place_in_recep::open(microwave)->go to(garbagecan)": 0.167,
+  "pick_cool_then_place_in_recep::go to(microwave)->open(fridge)": 0.167,
+  "pick_cool_then_place_in_recep::open(microwave)->open(fridge)": 0.167,
+  "pick_cool_then_place_in_recep::close(microwave)->open(fridge)": 0.167,
+  "pick_cool_then_place_in_recep::go to(fridge)->go to(diningtable)": 0.167,
+  "pick_heat_then_place_in_recep::look()->go to(toaster)": 0.8,
+  "pick_heat_then_place_in_recep::go to(stoveburner)->go to(sidetable)": 0.55,
+  "pick_heat_then_place_in_recep::look()->close(cabinet)": 0.4,
+  "pick_heat_then_place_in_recep::look()->go to(sinkbasin)": 0.353,
+  "pick_heat_then_place_in_recep::go to(stoveburner)->go to(sinkbasin)": 0.353,
+  "pick_heat_then_place_in_recep::go to(drawer)->open(drawer)": 0.35,
+  "pick_heat_then_place_in_recep::go to(drawer)->close(drawer)": 0.34,
+  "pick_heat_then_place_in_recep::go to(diningtable)->go to(coffeemachine)": 0.333,
+  "pick_heat_then_place_in_recep::open(drawer)->close(drawer)": 0.33,
+  "pick_heat_then_place_in_recep::go to(countertop)->heat(potato, microwave)": 0.3,
+  "pick_heat_then_place_in_recep::look()->go to(stoveburner)": 0.286,
+  "pick_heat_then_place_in_recep::go to(sinkbasin)->open(microwave)": 0.269,
+  "pick_heat_then_place_in_recep::go to(microwave)->open(microwave)": 0.269,
+  "pick_heat_then_place_in_recep::look()->open(cabinet)": 0.25,
+  "pick_heat_then_place_in_recep::go to(microwave)->close(microwave)": 0.23,
+  "pick_heat_then_place_in_recep::open(microwave)->close(microwave)": 0.23,
+  "pick_heat_then_place_in_recep::look()->go to(coffeemachine)": 0.222,
+  "pick_heat_then_place_in_recep::go to(sinkbasin)->close(microwave)": 0.213,
+  "pick_heat_then_place_in_recep::look()->go to(cabinet)": 0.208,
+  "pick_heat_then_place_in_recep::go to(microwave)->go to(garbagecan)": 0.2,
+  "pick_heat_then_place_in_recep::open(microwave)->go to(garbagecan)": 0.2,
+  "pick_heat_then_place_in_recep::close(microwave)->go to(garbagecan)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->go to(fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->open(fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(fridge)->open(fridge)": 0.2,
+  "pick_heat_then_place_in_recep::open(microwave)->close(fridge)": 0.2,
+  "pick_heat_then_place_in_recep::close(microwave)->close(fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(garbagecan)->close(fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(fridge)->close(fridge)": 0.2,
+  "pick_heat_then_place_in_recep::open(fridge)->close(fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(cabinet)->open(cabinet)": 0.2,
+  "pick_heat_then_place_in_recep::go to(cabinet)->close(cabinet)": 0.2,
+  "pick_heat_then_place_in_recep::open(cabinet)->close(cabinet)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->heat(mug, microwave)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->move(mug, cabinet)": 0.2,
+  "pick_heat_then_place_in_recep::heat(mug, microwave)->move(mug, cabinet)": 0.2,
+  "pick_heat_then_place_in_recep::go to(cabinet)->move(mug, cabinet)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->heat(potato, microwave)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->move(potato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::heat(potato, microwave)->move(potato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(fridge)->move(potato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::open(microwave)->take(tomato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::close(microwave)->take(tomato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(garbagecan)->take(tomato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(fridge)->take(tomato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::open(fridge)->take(tomato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->heat(tomato, microwave)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->move(tomato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::heat(tomato, microwave)->move(tomato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(fridge)->move(tomato, fridge)": 0.2,
+  "pick_heat_then_place_in_recep::go to(countertop)->heat(egg, microwave)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->heat(egg, microwave)": 0.2,
+  "pick_heat_then_place_in_recep::close(drawer)->take(mug, countertop)": 0.2,
+  "pick_heat_then_place_in_recep::go to(drawer)->take(mug, countertop)": 0.2,
+  "pick_heat_then_place_in_recep::go to(countertop)->take(mug, countertop)": 0.2,
+  "pick_heat_then_place_in_recep::go to(stoveburner)->take(mug, countertop)": 0.2,
+  "pick_heat_then_place_in_recep::close(drawer)->go to(shelf)": 0.2,
+  "pick_heat_then_place_in_recep::go to(stoveburner)->go to(shelf)": 0.2,
+  "pick_heat_then_place_in_recep::go to(sinkbasin)->go to(shelf)": 0.2,
+  "pick_heat_then_place_in_recep::go to(countertop)->heat(plate, microwave)": 0.2,
+  "pick_heat_then_place_in_recep::go to(microwave)->heat(plate, microwave)": 0.2,
+  "pick_heat_then_place_in_recep::go to(toaster)->go to(stoveburner)": 0.198,
+  "pick_heat_then_place_in_recep::look()->open(microwave)": 0.192,
+  "pick_heat_then_place_in_recep::go to(garbagecan)->open(fridge)": 0.173,
+  "pick_heat_then_place_in_recep::go to(sinkbasin)->go to(garbagecan)": 0.171,
+  "pick_two_obj_and_place::look()->move(creditcard, dresser)": 0.444,
+  "pick_two_obj_and_place::go to(sidetable)->take(creditcard, sidetable)": 0.429,
+  "pick_two_obj_and_place::look()->go to(sidetable)": 0.409,
+  "pick_two_obj_and_place::look()->help()": 0.4,
+  "pick_two_obj_and_place::look()->inventory()": 0.4,
+  "pick_two_obj_and_place::go to(dresser)->go to(armchair)": 0.4,
+  "pick_two_obj_and_place::look()->go to(armchair)": 0.4,
+  "pick_two_obj_and_place::look()->go to(bathtubbasin)": 0.4,
+  "pick_two_obj_and_place::go to(sinkbasin)->take(soapbar, sinkbasin)": 0.375,
+  "pick_two_obj_and_place::look()->take(spraybottle, shelf)": 0.375,
+  "pick_two_obj_and_place::go to(shelf)->take(spraybottle, shelf)": 0.375,
+  "pick_two_obj_and_place::look()->examine(desk)": 0.35,
+  "pick_two_obj_and_place::look()->move(toiletpaper, toilet)": 0.333,
+  "pick_two_obj_and_place::go to(toilet)->move(toiletpaper, toilet)": 0.333,
+  "pick_two_obj_and_place::go to(toilet)->go to(cabinet)": 0.333,
+  "pick_two_obj_and_place::look()->go to(cabinet)": 0.333,
+  "pick_two_obj_and_place::look()->open(cabinet)": 0.333,
+  "pick_two_obj_and_place::go to(drawer)->open(drawer)": 0.314,
+  "pick_two_obj_and_place::go to(drawer)->close(drawer)": 0.314,
+  "pick_two_obj_and_place::open(drawer)->close(drawer)": 0.314,
+  "pick_two_obj_and_place::look()->go to(toiletpaperhanger)": 0.308,
+  "pick_two_obj_and_place::look()->go to(garbagecan)": 0.306,
+  "pick_two_obj_and_place::go to(desk)->examine(desk)": 0.3,
+  "pick_two_obj_and_place::look()->move(soapbar, garbagecan)": 0.3,
+  "pick_two_obj_and_place::go to(diningtable)->take(watch, diningtable)": 0.3,
+  "pick_two_obj_and_place::go to(dresser)->move(watch, dresser)": 0.3,
+  "pick_two_obj_and_place::look()->move(spraybottle, toilet)": 0.3,
+  "pick_two_obj_and_place::go to(toilet)->move(spraybottle, toilet)": 0.3,
+  "pick_two_obj_and_place::look()->go to(toilet)": 0.297,
+  "pick_two_obj_and_place::look()->go to(shelf)": 0.296,
+  "pick_two_obj_and_place::go to(toilet)->go to(sinkbasin)": 0.286,
+  "pick_two_obj_and_place::go to(bed)->take(book, bed)": 0.267,
+  "pick_two_obj_and_place::look()->move(book, desk)": 0.263,
+  "pick_two_obj_and_place::look()->go to(dresser)": 0.258,
+  "pick_two_obj_and_place::go to(dresser)->move(creditcard, dresser)": 0.222,
+  "pick_two_obj_and_place::go to(toiletpaperhanger)->move(toiletpaper, toilet)": 0.222,
+  "pick_two_obj_and_place::go to(desk)->move(book, desk)": 0.211,
+  "pick_two_obj_and_place::go to(sidetable)->go to(bed)": 0.2,
+  "pick_two_obj_and_place::go to(desk)->go to(bed)": 0.2,
+  "pick_two_obj_and_place::go to(garbagecan)->help()": 0.2,
+  "pick_two_obj_and_place::go to(garbagecan)->move(soapbar, garbagecan)": 0.2,
+  "pick_two_obj_and_place::go to(garbagecan)->inventory()": 0.2,
+  "pick_two_obj_and_place::close(drawer)->go to(diningtable)": 0.2,
+  "pick_two_obj_and_place::go to(dresser)->go to(diningtable)": 0.2,
+  "pick_two_obj_and_place::close(drawer)->take(watch, diningtable)": 0.2,
+  "pick_two_obj_and_place::go to(diningtable)->move(watch, dresser)": 0.2,
+  "pick_two_obj_and_place::look()->move(watch, dresser)": 0.2,
+  "pick_two_obj_and_place::go to(toilet)->open(cabinet)": 0.2,
+  "pick_two_obj_and_place::go to(cabinet)->open(cabinet)": 0.2,
+  "pick_two_obj_and_place::go to(toilet)->close(cabinet)": 0.2,
+  "pick_two_obj_and_place::look()->close(cabinet)": 0.2,
+  "pick_two_obj_and_place::go to(cabinet)->close(cabinet)": 0.2,
+  "pick_two_obj_and_place::open(cabinet)->close(cabinet)": 0.2,
+  "pick_two_obj_and_place::look()->go to(desk)": 0.19
+ },
+ "free_flow": [
+  "go to(toaster)",
+  "go to(toilet)",
+  "look()"
+ ],
+ "e1_affordance": {
+  "alarmclock": [
+   "look at",
+   "take"
+  ],
+  "desklamp": [
+   "look",
+   "look at",
+   "use"
+  ],
+  "sidetable": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "box": [
+   "look",
+   "move",
+   "take"
+  ],
+  "sofa": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "ottoman": [
+   "go to"
+  ],
+  "garbagecan": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "dresser": [
+   "examine",
+   "go to",
+   "move",
+   "take"
+  ],
+  "drawer": [
+   "close",
+   "examine",
+   "go to",
+   "move",
+   "open",
+   "take"
+  ],
+  "diningtable": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "cd": [
+   "look",
+   "take"
+  ],
+  "shelf": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "pillow": [
+   "look",
+   "take"
+  ],
+  "bed": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "vase": [
+   "move",
+   "take"
+  ],
+  "desk": [
+   "examine",
+   "go to",
+   "move",
+   "take"
+  ],
+  "tvstand": [
+   "go to"
+  ],
+  "bowl": [
+   "cool",
+   "move",
+   "take"
+  ],
+  "coffeetable": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "toilet": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "countertop": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "candle": [
+   "move",
+   "take"
+  ],
+  "cellphone": [
+   "move",
+   "take"
+  ],
+  "sinkbasin": [
+   "clean",
+   "go to",
+   "take"
+  ],
+  "egg": [
+   "cool",
+   "heat",
+   "move",
+   "take"
+  ],
+  "microwave": [
+   "close",
+   "go to",
+   "heat",
+   "move",
+   "open",
+   "take"
+  ],
+  "mug": [
+   "clean",
+   "cool",
+   "heat",
+   "move",
+   "take"
+  ],
+  "pencil": [
+   "move",
+   "take"
+  ],
+  "remotecontrol": [
+   "move",
+   "take"
+  ],
+  "soapbottle": [
+   "move",
+   "take"
+  ],
+  "spraybottle": [
+   "examine",
+   "move",
+   "take"
+  ],
+  "toiletpaperhanger": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "cabinet": [
+   "close",
+   "go to",
+   "move",
+   "open",
+   "take"
+  ],
+  "toiletpaper": [
+   "move",
+   "take"
+  ],
+  "butterknife": [
+   "clean",
+   "move",
+   "take"
+  ],
+  "dishsponge": [
+   "clean",
+   "move",
+   "take"
+  ],
+  "cart": [
+   "go to",
+   "move"
+  ],
+  "fork": [
+   "clean",
+   "move",
+   "take"
+  ],
+  "ladle": [
+   "clean",
+   "move",
+   "take"
+  ],
+  "fridge": [
+   "close",
+   "cool",
+   "go to",
+   "move",
+   "open",
+   "take"
+  ],
+  "lettuce": [
+   "clean",
+   "cool",
+   "move",
+   "take"
+  ],
+  "toaster": [
+   "go to"
+  ],
+  "stoveburner": [
+   "examine",
+   "go to",
+   "move",
+   "take"
+  ],
+  "plate": [
+   "clean",
+   "cool",
+   "heat",
+   "move",
+   "take"
+  ],
+  "soapbar": [
+   "clean",
+   "move",
+   "take"
+  ],
+  "spatula": [
+   "clean",
+   "move",
+   "take"
+  ],
+  "apple": [
+   "cool",
+   "heat",
+   "move",
+   "take"
+  ],
+  "cup": [
+   "cool",
+   "move",
+   "take"
+  ],
+  "pan": [
+   "cool",
+   "move",
+   "take"
+  ],
+  "tomato": [
+   "clean",
+   "cool",
+   "heat",
+   "move",
+   "take"
+  ],
+  "coffeemachine": [
+   "go to",
+   "move",
+   "take"
+  ],
+  "potato": [
+   "heat",
+   "move",
+   "take"
+  ],
+  "book": [
+   "move",
+   "take"
+  ],
+  "safe": [
+   "close",
+   "go to",
+   "open"
+  ],
+  "towelholder": [
+   "go to"
+  ],
+  "watch": [
+   "move",
+   "take"
+  ],
+  "armchair": [
+   "go to",
+   "move"
+  ],
+  "keychain": [
+   "take"
+  ],
+  "creditcard": [
+   "examine",
+   "move",
+   "take"
+  ],
+  "knife": [
+   "move",
+   "take"
+  ],
+  "handtowelholder": [
+   "go to"
+  ],
+  "cloth": [
+   "clean",
+   "move",
+   "take"
+  ],
+  "bread": [
+   "cool",
+   "move",
+   "take"
+  ],
+  "bathtubbasin": [
+   "go to"
+  ],
+  "laptop": [
+   "look",
+   "take"
+  ],
+  "statue": [
+   "take"
+  ],
+  "laundryhamper": [
+   "go to"
+  ],
+  "newspaper": [
+   "move",
+   "take"
+  ],
+  "tissuebox": [
+   "move",
+   "take"
+  ],
+  "winebottle": [
+   "cool",
+   "move",
+   "take"
+  ],
+  "pot": [
+   "cool",
+   "move",
+   "take"
+  ],
+  "agent": [
+   "clean",
+   "close",
+   "cool",
+   "examine",
+   "go to",
+   "heat",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "take",
+   "use"
+  ],
+  "clean": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "close": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "cool": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "curtains": [
+   "clean",
+   "close",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "take",
+   "use"
+  ],
+  "examine": [
+   "look",
+   "look at",
+   "use"
+  ],
+  "glassbottle": [
+   "clean",
+   "close",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "take",
+   "use"
+  ],
+  "go to": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "handtowel": [
+   "clean",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "take",
+   "use"
+  ],
+  "heat": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "houseplant": [
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "take",
+   "use"
+  ],
+  "inventory": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "kettle": [
+   "clean",
+   "examine",
+   "heat",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "take",
+   "use"
+  ],
+  "look": [
+   "examine",
+   "look at",
+   "use"
+  ],
+  "mirror": [
+   "clean",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "take",
+   "use"
+  ],
+  "move": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "open": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "papertowelroll": [
+   "clean",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "take",
+   "use"
+  ],
+  "pen": [
+   "close",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "take",
+   "use"
+  ],
+  "peppershaker": [
+   "close",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "take",
+   "use"
+  ],
+  "room": [
+   "clean",
+   "close",
+   "cool",
+   "examine",
+   "go to",
+   "heat",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "use"
+  ],
+  "saltshaker": [
+   "close",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "take",
+   "use"
+  ],
+  "showerglass": [
+   "clean",
+   "close",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "use"
+  ],
+  "sink": [
+   "clean",
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "slice": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "spoon": [
+   "clean",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "take",
+   "use"
+  ],
+  "take": [
+   "examine",
+   "look",
+   "look at",
+   "use"
+  ],
+  "teddybear": [
+   "clean",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "take",
+   "use"
+  ],
+  "television": [
+   "close",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "take",
+   "use"
+  ],
+  "towel": [
+   "clean",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "take",
+   "use"
+  ],
+  "use": [
+   "examine",
+   "look",
+   "look at"
+  ],
+  "window": [
+   "clean",
+   "close",
+   "examine",
+   "look",
+   "look at",
+   "move",
+   "open",
+   "use"
+  ]
+ },
+ "object_verbs": [
+  "clean",
+  "close",
+  "cool",
+  "examine",
+  "go to",
+  "heat",
+  "look",
+  "look at",
+  "move",
+  "open",
+  "take",
+  "use"
+ ],
+ "e2_preconditions": {
+  "go to|0": [
+   "exists"
+  ],
+  "take|0": [
+   "exists"
+  ],
+  "take|1": [
+   "exists"
+  ],
+  "use|0": [
+   "exists",
+   "rel:on"
+  ],
+  "look|1": [
+   "exists"
+  ],
+  "open|0": [
+   "exists",
+   "prop:closed"
+  ],
+  "close|0": [
+   "exists",
+   "prop:open"
+  ],
+  "examine|0": [
+   "exists"
+  ],
+  "move|0": [
+   "exists"
+  ],
+  "move|1": [
+   "exists"
+  ],
+  "clean|0": [
+   "exists"
+  ],
+  "clean|1": [
+   "exists"
+  ],
+  "cool|0": [
+   "exists"
+  ],
+  "cool|1": [
+   "exists",
+   "prop:closed"
+  ],
+  "heat|0": [
+   "exists"
+  ],
+  "heat|1": [
+   "exists",
+   "prop:closed"
+  ]
+ },
+ "e3_lifecycle": {
+  "move|0|butterknife": [
+   "clean"
+  ],
+  "move|0|dishsponge": [
+   "clean"
+  ],
+  "move|0|lettuce": [
+   "clean",
+   "cool",
+   "cooled"
+  ],
+  "move|0|soapbar": [
+   "clean"
+  ],
+  "move|0|apple": [
+   "cool",
+   "cooled",
+   "heated"
+  ],
+  "move|0|cup": [
+   "cool"
+  ],
+  "move|0|pan": [
+   "cool",
+   "cooled"
+  ],
+  "move|0|plate": [
+   "cool",
+   "cooled",
+   "hot"
+  ],
+  "move|0|tomato": [
+   "clean",
+   "cool",
+   "cooled",
+   "heated",
+   "hot"
+  ],
+  "move|0|mug": [
+   "heated",
+   "hot"
+  ],
+  "move|0|egg": [
+   "cool",
+   "heated",
+   "hot"
+  ]
+ },
+ "effects": {
+  "go to": {
+   "appears:soapbottle": 49,
+   "appears:bread": 38,
+   "appears:spatula": 36,
+   "appears:fork": 34,
+   "appears:cup": 32,
+   "appears:dishsponge": 32,
+   "appears:lettuce": 31,
+   "appears:tomato": 31,
+   "appears:mug": 30,
+   "appears:apple": 28
+  },
+  "open": {
+   "appears:potato": 17,
+   "appears:bowl": 14,
+   "appears:egg": 13,
+   "appears:lettuce": 12,
+   "appears:apple": 10,
+   "appears:plate": 9,
+   "appears:tomato": 9,
+   "appears:cup": 9,
+   "appears:mug": 9,
+   "appears:knife": 8
+  },
+  "clean": {
+   "state:soapbar->clean": 4,
+   "state:butterknife->clean": 3,
+   "state:dishsponge->clean": 2,
+   "state:lettuce->clean": 2,
+   "state:spatula->clean": 1,
+   "state:tomato->clean": 1,
+   "state:cloth->clean": 1,
+   "state:fork->clean": 1
+  },
+  "cool": {
+   "state:tomato->cool": 3,
+   "state:apple->cool": 2,
+   "state:cup->cool": 2,
+   "state:plate->cool": 2,
+   "state:tomato->cooled": 2,
+   "state:apple->cooled": 2,
+   "state:pan->cooled": 2,
+   "state:bowl->cool": 1,
+   "state:lettuce->cool": 1,
+   "state:pan->cool": 1
+  },
+  "heat": {
+   "state:mug->hot": 2,
+   "state:plate->hot": 2,
+   "state:apple->heated": 1,
+   "state:mug->heated": 1,
+   "state:potato->hot": 1,
+   "state:egg->heated": 1,
+   "state:egg->hot": 1,
+   "state:tomato->heated": 1,
+   "state:tomato->hot": 1
+  },
+  "move": {
+   "state:apple->raw": 1
+  },
+  "help": {
+   "appears:heat": 1,
+   "appears:clean": 1,
+   "appears:slice": 1,
+   "appears:inventory": 1,
+   "appears:take": 1,
+   "appears:close": 1,
+   "appears:examine": 1,
+   "appears:use": 1,
+   "appears:go to": 1,
+   "appears:look": 1
+  }
+ },
+ "completion": {
+  "agent": {
+   "triplets": [
+    [
+     "agent",
+     "CapableOf",
+     "move"
+    ],
+    [
+     "agent",
+     "CapableOf",
+     "look"
+    ],
+    [
+     "agent",
+     "CapableOf",
+     "take"
+    ],
+    [
+     "agent",
+     "CapableOf",
+     "use"
+    ],
+    [
+     "agent",
+     "CapableOf",
+     "examine"
+    ],
+    [
+     "agent",
+     "CapableOf",
+     "open"
+    ],
+    [
+     "agent",
+     "CapableOf",
+     "close"
+    ],
+    [
+     "agent",
+     "CapableOf",
+     "clean"
+    ],
+    [
+     "agent",
+     "CapableOf",
+     "heat"
+    ],
+    [
+     "agent",
+     "CapableOf",
+     "cool"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "close",
+    "cool",
+    "examine",
+    "go to",
+    "heat",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "take",
+    "use"
+   ]
+  },
+  "clean": {
+   "triplets": [
+    [
+     "clean",
+     "UsedFor",
+     "remove dirt"
+    ],
+    [
+     "clean",
+     "HasProperty",
+     "hygienic"
+    ],
+    [
+     "clean",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "close": {
+   "triplets": [
+    [
+     "close",
+     "UsedFor",
+     "shut"
+    ],
+    [
+     "close",
+     "HasProperty",
+     "proximity"
+    ],
+    [
+     "close",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "cool": {
+   "triplets": [
+    [
+     "cool",
+     "UsedFor",
+     "lower temperature"
+    ],
+    [
+     "cool",
+     "HasProperty",
+     "cold"
+    ],
+    [
+     "cool",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "curtains": {
+   "triplets": [
+    [
+     "curtains",
+     "UsedFor",
+     "block light"
+    ],
+    [
+     "curtains",
+     "CapableOf",
+     "be opened"
+    ],
+    [
+     "curtains",
+     "CapableOf",
+     "be closed"
+    ],
+    [
+     "curtains",
+     "HasProperty",
+     "fabric"
+    ],
+    [
+     "curtains",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "curtains",
+     "ReceivesAction",
+     "moved"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "close",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "take",
+    "use"
+   ]
+  },
+  "examine": {
+   "triplets": [
+    [
+     "examine",
+     "UsedFor",
+     "inspect"
+    ],
+    [
+     "examine",
+     "HasProperty",
+     "attentive"
+    ],
+    [
+     "examine",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "glassbottle": {
+   "triplets": [
+    [
+     "glassbottle",
+     "UsedFor",
+     "hold liquid"
+    ],
+    [
+     "glassbottle",
+     "HasProperty",
+     "fragile"
+    ],
+    [
+     "glassbottle",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "glassbottle",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "glassbottle",
+     "ReceivesAction",
+     "moved"
+    ],
+    [
+     "glassbottle",
+     "ReceivesAction",
+     "opened"
+    ],
+    [
+     "glassbottle",
+     "ReceivesAction",
+     "closed"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "close",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "take",
+    "use"
+   ]
+  },
+  "go to": {
+   "triplets": [
+    [
+     "go to",
+     "UsedFor",
+     "travel"
+    ],
+    [
+     "go to",
+     "HasProperty",
+     "directional"
+    ],
+    [
+     "go to",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "handtowel": {
+   "triplets": [
+    [
+     "handtowel",
+     "UsedFor",
+     "dry hands"
+    ],
+    [
+     "handtowel",
+     "HasProperty",
+     "absorbent"
+    ],
+    [
+     "handtowel",
+     "HasProperty",
+     "fabric"
+    ],
+    [
+     "handtowel",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "handtowel",
+     "ReceivesAction",
+     "moved"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "take",
+    "use"
+   ]
+  },
+  "heat": {
+   "triplets": [
+    [
+     "heat",
+     "UsedFor",
+     "raise temperature"
+    ],
+    [
+     "heat",
+     "HasProperty",
+     "hot"
+    ],
+    [
+     "heat",
+     "ReceivesAction",
+     "applied"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "houseplant": {
+   "triplets": [
+    [
+     "houseplant",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "houseplant",
+     "CapableOf",
+     "grow"
+    ],
+    [
+     "houseplant",
+     "HasProperty",
+     "living"
+    ],
+    [
+     "houseplant",
+     "ReceivesAction",
+     "watered"
+    ],
+    [
+     "houseplant",
+     "ReceivesAction",
+     "moved"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "take",
+    "use"
+   ]
+  },
+  "inventory": {
+   "triplets": [
+    [
+     "inventory",
+     "UsedFor",
+     "track items"
+    ],
+    [
+     "inventory",
+     "HasProperty",
+     "list"
+    ],
+    [
+     "inventory",
+     "ReceivesAction",
+     "examined"
+    ],
+    [
+     "inventory",
+     "ReceivesAction",
+     "updated"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "kettle": {
+   "triplets": [
+    [
+     "kettle",
+     "UsedFor",
+     "boil water"
+    ],
+    [
+     "kettle",
+     "CapableOf",
+     "heat water"
+    ],
+    [
+     "kettle",
+     "HasProperty",
+     "metal"
+    ],
+    [
+     "kettle",
+     "ReceivesAction",
+     "filled"
+    ],
+    [
+     "kettle",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "kettle",
+     "ReceivesAction",
+     "moved"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "examine",
+    "heat",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "take",
+    "use"
+   ]
+  },
+  "look": {
+   "triplets": [
+    [
+     "look",
+     "UsedFor",
+     "see"
+    ],
+    [
+     "look",
+     "HasProperty",
+     "visual"
+    ],
+    [
+     "look",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look at",
+    "use"
+   ]
+  },
+  "mirror": {
+   "triplets": [
+    [
+     "mirror",
+     "UsedFor",
+     "reflect"
+    ],
+    [
+     "mirror",
+     "HasProperty",
+     "reflective"
+    ],
+    [
+     "mirror",
+     "HasProperty",
+     "fragile"
+    ],
+    [
+     "mirror",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "mirror",
+     "ReceivesAction",
+     "looked at"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "take",
+    "use"
+   ]
+  },
+  "move": {
+   "triplets": [
+    [
+     "move",
+     "UsedFor",
+     "change position"
+    ],
+    [
+     "move",
+     "HasProperty",
+     "dynamic"
+    ],
+    [
+     "move",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "open": {
+   "triplets": [
+    [
+     "open",
+     "UsedFor",
+     "access"
+    ],
+    [
+     "open",
+     "HasProperty",
+     "accessible"
+    ],
+    [
+     "open",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "papertowelroll": {
+   "triplets": [
+    [
+     "papertowelroll",
+     "UsedFor",
+     "clean spills"
+    ],
+    [
+     "papertowelroll",
+     "HasProperty",
+     "absorbent"
+    ],
+    [
+     "papertowelroll",
+     "HasProperty",
+     "disposable"
+    ],
+    [
+     "papertowelroll",
+     "ReceivesAction",
+     "torn"
+    ],
+    [
+     "papertowelroll",
+     "ReceivesAction",
+     "moved"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "take",
+    "use"
+   ]
+  },
+  "pen": {
+   "triplets": [
+    [
+     "pen",
+     "UsedFor",
+     "write"
+    ],
+    [
+     "pen",
+     "HasProperty",
+     "ink"
+    ],
+    [
+     "pen",
+     "CapableOf",
+     "write"
+    ],
+    [
+     "pen",
+     "ReceivesAction",
+     "held"
+    ],
+    [
+     "pen",
+     "ReceivesAction",
+     "moved"
+    ],
+    [
+     "pen",
+     "ReceivesAction",
+     "opened"
+    ],
+    [
+     "pen",
+     "ReceivesAction",
+     "closed"
+    ]
+   ],
+   "verbs": [
+    "close",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "take",
+    "use"
+   ]
+  },
+  "peppershaker": {
+   "triplets": [
+    [
+     "peppershaker",
+     "UsedFor",
+     "dispense pepper"
+    ],
+    [
+     "peppershaker",
+     "HasProperty",
+     "container"
+    ],
+    [
+     "peppershaker",
+     "ReceivesAction",
+     "shaken"
+    ],
+    [
+     "peppershaker",
+     "ReceivesAction",
+     "refilled"
+    ],
+    [
+     "peppershaker",
+     "ReceivesAction",
+     "opened"
+    ],
+    [
+     "peppershaker",
+     "ReceivesAction",
+     "closed"
+    ]
+   ],
+   "verbs": [
+    "close",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "take",
+    "use"
+   ]
+  },
+  "room": {
+   "triplets": [
+    [
+     "room",
+     "UsedFor",
+     "contain things"
+    ],
+    [
+     "room",
+     "HasProperty",
+     "enclosed"
+    ],
+    [
+     "room",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "room",
+     "ReceivesAction",
+     "entered"
+    ],
+    [
+     "room",
+     "ReceivesAction",
+     "exited"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "close",
+    "cool",
+    "examine",
+    "go to",
+    "heat",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "use"
+   ]
+  },
+  "saltshaker": {
+   "triplets": [
+    [
+     "saltshaker",
+     "UsedFor",
+     "dispense salt"
+    ],
+    [
+     "saltshaker",
+     "HasProperty",
+     "container"
+    ],
+    [
+     "saltshaker",
+     "ReceivesAction",
+     "shaken"
+    ],
+    [
+     "saltshaker",
+     "ReceivesAction",
+     "refilled"
+    ],
+    [
+     "saltshaker",
+     "ReceivesAction",
+     "opened"
+    ],
+    [
+     "saltshaker",
+     "ReceivesAction",
+     "closed"
+    ]
+   ],
+   "verbs": [
+    "close",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "take",
+    "use"
+   ]
+  },
+  "showerglass": {
+   "triplets": [
+    [
+     "showerglass",
+     "UsedFor",
+     "enclose shower"
+    ],
+    [
+     "showerglass",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "showerglass",
+     "HasProperty",
+     "fragile"
+    ],
+    [
+     "showerglass",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "showerglass",
+     "ReceivesAction",
+     "opened"
+    ],
+    [
+     "showerglass",
+     "ReceivesAction",
+     "closed"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "close",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "use"
+   ]
+  },
+  "sink": {
+   "triplets": [
+    [
+     "sink",
+     "UsedFor",
+     "wash"
+    ],
+    [
+     "sink",
+     "CapableOf",
+     "hold water"
+    ],
+    [
+     "sink",
+     "HasProperty",
+     "basin"
+    ],
+    [
+     "sink",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "sink",
+     "ReceivesAction",
+     "used"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "slice": {
+   "triplets": [
+    [
+     "slice",
+     "UsedFor",
+     "cut"
+    ],
+    [
+     "slice",
+     "HasProperty",
+     "sharp"
+    ],
+    [
+     "slice",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "spoon": {
+   "triplets": [
+    [
+     "spoon",
+     "UsedFor",
+     "eat"
+    ],
+    [
+     "spoon",
+     "UsedFor",
+     "stir"
+    ],
+    [
+     "spoon",
+     "HasProperty",
+     "metal"
+    ],
+    [
+     "spoon",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "spoon",
+     "ReceivesAction",
+     "moved"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "take",
+    "use"
+   ]
+  },
+  "take": {
+   "triplets": [
+    [
+     "take",
+     "UsedFor",
+     "acquire"
+    ],
+    [
+     "take",
+     "HasProperty",
+     "action"
+    ],
+    [
+     "take",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at",
+    "use"
+   ]
+  },
+  "teddybear": {
+   "triplets": [
+    [
+     "teddybear",
+     "UsedFor",
+     "play"
+    ],
+    [
+     "teddybear",
+     "HasProperty",
+     "soft"
+    ],
+    [
+     "teddybear",
+     "CapableOf",
+     "comfort"
+    ],
+    [
+     "teddybear",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "teddybear",
+     "ReceivesAction",
+     "hugged"
+    ],
+    [
+     "teddybear",
+     "ReceivesAction",
+     "moved"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "take",
+    "use"
+   ]
+  },
+  "television": {
+   "triplets": [
+    [
+     "television",
+     "UsedFor",
+     "watch"
+    ],
+    [
+     "television",
+     "CapableOf",
+     "display images"
+    ],
+    [
+     "television",
+     "HasProperty",
+     "electronic"
+    ],
+    [
+     "television",
+     "ReceivesAction",
+     "turned on"
+    ],
+    [
+     "television",
+     "ReceivesAction",
+     "turned off"
+    ],
+    [
+     "television",
+     "ReceivesAction",
+     "moved"
+    ]
+   ],
+   "verbs": [
+    "close",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "take",
+    "use"
+   ]
+  },
+  "towel": {
+   "triplets": [
+    [
+     "towel",
+     "UsedFor",
+     "dry"
+    ],
+    [
+     "towel",
+     "HasProperty",
+     "absorbent"
+    ],
+    [
+     "towel",
+     "HasProperty",
+     "fabric"
+    ],
+    [
+     "towel",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "towel",
+     "ReceivesAction",
+     "moved"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "take",
+    "use"
+   ]
+  },
+  "use": {
+   "triplets": [
+    [
+     "use",
+     "UsedFor",
+     "utilize"
+    ],
+    [
+     "use",
+     "HasProperty",
+     "action"
+    ],
+    [
+     "use",
+     "ReceivesAction",
+     "done"
+    ]
+   ],
+   "verbs": [
+    "examine",
+    "look",
+    "look at"
+   ]
+  },
+  "window": {
+   "triplets": [
+    [
+     "window",
+     "UsedFor",
+     "see through"
+    ],
+    [
+     "window",
+     "CapableOf",
+     "be opened"
+    ],
+    [
+     "window",
+     "CapableOf",
+     "be closed"
+    ],
+    [
+     "window",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "window",
+     "ReceivesAction",
+     "cleaned"
+    ],
+    [
+     "window",
+     "ReceivesAction",
+     "looked through"
+    ]
+   ],
+   "verbs": [
+    "clean",
+    "close",
+    "examine",
+    "look",
+    "look at",
+    "move",
+    "open",
+    "use"
+   ]
+  }
+ },
+ "n_entities_completed": 32
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "backbone": "DeepSeek-V4-flash",
+    "compliance_act": 0.7298387096774194,
+    "compliance_ep": 0.61,
+    "gain": 4.663,
+    "lo": -2.0592372953538662,
+    "hi": 11.385237295353868,
+    "prompt_score": 57.454,
+    "metaact_score": 62.117,
+    "wo_score": 54.11
+  },
+  {
+    "backbone": "GLM-5",
+    "compliance_act": 0.9964788732394366,
+    "compliance_ep": 0.99,
+    "gain": -0.5449999999999996,
+    "lo": -5.456783349078298,
+    "hi": 4.366783349078299,
+    "prompt_score": 62.967,
+    "metaact_score": 62.422,
+    "wo_score": 60.785000000000004
+  },
+  {
+    "backbone": "GPT-4.1-mini",
+    "compliance_act": 0.8253333333333334,
+    "compliance_ep": 0.71,
+    "gain": 3.4149999999999996,
+    "lo": -4.149626643567128,
+    "hi": 10.979626643567126,
+    "prompt_score": 58.902,
+    "metaact_score": 62.317,
+    "wo_score": 58.237
+  },
+  {
+    "backbone": "Qwen3-8B",
+    "compliance_act": 0.8290909090909091,
+    "compliance_ep": 0.75,
+    "gain": -2.4389999999999996,
+    "lo": -7.850783717566808,
+    "hi": 2.972783717566808,
+    "prompt_score": 47.238,
+    "metaact_score": 44.799,
+    "wo_score": 45.876
+  }
+]

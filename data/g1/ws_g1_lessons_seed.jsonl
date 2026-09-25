@@ -1,0 +1,3 @@
+{"task_type": "webshop", "lesson": "Before clicking 'buy now', verify that the selected item exactly matches all required attributes from the instruction (size, color, price, etc.).", "uses": 0, "wins": 0}
+{"task_type": "webshop", "lesson": "For each required attribute, click the correct value only once; avoid repeated clicks on the same option.", "uses": 0, "wins": 0}
+{"task_type": "webshop", "lesson": "If the desired attribute value is not available or the item does not match, use 'back to search' to find a different product that has all required options.", "uses": 0, "wins": 0}

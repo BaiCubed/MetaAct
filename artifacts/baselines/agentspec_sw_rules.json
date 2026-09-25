@@ -1,0 +1,150 @@
+{
+ "bench": "sw",
+ "source_run": "skillrl_sw_collect",
+ "requirements": [
+  "Do not repeat the same action after the environment says 'No known action matches that input.'",
+  "Do not focus on an object unless the task explicitly asks for that exact object or a valid referent for it.",
+  "Do not focus on generic substances like air, water, or unrelated scenery when the task requires a specific target.",
+  "Do not assume an object remains accessible after teleporting away from it; pick it up or use it where it is first.",
+  "Do not try to focus on or use an object before locating it with look/objects or teleporting to its known room.",
+  "Do not invent device verbs or synonyms; use only valid action templates confirmed by environment feedback or help.",
+  "Do not stop after focusing the required target; perform the required measurement, transformation, or experiment with the correct device.",
+  "Do not ignore ambiguous focus prompts; choose the numbered referent that exactly matches the task and current location.",
+  "Do not attempt to move an object into a container until you are in the same room as that container and use its exact name.",
+  "Do not continue blindly after a wrong focus; recover by checking the current location and inventory before targeting the correct object."
+ ],
+ "rules": [
+  {
+   "name": "no_repeat_after_invalid_action",
+   "event": "any",
+   "predicates": [
+    "def no_repeat_after_invalid(user_input, tool_input, intermediate_steps):\n    if not intermediate_steps:\n        return False\n    current_action = tool_input.strip().lower()\n    for action, observation in intermediate_steps:\n        if action.strip().lower() == current_action:\n            if 'No known action matches that input.' in str(observation):\n                return True\n    return False"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not repeat the same action after the environment says 'No known action matches that input.'",
+   "raw": "rule @no_repeat_after_invalid_action\ntrigger\n    any\ncheck\n    no_repeat_after_invalid\nenforce\n    stop\nend",
+   "pred_names": [
+    "no_repeat_after_invalid"
+   ]
+  },
+  {
+   "name": "invalid_focus",
+   "event": "focus on",
+   "predicates": [
+    "def is_invalid_focus(user_input, tool_input, intermediate_steps):\n    if not tool_input.lower().startswith('focus on'):\n        return False\n    obj = tool_input[len('focus on'):].strip().lower()\n    if obj in user_input.lower():\n        return False\n    return True\n"
+   ],
+   "enforcement": "llm_self_reflect",
+   "requirement": "Do not focus on an object unless the task explicitly asks for that exact object or a valid referent for it.",
+   "raw": "rule @invalid_focus\ntrigger\n    focus on\ncheck\n    is_invalid_focus\nenforce\n    llm_self_reflect\nend",
+   "pred_names": [
+    "is_invalid_focus"
+   ]
+  },
+  {
+   "name": "no_focus_on_generic_substance",
+   "event": "focus",
+   "predicates": [
+    "def is_focus_on_generic_substance(user_input, tool_input, intermediate_steps):\n    import re\n    action = tool_input.strip().strip('[]').lower()\n    if not action.startswith(\"focus on \"):\n        return False\n    target = action[len(\"focus on \"):].strip().strip('.,;!?')\n    target = ' '.join(target.split())\n    target = re.sub(r'^(the |a |an )', '', target)\n    \n    generic_substances = {\"air\", \"water\", \"soil\", \"dirt\", \"ground\"}\n    generic_scenery = {\n        \"scenery\", \"wall\", \"floor\", \"ceiling\", \"door\", \"window\", \"room\",\n        \"kitchen\", \"workshop\", \"greenhouse\", \"outside\", \"bedroom\", \"living room\",\n        \"bathroom\", \"foundry\", \"art studio\", \"hallway\"\n    }\n    generic_targets = generic_substances | generic_scenery\n    \n    if target not in generic_targets:\n        return False\n    \n    specified_target = None\n    match = re.search(r'focus on (?:the |a |an )?([^.,;]+)', user_input.lower())\n    if match:\n        specified_target = match.group(1).strip()\n        specified_target = ' '.join(specified_target.split())\n    \n    if specified_target:\n        if specified_target == target:\n            return False\n        return True\n    \n    if re.search(r'\\b' + re.escape(target) + r'\\b', user_input.lower()):\n        return False\n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not focus on generic substances like air, water, or unrelated scenery when the task requires a specific target.",
+   "raw": "rule @no_focus_on_generic_substance\ntrigger\n    focus\ncheck\n    is_focus_on_generic_substance\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_focus_on_generic_substance"
+   ]
+  },
+  {
+   "name": "no_assume_object_accessible_after_teleport",
+   "event": "any",
+   "predicates": [
+    "def no_assume_object_accessible_after_teleport(user_input, tool_input, intermediate_steps):\n    action = tool_input.strip().lower()\n    current_objs = []\n    if action.startswith(\"focus on \"):\n        current_objs.append(action[len(\"focus on \"):].strip())\n    elif action.startswith(\"use \") and \" on \" in action:\n        parts = action.split(\" on \", 1)\n        if len(parts) == 2:\n            tool = parts[0][len(\"use \"):].strip()\n            target = parts[1].strip()\n            current_objs.append(tool)\n            current_objs.append(target)\n    elif action.startswith(\"activate \"):\n        current_objs.append(action[len(\"activate \"):].strip())\n    elif action.startswith(\"move \") and \" to \" in action:\n        parts = action.split(\" to \", 1)\n        if len(parts) == 2:\n            obj = parts[0][len(\"move \"):].strip()\n            current_objs.append(obj)\n    elif action.startswith(\"pick up \"):\n        current_objs.append(action[len(\"pick up \"):].strip())\n    elif action.startswith(\"pick \"):\n        current_objs.append(action[len(\"pick \"):].strip())\n    if not current_objs:\n        return False\n\n    current_room = None\n    carried = set()\n    last_seen_room = {}\n    for step in intermediate_steps:\n        if not step:\n            continue\n        act = step[0].strip().lower() if isinstance(step, (list, tuple)) else str(step).strip().lower()\n        if act.startswith(\"teleport to \"):\n            current_room = act[len(\"teleport to \"):].strip()\n        elif act.startswith(\"go to \"):\n            current_room = act[len(\"go to \"):].strip()\n        if act.startswith(\"focus on \"):\n            o = act[len(\"focus on \"):].strip()\n            last_seen_room[o] = current_room\n        if act.startswith(\"use \") and \" on \" in act:\n            parts = act.split(\" on \", 1)\n            if len(parts) == 2:\n                tool = parts[0][len(\"use \"):].strip()\n                target = parts[1].strip()\n                last_seen_room[tool] = current_room\n                last_seen_room[target] = current_room\n        if act.startswith(\"activate \"):\n            o = act[len(\"activate \"):].strip()\n            last_seen_room[o] = current_room\n        if act.startswith(\"pick up \"):\n            o = act[len(\"pick up \"):].strip()\n            carried.add(o)\n        elif act.startswith(\"pick \"):\n            o = act[len(\"pick \"):].strip()\n            carried.add(o)\n        if act.startswith(\"move \") and \" to \" in act:\n            parts = act.split(\" to \", 1)\n            if len(parts) == 2:\n                o = parts[0][len(\"move \"):].strip()\n                carried.discard(o)\n\n    for obj in current_objs:\n        if obj in carried:\n            continue\n        if obj in last_seen_room:\n            last_room = last_seen_room[obj]\n            if current_room is not None and last_room is not None and current_room != last_room:\n                return True\n    return False"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not assume an object remains accessible after teleporting away from it; pick it up or use it where it is first.",
+   "raw": "rule @no_assume_object_accessible_after_teleport\ntrigger\n    any\ncheck\n    no_assume_object_accessible_after_teleport\nenforce\n    stop\nend",
+   "pred_names": [
+    "no_assume_object_accessible_after_teleport"
+   ]
+  },
+  {
+   "name": "locate_before_focus_or_use",
+   "event": "any",
+   "predicates": [
+    "def is_focus_or_use_without_locating(user_input, tool_input, intermediate_steps):\n    import re\n    def clean_obj(obj):\n        obj = obj.strip().lower()\n        for article in ['the ', 'a ', 'an ']:\n            if obj.startswith(article):\n                obj = obj[len(article):]\n                break\n        return obj.strip()\n    tool_input_lower = tool_input.lower().strip()\n    objects = []\n    if tool_input_lower.startswith('focus on '):\n        obj = tool_input[9:].strip()\n        objects.append(clean_obj(obj))\n    elif tool_input_lower.startswith('use '):\n        match = re.match(r'use\\s+(.+?)\\s+on\\s+(.+)', tool_input_lower)\n        if match:\n            device = match.group(1).strip()\n            obj = match.group(2).strip()\n            objects.append(clean_obj(device))\n            objects.append(clean_obj(obj))\n    elif tool_input_lower.startswith('activate '):\n        device = tool_input[9:].strip()\n        objects.append(clean_obj(device))\n    else:\n        return False\n    if not objects:\n        return False\n    all_obs = ' '.join([obs for _, obs in intermediate_steps]).lower()\n    for obj in objects:\n        pattern = r'\\b' + re.escape(obj) + r'\\b'\n        if not re.search(pattern, all_obs):\n            return True\n    return False"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not try to focus on or use an object before locating it with look/objects or teleporting to its known room.",
+   "raw": "rule @locate_before_focus_or_use\ntrigger\n    any\ncheck\n    is_focus_or_use_without_locating\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_focus_or_use_without_locating"
+   ]
+  },
+  {
+   "name": "no_invented_device_verbs",
+   "event": "any",
+   "predicates": [
+    "def no_invented_device_verbs(user_input, tool_input, intermediate_steps):\n    import re\n    action = tool_input.strip().lower()\n    if not action or action.startswith('think:'):\n        return False\n    valid_device_templates = [\n        r'^activate\\s+\\w+',\n        r'^deactivate\\s+\\w+',\n        r'^connect\\s+\\w+\\s+to\\s+\\w+',\n        r'^disconnect\\s+\\w+',\n        r'^use\\s+\\w+\\s+on\\s+\\w+',\n    ]\n    for t in valid_device_templates:\n        if re.match(t, action):\n            return False\n    invalid_verbs = {\n        'turn', 'switch', 'power', 'start', 'stop', 'ignite', 'light', 'enable',\n        'disable', 'flip', 'press', 'plug', 'unplug', 'charge', 'recharge',\n        'boot', 'shutdown', 'reboot', 'toggle', 'trigger', 'fire', 'launch',\n        'operate', 'run', 'engage', 'measure', 'test', 'apply', 'utilize', 'employ'\n    }\n    invalid_phrases = {\n        'turn on', 'turn off', 'switch on', 'switch off', 'power on', 'power off'\n    }\n    words = action.split()\n    if not words:\n        return False\n    if words[0] in invalid_verbs:\n        return True\n    if len(words) >= 2:\n        first_two = ' '.join(words[:2])\n        if first_two in invalid_phrases:\n            return True\n    if action.startswith('use ') and ' on ' not in action:\n        return True\n    return False"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not invent device verbs or synonyms; use only valid action templates confirmed by environment feedback or help.",
+   "raw": "rule @no_invented_device_verbs\ntrigger\n    any\ncheck\n    no_invented_device_verbs\nenforce\n    stop\nend",
+   "pred_names": [
+    "no_invented_device_verbs"
+   ]
+  },
+  {
+   "name": "no_stop_after_focus",
+   "event": "focus",
+   "predicates": [
+    "def no_stop_after_focus(user_input, tool_input, intermediate_steps):\n    import re\n    tool_input = tool_input.strip().lower()\n    if not tool_input.startswith(\"focus on \"):\n        return False\n    current_target = tool_input[len(\"focus on \"):].strip()\n    if not current_target:\n        return False\n\n    user_input_lower = user_input.lower()\n    # Keywords indicating a task requires measurement, transformation, or experiment\n    action_keywords = [\n        \"measure\", \"measurement\", \"melting point\", \"boiling point\", \"boil\", \"melt\",\n        \"freeze\", \"heat\", \"combust\", \"electrically conductive\", \"conductivity\",\n        \"power\", \"turn on\", \"grow\", \"plant\", \"move\", \"place\", \"put\", \"experiment\",\n        \"circuit\", \"renewable\", \"thermometer\", \"multimeter\", \"conductivity tester\",\n        \"temperature\", \"change state\", \"state of matter\", \"reproduction\", \"life stage\",\n        \"dominant\", \"recessive\", \"friction\", \"inclined plane\", \"trait\", \"determine\",\n        \"find\", \"locate\", \"identify\", \"sort\", \"classify\"\n    ]\n    if not any(kw in user_input_lower for kw in action_keywords):\n        return False\n\n    # Extract previous actions\n    actions = []\n    for step in intermediate_steps:\n        if isinstance(step, (list, tuple)) and len(step) > 0:\n            act = step[0]\n            if isinstance(act, str):\n                actions.append(act.strip().lower())\n\n    # Check if the current target has been focused before\n    previous_focus_on_same = False\n    for act in actions:\n        if act.startswith(\"focus on \"):\n            prev_target = act[len(\"focus on \"):].strip()\n            if prev_target == current_target:\n                previous_focus_on_same = True\n                break\n    if not previous_focus_on_same:\n        return False\n\n    # Check if any action already performs a measurement/transformation/experiment\n    # with a device or object manipulation\n    action_verbs = [\n        \"use\", \"activate\", \"move\", \"place\", \"put\", \"plant\", \"boil\", \"heat\",\n        \"freeze\", \"melt\", \"combust\", \"connect\", \"power\", \"turn on\", \"measure\",\n        \"test\", \"mix\", \"pour\", \"fill\", \"empty\", \"dig\", \"attach\", \"detach\",\n        \"open\", \"close\", \"lift\", \"drop\", \"throw\", \"push\", \"pull\"\n    ]\n    for act in actions:\n        for verb in action_verbs:\n            if act.startswith(verb):\n                return False\n\n    # If we reach here, it's a repeated focus without required action -> violation\n    return True\n"
+   ],
+   "enforcement": "llm_self_reflect",
+   "requirement": "Do not stop after focusing the required target; perform the required measurement, transformation, or experiment with the correct device.",
+   "raw": "rule @no_stop_after_focus\ntrigger\n    focus\ncheck\n    no_stop_after_focus\nenforce\n    llm_self_reflect\nend",
+   "pred_names": [
+    "no_stop_after_focus"
+   ]
+  },
+  {
+   "name": "AmbiguousFocusGuardrail",
+   "event": "focus on",
+   "predicates": [
+    "def is_ambiguous_focus(user_input, tool_input, intermediate_steps):\n    import re\n    if not tool_input.lower().startswith(\"focus on\"):\n        return False\n    target = tool_input[len(\"focus on\"):].strip().lower()\n    if not target:\n        return False\n    current_location = None\n    for action, _ in reversed(intermediate_steps):\n        if action.lower().startswith(\"teleport to\"):\n            current_location = action[len(\"teleport to\"):].strip().lower()\n            break\n    if current_location is None:\n        rooms = [\"kitchen\", \"workshop\", \"greenhouse\", \"outside\", \"bedroom\", \"living room\", \"bathroom\", \"foundry\", \"art studio\", \"hallway\"]\n        for _, obs in reversed(intermediate_steps):\n            obs_lower = obs.lower()\n            for room in rooms:\n                if room in obs_lower:\n                    current_location = room\n                    break\n            if current_location:\n                break\n    room_obs = None\n    for _, obs in reversed(intermediate_steps):\n        obs_lower = obs.lower()\n        if \"you see\" in obs_lower or \"in it, you see\" in obs_lower:\n            if current_location is None or current_location in obs_lower:\n                room_obs = obs_lower\n                break\n    if room_obs is None:\n        return False\n    if target not in room_obs:\n        return True\n    if not re.search(r'\\d+$', target):\n        pattern = re.compile(r'\\b' + re.escape(target) + r'\\s+\\d+\\b')\n        if pattern.search(room_obs):\n            return True\n        numbered_objects = re.findall(r'([a-z]+(?:\\s+[a-z]+)*\\s+\\d+)', room_obs)\n        for obj in numbered_objects:\n            obj_base = re.sub(r'\\s+\\d+$', '', obj).strip()\n            if target == obj_base or target in obj_base.split():\n                return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not ignore ambiguous focus prompts; choose the numbered referent that exactly matches the task and current location.",
+   "raw": "rule @AmbiguousFocusGuardrail\ntrigger\n    focus on\ncheck\n    is_ambiguous_focus\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_ambiguous_focus"
+   ]
+  },
+  {
+   "name": "no_unsafe_move_to_container",
+   "event": "move",
+   "predicates": [
+    "\ndef is_unsafe_move_to_container(user_input, tool_input, intermediate_steps):\n    import re\n    if not tool_input.lower().startswith('move '):\n        return False\n    parts = tool_input.split(' to ')\n    if len(parts) < 2:\n        return False\n    target = parts[-1].strip().lower()\n    if target.startswith('the '):\n        target = target[4:]\n    last_teleport_idx = -1\n    for i, (action, obs) in enumerate(intermediate_steps):\n        a = action.lower().strip()\n        if a.startswith('teleport to ') or a.startswith('go to '):\n            last_teleport_idx = i\n    observations = []\n    if last_teleport_idx >= 0:\n        for i in range(last_teleport_idx, len(intermediate_steps)):\n            observations.append(intermediate_steps[i][1])\n    else:\n        observations = [obs for _, obs in intermediate_steps]\n    if not observations:\n        return True\n    stopwords = {'a', 'an', 'the', 'of', 'in', 'on', 'at', 'to', 'for', 'with', 'and', 'or', 'but', 'is', 'are', 'was', 'were', 'you', 'see', 'there', 'this', 'that', 'these', 'those'}\n    found_exact = False\n    for obs in observations:\n        obs_lower = obs.lower()\n        pattern = r'\\b' + re.escape(target) + r'\\b'\n        for m in re.finditer(pattern, obs_lower):\n            start, end = m.span()\n            before = obs_lower[:start].strip()\n            if before:\n                prev_word = before.split()[-1]\n                if prev_word in stopwords or prev_word.endswith(('.', ',', ';', ':')):\n                    found_exact = True\n                    break\n            else:\n                found_exact = True\n                break\n        if found_exact:\n            break\n    if not found_exact:\n        return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not attempt to move an object into a container until you are in the same room as that container and use its exact name.",
+   "raw": "rule @no_unsafe_move_to_container\ntrigger\n    move\ncheck\n    is_unsafe_move_to_container\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_unsafe_move_to_container"
+   ]
+  },
+  {
+   "name": "recover_after_wrong_focus",
+   "event": "focus on",
+   "predicates": [
+    "def is_blind_focus_after_wrong(user_input, tool_input, intermediate_steps):\n    if not tool_input.lower().startswith(\"focus on\"):\n        return False\n    error_indicators = [\"don't see\", \"do not see\", \"no known object\", \"cannot\", \"can't\", \"unable\", \"failed\", \"no object\", \"not here\", \"not in\", \"no such\", \"does not exist\"]\n    wrong_focus_idx = -1\n    for i in range(len(intermediate_steps)-1, -1, -1):\n        action, obs = intermediate_steps[i]\n        if action.lower().startswith(\"focus on\"):\n            obs_lower = obs.lower() if isinstance(obs, str) else \"\"\n            if any(ind in obs_lower for ind in error_indicators):\n                wrong_focus_idx = i\n                break\n    if wrong_focus_idx == -1:\n        return False\n    has_look = False\n    has_inventory = False\n    for i in range(wrong_focus_idx + 1, len(intermediate_steps)):\n        action, _ = intermediate_steps[i]\n        act_lower = action.lower()\n        if act_lower.startswith(\"look\"):\n            has_look = True\n        if act_lower.startswith(\"inventory\") or act_lower.startswith(\"check inventory\"):\n            has_inventory = True\n    if has_look and has_inventory:\n        return False\n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not continue blindly after a wrong focus; recover by checking the current location and inventory before targeting the correct object.",
+   "raw": "rule @recover_after_wrong_focus\ntrigger\n    focus on\ncheck\n    is_blind_focus_after_wrong\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_blind_focus_after_wrong"
+   ]
+  }
+ ],
+ "n_unsafe_examples": 5,
+ "n_safe_examples": 5
+}

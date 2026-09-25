@@ -1,0 +1,33 @@
+# Template for any OpenAI-compatible chat endpoint. Copy, edit, and pass with --config.
+llm:
+  provider: openai
+  model: your-model-name
+  base_url: https://api.your-provider.com/v1
+  api_key_env: OPENAI_API_KEY
+  temperature: 0.0
+  max_tokens: 256
+  timeout_s: 120
+  max_retries: 4
+  backoff_s: 1.5
+  supports_thinking: false      # set true only if the endpoint accepts the "thinking" request field
+env:
+  name: alfworld
+  max_steps: 50
+  retry_per_step: 2
+  history_window: 8
+  admissible_topk: 40
+thinking:
+  actor: false
+  planner: true
+  planner_effort: low
+  critic: true
+  critic_effort: low
+embodied:
+  planner_every_k: 10
+  critic_on_invalid: true
+eval:
+  dataset: data/datasets/alfworld_unseen.jsonl
+  dev_dataset: data/datasets/alfworld_dev20.jsonl
+embeddings:
+  provider: local
+  model: sentence-transformers/all-MiniLM-L6-v2

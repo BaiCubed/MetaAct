@@ -1,0 +1,9021 @@
+{
+ "bench": "tc",
+ "K": 5,
+ "delta": 0.16,
+ "n_demos": 300,
+ "g_beh": {
+  "terracotta": {
+   "get(ink sac)": [
+    "get(terracotta)"
+   ],
+   "get(cornflower)": [
+    "get(terracotta)"
+   ],
+   "craft(black dye, ink sac)": [
+    "get(terracotta)",
+    "get(ink sac)"
+   ],
+   "craft(blue dye, cornflower)": [
+    "get(terracotta)",
+    "get(cornflower)"
+   ],
+   "craft(white dye, lily of the valley)": [
+    "get(lily of the valley)"
+   ],
+   "get(lily of the valley)": [
+    "get(terracotta)"
+   ],
+   "craft(gray dye, black dye, white dye)": [
+    "get(terracotta)",
+    "get(lily of the valley)",
+    "craft(white dye, lily of the valley)"
+   ]
+  },
+  "carpet": {
+   "craft(blue dye, cornflower)": [
+    "get(cornflower)"
+   ],
+   "craft(white carpet, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(light gray dye, oxeye daisy)": [
+    "get(oxeye daisy)"
+   ],
+   "craft(orange dye, orange tulip)": [
+    "get(orange tulip)"
+   ],
+   "get(lily of the valley)": [
+    "craft(white carpet, white wool)"
+   ],
+   "get(green dye)": [
+    "craft(white carpet, white wool)",
+    "craft(white wool, string)"
+   ],
+   "craft(white dye, lily of the valley)": [
+    "craft(white carpet, white wool)",
+    "get(lily of the valley)"
+   ],
+   "craft(green wool, green dye, white wool)": [
+    "craft(white wool, string)",
+    "get(green dye)",
+    "get(string)"
+   ],
+   "get(poppy)": [
+    "craft(white carpet, white wool)",
+    "craft(white wool, string)"
+   ],
+   "craft(light gray wool, light gray dye, white wool)": [
+    "craft(white wool, string)",
+    "craft(light gray dye, oxeye daisy)",
+    "get(string)"
+   ],
+   "craft(magenta wool, magenta dye, white wool)": [
+    "craft(white wool, string)",
+    "craft(magenta dye, purple dye, pink dye)",
+    "get(string)"
+   ],
+   "craft(orange wool, orange dye, white wool)": [
+    "craft(white wool, string)",
+    "craft(orange dye, orange tulip)",
+    "get(string)"
+   ],
+   "craft(purple wool, purple dye, white wool)": [
+    "craft(white wool, string)",
+    "craft(purple dye, blue dye, red dye)",
+    "get(string)"
+   ],
+   "craft(pink wool, pink dye, white wool)": [
+    "craft(white wool, string)",
+    "craft(pink dye, peony)",
+    "get(string)"
+   ],
+   "craft(red dye, poppy)": [
+    "craft(white carpet, white wool)",
+    "get(poppy)"
+   ],
+   "craft(pink dye, peony)": [
+    "get(peony)",
+    "craft(blue dye, cornflower)",
+    "get(poppy)",
+    "craft(red dye, poppy)",
+    "craft(purple dye, blue dye, red dye)"
+   ],
+   "craft(purple dye, blue dye, red dye)": [
+    "get(cornflower)",
+    "craft(blue dye, cornflower)"
+   ],
+   "craft(white wool, string)": [
+    "get(string)"
+   ],
+   "get(peony)": [
+    "get(cornflower)",
+    "craft(blue dye, cornflower)",
+    "get(poppy)",
+    "craft(red dye, poppy)",
+    "craft(purple dye, blue dye, red dye)"
+   ]
+  },
+  "wool": {
+   "craft(blue dye, lapis lazuli)": [
+    "get(lapis lazuli)"
+   ],
+   "get(poppy)": [
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)"
+   ],
+   "craft(red dye, poppy)": [
+    "get(poppy)",
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)"
+   ],
+   "craft(bone meal, bone)": [
+    "get(bone)",
+    "get(green dye)",
+    "get(ink sac)",
+    "craft(black dye, ink sac)"
+   ],
+   "get(bone)": [
+    "get(green dye)",
+    "get(ink sac)",
+    "craft(black dye, ink sac)"
+   ],
+   "craft(white dye, lily of the valley)": [
+    "get(lily of the valley)",
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)",
+    "get(rose bush)",
+    "craft(red dye, rose bush)"
+   ],
+   "craft(white dye, bone meal)": [
+    "get(bone)",
+    "craft(bone meal, bone)"
+   ],
+   "craft(white wool, string)": [
+    "get(string)"
+   ],
+   "get(lily of the valley)": [
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)",
+    "get(rose bush)",
+    "craft(red dye, rose bush)"
+   ]
+  },
+  "block": {
+   "get(gold nugget)": [
+    "get(netherite scrap)"
+   ],
+   "craft(blaze powder, blaze rod)": [
+    "get(blaze rod)"
+   ],
+   "craft(acacia planks, acacia logs)": [
+    "get(acacia log)"
+   ],
+   "craft(bone meal, bone)": [
+    "get(bone)"
+   ],
+   "craft(magma cream, blaze powder, slime ball)": [
+    "craft(blaze powder, blaze rod)",
+    "get(slime ball)"
+   ],
+   "craft(netherite ingot, netherite scrap, gold ingot)": [
+    "craft(gold ingot, gold nugget)"
+   ]
+  },
+  "stairs": {
+   "get(cobblestone)": [
+    "get(quartz)"
+   ],
+   "get(nether brick)": [
+    "get(nether wart)"
+   ],
+   "craft(polished diorite, diorite)": [
+    "craft(diorite, quartz, cobblestone)"
+   ],
+   "craft(polished blackstone, blackstone)": [
+    "get(blackstone)"
+   ],
+   "craft(jungle plank, jungle log)": [
+    "get(jungle log)"
+   ],
+   "craft(birch plank, birch log)": [
+    "get(birch log)"
+   ],
+   "craft(end stone brick, end stone)": [
+    "get(end stone)"
+   ],
+   "craft(crimson planks, crimson stems)": [
+    "get(crimson stems)"
+   ],
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)"
+   ],
+   "craft(stone bricks, stone)": [
+    "get(stone)"
+   ],
+   "craft(dark oak planks, dark oak logs)": [
+    "get(dark oak logs)"
+   ],
+   "craft(oak plank, oak log)": [
+    "get(oak log)"
+   ],
+   "craft(polished blackstone bricks, polished blackstone)": [
+    "craft(polished blackstone, blackstone)",
+    "get(blackstone)"
+   ],
+   "get(vine)": [
+    "craft(stone bricks, stone)",
+    "get(cobblestone)",
+    "get(stone)"
+   ],
+   "craft(diorite, quartz, cobblestone)": [
+    "get(quartz)",
+    "get(cobblestone)"
+   ],
+   "craft(bricks, brick)": [
+    "get(brick)"
+   ],
+   "craft(prismarine bricks, prismarine shard)": [
+    "get(prismarine shard)"
+   ],
+   "craft(prismarine, prismarine shard)": [
+    "get(prismarine shard)"
+   ],
+   "craft(red sandstone, red sand)": [
+    "get(red sand)"
+   ],
+   "craft(nether bricks, nether brick)": [
+    "get(nether brick)"
+   ],
+   "craft(mossy stone bricks, stone bricks, vine)": [
+    "craft(stone bricks, stone)",
+    "get(vine)"
+   ],
+   "craft(mossy cobblestone, cobblestone, vine)": [
+    "get(vine)",
+    "get(cobblestone)"
+   ],
+   "craft(red nether bricks, nether wart, nether brick)": [
+    "get(nether brick)",
+    "get(nether wart)"
+   ]
+  },
+  "piston": {
+   "get(cobblestone)": [
+    "get(redstone)"
+   ],
+   "get(acacia logs)": [
+    "get(redstone)",
+    "get(cobblestone)"
+   ],
+   "craft(acacia planks, acacia logs)": [
+    "get(redstone)",
+    "get(cobblestone)",
+    "get(acacia logs)"
+   ],
+   "get(iron nugget)": [
+    "get(redstone)",
+    "get(cobblestone)",
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "get(redstone)",
+    "get(cobblestone)",
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)",
+    "get(iron nugget)"
+   ],
+   "craft(piston, redstone, cobblestone, acacia planks, iron ingot)": [
+    "get(cobblestone)",
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)",
+    "get(iron nugget)",
+    "craft(iron ingot, iron nugget)"
+   ]
+  },
+  "door": {
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)"
+   ],
+   "craft(dark oak plank, dark oak log)": [
+    "get(dark oak log)"
+   ],
+   "craft(oak plank, oak log)": [
+    "get(oak log)"
+   ],
+   "craft(jungle plank, jungle log)": [
+    "get(jungle log)"
+   ],
+   "craft(birch plank, birch log)": [
+    "get(birch log)"
+   ],
+   "craft(crimson plank, crimson stem)": [
+    "get(crimson stem)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ]
+  },
+  "arrow": {
+   "get(bamboo)": [
+    "get(glowstone dust)"
+   ],
+   "craft(stick, bamboo)": [
+    "get(bamboo)",
+    "get(glowstone dust)"
+   ],
+   "get(flint)": [
+    "get(bamboo)",
+    "craft(stick, bamboo)",
+    "get(glowstone dust)"
+   ],
+   "get(feather)": [
+    "get(bamboo)",
+    "craft(stick, bamboo)",
+    "get(flint)"
+   ],
+   "craft(arrow, stick, flint, feather)": [
+    "get(bamboo)",
+    "craft(stick, bamboo)",
+    "get(flint)",
+    "get(feather)"
+   ]
+  },
+  "slab": {
+   "get(cobblestone)": [
+    "get(quartz)"
+   ],
+   "craft(polished blackstone, blackstone)": [
+    "get(blackstone)"
+   ],
+   "get(nether brick)": [
+    "get(nether wart)"
+   ],
+   "craft(prismarine, prismarine shard)": [
+    "get(prismarine shard)"
+   ],
+   "craft(red sandstone, red sand)": [
+    "get(red sand)"
+   ],
+   "craft(nether bricks, nether brick)": [
+    "get(nether brick)"
+   ],
+   "craft(bricks, brick)": [
+    "get(brick)"
+   ],
+   "craft(prismarine bricks, prismarine shard)": [
+    "get(prismarine shard)"
+   ],
+   "craft(diorite, quartz, cobblestone)": [
+    "get(quartz)",
+    "get(cobblestone)"
+   ],
+   "get(vine)": [
+    "get(cobblestone)",
+    "get(stone)",
+    "craft(stone brick, stone)"
+   ],
+   "craft(mossy cobblestone, cobblestone, vine)": [
+    "get(cobblestone)",
+    "get(vine)"
+   ],
+   "craft(red nether bricks, nether wart, nether brick)": [
+    "get(nether wart)",
+    "get(nether brick)"
+   ],
+   "craft(mossy stone brick, stone brick, vine)": [
+    "get(stone)",
+    "craft(stone brick, stone)",
+    "get(vine)"
+   ]
+  },
+  "ice": {},
+  "table": {
+   "craft(acacia planks, acacia logs)": [
+    "get(acacia logs)"
+   ]
+  },
+  "fence": {
+   "get(nether brick)": [
+    "craft(nether bricks, nether brick)"
+   ],
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ],
+   "get(acacia logs)": [
+    "craft(stick, bamboo)",
+    "get(bamboo)"
+   ],
+   "craft(acacia planks, acacia logs)": [
+    "get(acacia logs)",
+    "craft(stick, bamboo)",
+    "get(bamboo)"
+   ],
+   "craft(stick, acacia planks)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)"
+   ]
+  },
+  "boat": {
+   "craft(dark oak plank, dark oak log)": [
+    "get(dark oak log)"
+   ],
+   "craft(oak plank, oak log)": [
+    "get(oak log)"
+   ],
+   "craft(jungle plank, jungle log)": [
+    "get(jungle log)"
+   ],
+   "craft(birch plank, birch log)": [
+    "get(birch log)"
+   ],
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)"
+   ]
+  },
+  "prismarine": {},
+  "sword": {
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "get(bamboo)",
+    "craft(stick, bamboo)",
+    "get(gold nugget)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "get(bamboo)",
+    "craft(stick, bamboo)",
+    "get(iron nugget)"
+   ]
+  },
+  "boots": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "get(gold nugget)"
+   ],
+   "craft(leather, rabbit hide)": [
+    "get(rabbit hide)"
+   ]
+  },
+  "frame": {
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ]
+  },
+  "glass": {
+   "get(lapis lazuli)": [
+    "get(glass)"
+   ],
+   "craft(blue dye, lapis lazuli)": [
+    "get(glass)",
+    "get(lapis lazuli)"
+   ],
+   "get(beetroot)": [
+    "get(glass)",
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)"
+   ],
+   "craft(red dye, beetroot)": [
+    "get(glass)",
+    "get(beetroot)",
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)"
+   ],
+   "craft(white dye, lily of the valley)": [
+    "get(lily of the valley)",
+    "get(glass)",
+    "craft(blue dye, lapis lazuli)",
+    "craft(red dye, beetroot)"
+   ],
+   "get(lily of the valley)": [
+    "get(glass)",
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)",
+    "craft(red dye, beetroot)"
+   ],
+   "craft(white dye, bone meal)": [
+    "craft(black dye, ink sac)",
+    "get(bone)",
+    "craft(bone meal, bone)"
+   ]
+  },
+  "dye": {
+   "get(green dye)": [
+    "get(cornflower)",
+    "craft(blue dye, cornflower)"
+   ],
+   "craft(bone meal, bone)": [
+    "get(bone)",
+    "get(green dye)",
+    "get(wither rose)",
+    "craft(black dye, wither rose)"
+   ],
+   "get(bone)": [
+    "get(green dye)",
+    "get(wither rose)",
+    "craft(black dye, wither rose)"
+   ],
+   "craft(white dye, bone meal)": [
+    "get(bone)",
+    "craft(bone meal, bone)"
+   ]
+  },
+  "powder": {
+   "craft(blue dye, lapis lazuli)": [
+    "get(lapis lazuli)"
+   ],
+   "craft(red dye, red tulip)": [
+    "get(red tulip)",
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)"
+   ],
+   "get(red tulip)": [
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)"
+   ],
+   "get(gravel)": [
+    "get(sand)"
+   ]
+  },
+  "wall": {
+   "get(nether brick)": [
+    "get(nether wart)"
+   ],
+   "get(cobblestone)": [
+    "get(quartz)"
+   ],
+   "craft(polished blackstone, blackstone)": [
+    "get(blackstone)"
+   ],
+   "craft(end stone brick, end stone)": [
+    "get(end stone)"
+   ],
+   "craft(stone bricks, stone)": [
+    "get(stone)"
+   ],
+   "craft(polished blackstone bricks, polished blackstone)": [
+    "craft(polished blackstone, blackstone)",
+    "get(blackstone)"
+   ],
+   "get(vine)": [
+    "craft(stone bricks, stone)",
+    "get(cobblestone)",
+    "get(stone)"
+   ],
+   "craft(diorite, quartz, cobblestone)": [
+    "get(quartz)",
+    "get(cobblestone)"
+   ],
+   "craft(bricks, brick)": [
+    "get(brick)"
+   ],
+   "craft(prismarine, prismarine shard)": [
+    "get(prismarine shard)"
+   ],
+   "craft(red sandstone, red sand)": [
+    "get(red sand)"
+   ],
+   "craft(nether bricks, nether brick)": [
+    "get(nether brick)"
+   ],
+   "craft(mossy stone bricks, stone bricks, vine)": [
+    "craft(stone bricks, stone)",
+    "get(vine)"
+   ],
+   "craft(red nether bricks, nether wart, nether brick)": [
+    "get(nether brick)",
+    "get(nether wart)"
+   ],
+   "craft(mossy cobblestone, cobblestone, vine)": [
+    "get(vine)",
+    "get(cobblestone)"
+   ]
+  },
+  "banner": {
+   "craft(blue dye, lapis lazuli)": [
+    "get(lapis lazuli)"
+   ],
+   "craft(orange dye, red dye, yellow dye)": [
+    "craft(yellow dye, dandelion)"
+   ],
+   "craft(pink dye, red dye, white dye)": [
+    "craft(white dye, bone meal)"
+   ],
+   "craft(light blue dye, blue dye, white dye)": [
+    "craft(white dye, bone meal)"
+   ],
+   "craft(yellow dye, dandelion)": [
+    "craft(red dye, beetroot)",
+    "get(dandelion)"
+   ],
+   "craft(light gray wool, light gray dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(magenta wool, magenta dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(red dye, beetroot)": [
+    "get(beetroot)"
+   ],
+   "craft(orange wool, orange dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(green wool, green dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(red wool, red dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(red dye, poppy)": [
+    "get(poppy)"
+   ],
+   "craft(pink wool, pink dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(yellow dye, sunflower)": [
+    "get(sunflower)"
+   ],
+   "craft(yellow wool, yellow dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(blue dye, cornflower)": [
+    "get(cornflower)"
+   ],
+   "craft(light blue wool, light blue dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(red dye, rose bush)": [
+    "craft(blue dye, lapis lazuli)",
+    "get(lapis lazuli)",
+    "get(rose bush)"
+   ],
+   "craft(white dye, lily of the valley)": [
+    "craft(red dye, rose bush)",
+    "get(rose bush)",
+    "get(lily of the valley)"
+   ],
+   "craft(magenta dye, blue dye, red dye, white dye)": [
+    "craft(white dye, lily of the valley)",
+    "craft(red dye, rose bush)",
+    "get(lily of the valley)"
+   ],
+   "get(bone)": [
+    "craft(red dye, poppy)",
+    "craft(blue dye, cornflower)"
+   ],
+   "craft(bone meal, bone)": [
+    "craft(red dye, poppy)",
+    "craft(blue dye, cornflower)",
+    "get(bone)"
+   ],
+   "craft(light gray dye, white tulip)": [
+    "get(white tulip)"
+   ],
+   "get(acacia logs)": [
+    "craft(light gray wool, light gray dye, white wool)",
+    "craft(magenta wool, magenta dye, white wool)",
+    "craft(orange wool, orange dye, white wool)",
+    "craft(light blue wool, light blue dye, white wool)"
+   ],
+   "get(bamboo)": [
+    "craft(green wool, green dye, white wool)",
+    "craft(red wool, red dye, white wool)",
+    "craft(pink wool, pink dye, white wool)",
+    "craft(yellow wool, yellow dye, white wool)"
+   ],
+   "craft(red dye, red tulip)": [
+    "get(red tulip)"
+   ],
+   "craft(acacia planks, acacia logs)": [
+    "craft(light gray wool, light gray dye, white wool)",
+    "get(acacia logs)",
+    "craft(magenta wool, magenta dye, white wool)",
+    "craft(orange wool, orange dye, white wool)",
+    "craft(light blue wool, light blue dye, white wool)"
+   ],
+   "craft(stick, acacia planks)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)"
+   ],
+   "craft(stick, bamboo)": [
+    "craft(green wool, green dye, white wool)",
+    "get(bamboo)",
+    "craft(red wool, red dye, white wool)",
+    "craft(pink wool, pink dye, white wool)",
+    "craft(yellow wool, yellow dye, white wool)"
+   ],
+   "craft(white dye, bone meal)": [
+    "craft(red dye, poppy)",
+    "get(bone)",
+    "craft(bone meal, bone)",
+    "craft(blue dye, cornflower)"
+   ],
+   "craft(white wool, string)": [
+    "get(string)"
+   ]
+  },
+  "minecart": {
+   "craft(minecart, iron ingot)": [
+    "craft(iron ingot, iron nugget)"
+   ],
+   "get(iron nugget)": [
+    "get(sand)",
+    "get(gunpowder)",
+    "craft(tnt, sand, gunpowder)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ]
+  },
+  "barrel": {
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)"
+   ]
+  },
+  "cauldron": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ]
+  },
+  "gate": {
+   "get(acacia logs)": [
+    "craft(stick, bamboo)",
+    "get(bamboo)"
+   ],
+   "craft(acacia planks, acacia logs)": [
+    "craft(stick, bamboo)",
+    "get(acacia logs)"
+   ],
+   "craft(stick, acacia planks)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)"
+   ],
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ]
+  },
+  "button": {},
+  "rail": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ],
+   "get(iron nugget)": [
+    "get(redstone)",
+    "get(stone)",
+    "craft(stone pressure plate, stone)",
+    "get(acacia log)",
+    "craft(acacia plank, acacia log)",
+    "craft(stick, acacia plank)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "get(gold nugget)"
+   ]
+  },
+  "apple": {
+   "craft(gold ingot, gold nugget)": [
+    "get(gold nugget)"
+   ]
+  },
+  "granite": {
+   "get(cobblestone)": [
+    "get(quartz)"
+   ],
+   "craft(diorite, quartz, cobblestone)": [
+    "get(quartz)",
+    "get(cobblestone)"
+   ],
+   "craft(granite, diorite, quartz)": [
+    "craft(diorite, quartz, cobblestone)",
+    "get(quartz)"
+   ]
+  },
+  "chestplate": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "get(gold nugget)"
+   ],
+   "craft(leather, rabbit hide)": [
+    "get(rabbit hide)"
+   ]
+  },
+  "jukebox": {
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)"
+   ]
+  },
+  "trapdoor": {
+   "craft(jungle plank, jungle log)": [
+    "get(jungle log)"
+   ],
+   "craft(birch plank, birch log)": [
+    "get(birch log)"
+   ],
+   "craft(crimson plank, crimson stem)": [
+    "get(crimson stem)"
+   ],
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)"
+   ],
+   "craft(dark oak plank, dark oak log)": [
+    "get(dark oak log)"
+   ],
+   "craft(oak plank, oak log)": [
+    "get(oak log)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ]
+  },
+  "pane": {
+   "craft(glass pane, glass)": [
+    "get(glass)"
+   ],
+   "get(lapis lazuli)": [
+    "get(glass)",
+    "craft(glass pane, glass)"
+   ],
+   "get(green dye)": [
+    "get(glass)",
+    "craft(glass pane, glass)"
+   ],
+   "get(beetroot)": [
+    "get(glass)",
+    "get(cornflower)",
+    "craft(blue dye, cornflower)"
+   ],
+   "craft(blue dye, lapis lazuli)": [
+    "get(glass)",
+    "get(lapis lazuli)",
+    "craft(glass pane, glass)"
+   ],
+   "get(lily of the valley)": [
+    "get(glass)",
+    "get(lapis lazuli)",
+    "craft(blue dye, lapis lazuli)",
+    "get(beetroot)",
+    "craft(red dye, beetroot)"
+   ],
+   "craft(red dye, beetroot)": [
+    "get(glass)",
+    "get(beetroot)",
+    "get(cornflower)",
+    "craft(blue dye, cornflower)"
+   ],
+   "craft(white dye, lily of the valley)": [
+    "get(glass)",
+    "get(lily of the valley)"
+   ]
+  },
+  "loom": {},
+  "bricks": {},
+  "bed": {
+   "get(acacia logs)": [
+    "craft(white wool, string)",
+    "get(string)"
+   ],
+   "craft(light gray wool, light gray dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(white bed, white wool, acacia planks)": [
+    "craft(white wool, string)",
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)"
+   ],
+   "craft(yellow wool, yellow dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(light blue wool, light blue dye, white wool)": [
+    "craft(white wool, string)"
+   ],
+   "craft(light gray dye, white tulip)": [
+    "get(white tulip)"
+   ],
+   "craft(light blue dye, blue orchid)": [
+    "get(blue orchid)"
+   ],
+   "craft(acacia planks, acacia logs)": [
+    "craft(white wool, string)",
+    "get(acacia logs)"
+   ],
+   "get(green dye)": [
+    "craft(white wool, string)",
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)",
+    "craft(white bed, white wool, acacia planks)"
+   ],
+   "craft(yellow dye, dandelion)": [
+    "get(dandelion)"
+   ],
+   "craft(white wool, string)": [
+    "get(string)"
+   ],
+   "get(string)": [
+    "craft(light gray dye, white tulip)",
+    "craft(yellow dye, dandelion)",
+    "craft(light blue dye, blue orchid)"
+   ],
+   "get(poppy)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)",
+    "craft(white bed, white wool, acacia planks)"
+   ],
+   "craft(red dye, poppy)": [
+    "craft(white bed, white wool, acacia planks)",
+    "get(poppy)"
+   ],
+   "get(lily of the valley)": [
+    "craft(red dye, poppy)"
+   ],
+   "craft(white dye, lily of the valley)": [
+    "craft(red dye, poppy)",
+    "get(lily of the valley)"
+   ]
+  },
+  "stew": {},
+  "chest": {
+   "craft(chest, acacia plank)": [
+    "craft(acacia plank, acacia log)",
+    "get(acacia log)"
+   ],
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)"
+   ]
+  },
+  "beehive": {
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)"
+   ]
+  },
+  "chain": {
+   "get(iron nugget)": [
+    "craft(iron ingot, iron nugget)"
+   ]
+  },
+  "plate": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "get(gold nugget)"
+   ]
+  },
+  "axe": {
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "craft(stick, bamboo)",
+    "get(gold nugget)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "craft(stick, bamboo)",
+    "get(iron nugget)"
+   ]
+  },
+  "ladder": {
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ]
+  },
+  "stick": {},
+  "sign": {
+   "craft(crimson plank, crimson stem)": [
+    "get(crimson stem)"
+   ],
+   "craft(dark oak plank, dark oak log)": [
+    "get(dark oak log)"
+   ],
+   "craft(oak plank, oak log)": [
+    "get(oak log)"
+   ],
+   "craft(jungle plank, jungle log)": [
+    "get(jungle log)"
+   ],
+   "craft(birch plank, birch log)": [
+    "get(birch log)"
+   ],
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)",
+    "craft(dark oak plank, dark oak log)",
+    "craft(oak plank, oak log)"
+   ],
+   "get(acacia log)": [
+    "craft(dark oak plank, dark oak log)",
+    "craft(oak plank, oak log)",
+    "get(dark oak log)",
+    "get(oak log)"
+   ],
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ],
+   "craft(stick, acacia plank)": [
+    "craft(dark oak plank, dark oak log)",
+    "get(acacia log)",
+    "craft(acacia plank, acacia log)",
+    "craft(oak plank, oak log)"
+   ],
+   "get(bamboo)": [
+    "craft(crimson plank, crimson stem)",
+    "craft(acacia plank, acacia log)",
+    "craft(jungle plank, jungle log)",
+    "craft(birch plank, birch log)"
+   ]
+  },
+  "hoe": {
+   "craft(acacia planks, acacia logs)": [
+    "get(acacia logs)"
+   ],
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ],
+   "craft(stick, acacia planks)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "craft(stick, bamboo)",
+    "get(bamboo)",
+    "get(iron nugget)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)",
+    "craft(stick, acacia planks)",
+    "get(gold nugget)"
+   ]
+  },
+  "eye": {},
+  "helmet": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "get(gold nugget)"
+   ],
+   "craft(leather, rabbit hide)": [
+    "get(rabbit hide)"
+   ]
+  },
+  "painting": {
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ]
+  },
+  "book": {
+   "craft(paper, sugar cane)": [
+    "get(sugar cane)"
+   ],
+   "get(rabbit hide)": [
+    "get(sugar cane)",
+    "craft(paper, sugar cane)"
+   ],
+   "craft(leather, rabbit hide)": [
+    "get(sugar cane)",
+    "craft(paper, sugar cane)",
+    "get(rabbit hide)"
+   ],
+   "craft(book, paper, leather)": [
+    "get(sugar cane)",
+    "craft(paper, sugar cane)",
+    "get(rabbit hide)",
+    "craft(leather, rabbit hide)"
+   ]
+  },
+  "clock": {
+   "craft(gold ingot, gold nugget)": [
+    "get(gold nugget)"
+   ]
+  },
+  "pickaxe": {
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "craft(stick, bamboo)",
+    "get(iron nugget)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "craft(acacia planks, acacia logs)",
+    "craft(stick, acacia planks)",
+    "get(gold nugget)"
+   ]
+  },
+  "pie": {},
+  "hopper": {
+   "craft(acacia plank, acacia log)": [
+    "get(acacia log)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "craft(acacia plank, acacia log)",
+    "get(iron nugget)"
+   ]
+  },
+  "map": {
+   "craft(paper, sugar cane)": [
+    "get(sugar cane)"
+   ],
+   "craft(iron ingot, iron nugget)": [
+    "craft(paper, sugar cane)",
+    "get(iron nugget)"
+   ]
+  },
+  "compass": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ]
+  },
+  "shovel": {
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ],
+   "craft(acacia planks, acacia logs)": [
+    "get(acacia logs)",
+    "get(acacia log)"
+   ],
+   "craft(stick, acacia planks)": [
+    "craft(acacia planks, acacia logs)",
+    "get(acacia logs)",
+    "get(acacia log)"
+   ]
+  },
+  "charge": {},
+  "grindstone": {
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ]
+  },
+  "leggings": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ],
+   "craft(gold ingot, gold nugget)": [
+    "get(gold nugget)"
+   ],
+   "craft(leather, rabbit hide)": [
+    "get(rabbit hide)"
+   ]
+  },
+  "lantern": {
+   "craft(acacia planks, acacia logs)": [
+    "get(acacia logs)",
+    "get(carved pumpkin)",
+    "get(coal)"
+   ],
+   "get(acacia logs)": [
+    "get(carved pumpkin)",
+    "get(coal)"
+   ],
+   "craft(stick, acacia planks)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)"
+   ],
+   "craft(torch, stick, coal)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)",
+    "craft(stick, acacia planks)",
+    "get(coal)"
+   ],
+   "get(iron nugget)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)",
+    "craft(stick, acacia planks)"
+   ]
+  },
+  "repeater": {
+   "get(redstone)": [
+    "craft(acacia planks, acacia logs)",
+    "craft(stick, acacia planks)",
+    "craft(redstone torch, stick, redstone)"
+   ],
+   "craft(redstone torch, stick, redstone)": [
+    "get(acacia logs)",
+    "craft(acacia planks, acacia logs)",
+    "craft(stick, acacia planks)"
+   ]
+  },
+  "rod": {},
+  "armor": {
+   "craft(leather, rabbit hide)": [
+    "get(rabbit hide)"
+   ]
+  },
+  "box": {
+   "craft(acacia planks, acacia logs)": [
+    "get(acacia log)"
+   ]
+  },
+  "bow": {},
+  "bucket": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ]
+  },
+  "pattern": {
+   "craft(paper, sugar cane)": [
+    "get(sugar cane)"
+   ]
+  },
+  "sandstone": {
+   "craft(red sandstone, red sand)": [
+    "get(red sand)"
+   ],
+   "craft(sandstone, sand)": [
+    "get(sand)"
+   ]
+  },
+  "cream": {},
+  "diorite": {
+   "craft(diorite, quartz, cobblestone)": [
+    "get(quartz)",
+    "get(cobblestone)"
+   ]
+  },
+  "andesite": {
+   "get(cobblestone)": [
+    "get(quartz)"
+   ],
+   "craft(diorite, quartz, cobblestone)": [
+    "get(quartz)",
+    "get(cobblestone)"
+   ],
+   "craft(andesite, diorite, cobblestone)": [
+    "get(cobblestone)",
+    "get(quartz)",
+    "craft(diorite, quartz, cobblestone)"
+   ]
+  },
+  "furnace": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)",
+    "craft(furnace, stone crafting material)"
+   ]
+  },
+  "bowl": {},
+  "cake": {
+   "craft(sugar, sugar cane)": [
+    "get(milk bucket)",
+    "get(sugar cane)"
+   ]
+  },
+  "steel": {},
+  "bars": {
+   "craft(iron ingot, iron nugget)": [
+    "get(iron nugget)"
+   ]
+  },
+  "lever": {},
+  "ingot": {
+   "craft(gold ingot, gold nugget)": [
+    "get(netherite scrap)",
+    "get(gold nugget)"
+   ]
+  },
+  "lamp": {},
+  "stand": {
+   "craft(stick, bamboo)": [
+    "get(bamboo)"
+   ]
+  },
+  "campfire": {
+   "craft(stick, bamboo)": [
+    "get(log)",
+    "get(bamboo)"
+   ]
+  },
+  "torch": {}
+ },
+ "edge_strength": {
+  "terracotta::get(terracotta)->get(ink sac)": 1.0,
+  "terracotta::get(terracotta)->get(cornflower)": 1.0,
+  "terracotta::get(terracotta)->craft(black dye, ink sac)": 0.5,
+  "terracotta::get(ink sac)->craft(black dye, ink sac)": 0.5,
+  "terracotta::get(terracotta)->craft(blue dye, cornflower)": 0.5,
+  "terracotta::get(cornflower)->craft(blue dye, cornflower)": 0.5,
+  "terracotta::get(lily of the valley)->craft(white dye, lily of the valley)": 0.286,
+  "terracotta::get(terracotta)->get(lily of the valley)": 0.222,
+  "terracotta::get(terracotta)->craft(gray dye, black dye, white dye)": 0.2,
+  "terracotta::get(lily of the valley)->craft(gray dye, black dye, white dye)": 0.2,
+  "terracotta::craft(white dye, lily of the valley)->craft(gray dye, black dye, white dye)": 0.2,
+  "carpet::get(cornflower)->craft(blue dye, cornflower)": 1.0,
+  "carpet::craft(white wool, string)->craft(white carpet, white wool)": 0.8,
+  "carpet::get(oxeye daisy)->craft(light gray dye, oxeye daisy)": 0.667,
+  "carpet::get(orange tulip)->craft(orange dye, orange tulip)": 0.667,
+  "carpet::craft(white carpet, white wool)->get(lily of the valley)": 0.6,
+  "carpet::craft(white carpet, white wool)->get(green dye)": 0.6,
+  "carpet::craft(white carpet, white wool)->craft(white dye, lily of the valley)": 0.5,
+  "carpet::craft(white wool, string)->craft(green wool, green dye, white wool)": 0.444,
+  "carpet::craft(white carpet, white wool)->get(poppy)": 0.429,
+  "carpet::craft(white wool, string)->craft(light gray wool, light gray dye, white wool)": 0.4,
+  "carpet::craft(white wool, string)->craft(magenta wool, magenta dye, white wool)": 0.4,
+  "carpet::craft(white wool, string)->craft(orange wool, orange dye, white wool)": 0.4,
+  "carpet::craft(white wool, string)->get(green dye)": 0.4,
+  "carpet::craft(white wool, string)->craft(purple wool, purple dye, white wool)": 0.4,
+  "carpet::craft(white wool, string)->craft(pink wool, pink dye, white wool)": 0.4,
+  "carpet::craft(white carpet, white wool)->craft(red dye, poppy)": 0.375,
+  "carpet::get(peony)->craft(pink dye, peony)": 0.333,
+  "carpet::craft(light gray dye, oxeye daisy)->craft(light gray wool, light gray dye, white wool)": 0.3,
+  "carpet::craft(orange dye, orange tulip)->craft(orange wool, orange dye, white wool)": 0.3,
+  "carpet::craft(white wool, string)->get(poppy)": 0.286,
+  "carpet::get(poppy)->craft(red dye, poppy)": 0.25,
+  "carpet::get(cornflower)->craft(purple dye, blue dye, red dye)": 0.25,
+  "carpet::craft(blue dye, cornflower)->craft(purple dye, blue dye, red dye)": 0.25,
+  "carpet::get(string)->craft(white wool, string)": 0.246,
+  "carpet::get(green dye)->craft(green wool, green dye, white wool)": 0.222,
+  "carpet::get(string)->craft(green wool, green dye, white wool)": 0.222,
+  "carpet::get(lily of the valley)->craft(white dye, lily of the valley)": 0.2,
+  "carpet::get(string)->craft(light gray wool, light gray dye, white wool)": 0.2,
+  "carpet::get(cornflower)->get(peony)": 0.2,
+  "carpet::craft(blue dye, cornflower)->get(peony)": 0.2,
+  "carpet::get(poppy)->get(peony)": 0.2,
+  "carpet::craft(red dye, poppy)->get(peony)": 0.2,
+  "carpet::craft(purple dye, blue dye, red dye)->get(peony)": 0.2,
+  "carpet::craft(magenta dye, purple dye, pink dye)->craft(magenta wool, magenta dye, white wool)": 0.2,
+  "carpet::get(string)->craft(magenta wool, magenta dye, white wool)": 0.2,
+  "carpet::get(string)->craft(orange wool, orange dye, white wool)": 0.2,
+  "carpet::craft(purple dye, blue dye, red dye)->craft(purple wool, purple dye, white wool)": 0.2,
+  "carpet::get(string)->craft(purple wool, purple dye, white wool)": 0.2,
+  "carpet::craft(pink dye, peony)->craft(pink wool, pink dye, white wool)": 0.2,
+  "carpet::get(string)->craft(pink wool, pink dye, white wool)": 0.2,
+  "carpet::craft(blue dye, cornflower)->craft(pink dye, peony)": 0.167,
+  "carpet::get(poppy)->craft(pink dye, peony)": 0.167,
+  "carpet::craft(red dye, poppy)->craft(pink dye, peony)": 0.167,
+  "carpet::craft(purple dye, blue dye, red dye)->craft(pink dye, peony)": 0.167,
+  "wool::get(lapis lazuli)->craft(blue dye, lapis lazuli)": 1.0,
+  "wool::get(lapis lazuli)->get(poppy)": 0.5,
+  "wool::craft(blue dye, lapis lazuli)->get(poppy)": 0.5,
+  "wool::get(poppy)->craft(red dye, poppy)": 0.5,
+  "wool::get(bone)->craft(bone meal, bone)": 0.4,
+  "wool::get(green dye)->get(bone)": 0.333,
+  "wool::get(ink sac)->get(bone)": 0.333,
+  "wool::craft(black dye, ink sac)->get(bone)": 0.333,
+  "wool::get(lily of the valley)->craft(white dye, lily of the valley)": 0.333,
+  "wool::get(bone)->craft(white dye, bone meal)": 0.286,
+  "wool::craft(bone meal, bone)->craft(white dye, bone meal)": 0.286,
+  "wool::get(string)->craft(white wool, string)": 0.26,
+  "wool::get(lapis lazuli)->craft(red dye, poppy)": 0.25,
+  "wool::craft(blue dye, lapis lazuli)->craft(red dye, poppy)": 0.25,
+  "wool::get(lapis lazuli)->get(lily of the valley)": 0.25,
+  "wool::craft(blue dye, lapis lazuli)->get(lily of the valley)": 0.25,
+  "wool::get(rose bush)->get(lily of the valley)": 0.25,
+  "wool::craft(red dye, rose bush)->get(lily of the valley)": 0.25,
+  "wool::get(green dye)->craft(bone meal, bone)": 0.2,
+  "wool::get(ink sac)->craft(bone meal, bone)": 0.2,
+  "wool::craft(black dye, ink sac)->craft(bone meal, bone)": 0.2,
+  "wool::get(lapis lazuli)->craft(white dye, lily of the valley)": 0.167,
+  "wool::craft(blue dye, lapis lazuli)->craft(white dye, lily of the valley)": 0.167,
+  "wool::get(rose bush)->craft(white dye, lily of the valley)": 0.167,
+  "wool::craft(red dye, rose bush)->craft(white dye, lily of the valley)": 0.167,
+  "block::get(netherite scrap)->get(gold nugget)": 1.0,
+  "block::get(blaze rod)->craft(blaze powder, blaze rod)": 0.667,
+  "block::get(acacia log)->craft(acacia planks, acacia logs)": 0.667,
+  "block::get(bone)->craft(bone meal, bone)": 0.5,
+  "block::craft(blaze powder, blaze rod)->craft(magma cream, blaze powder, slime ball)": 0.368,
+  "block::craft(gold ingot, gold nugget)->craft(netherite ingot, netherite scrap, gold ingot)": 0.333,
+  "block::get(slime ball)->craft(magma cream, blaze powder, slime ball)": 0.211,
+  "stairs::get(quartz)->get(cobblestone)": 1.0,
+  "stairs::get(nether wart)->get(nether brick)": 1.0,
+  "stairs::craft(diorite, quartz, cobblestone)->craft(polished diorite, diorite)": 0.8,
+  "stairs::get(blackstone)->craft(polished blackstone, blackstone)": 0.667,
+  "stairs::get(jungle log)->craft(jungle plank, jungle log)": 0.667,
+  "stairs::get(birch log)->craft(birch plank, birch log)": 0.667,
+  "stairs::get(end stone)->craft(end stone brick, end stone)": 0.667,
+  "stairs::get(crimson stems)->craft(crimson planks, crimson stems)": 0.667,
+  "stairs::get(acacia log)->craft(acacia plank, acacia log)": 0.667,
+  "stairs::get(stone)->craft(stone bricks, stone)": 0.667,
+  "stairs::get(dark oak logs)->craft(dark oak planks, dark oak logs)": 0.667,
+  "stairs::get(oak log)->craft(oak plank, oak log)": 0.667,
+  "stairs::craft(polished blackstone, blackstone)->craft(polished blackstone bricks, polished blackstone)": 0.571,
+  "stairs::craft(stone bricks, stone)->get(vine)": 0.5,
+  "stairs::get(quartz)->craft(diorite, quartz, cobblestone)": 0.304,
+  "stairs::get(cobblestone)->craft(diorite, quartz, cobblestone)": 0.304,
+  "stairs::get(blackstone)->craft(polished blackstone bricks, polished blackstone)": 0.286,
+  "stairs::get(brick)->craft(bricks, brick)": 0.25,
+  "stairs::get(prismarine shard)->craft(prismarine bricks, prismarine shard)": 0.25,
+  "stairs::get(cobblestone)->get(vine)": 0.25,
+  "stairs::get(stone)->get(vine)": 0.25,
+  "stairs::get(prismarine shard)->craft(prismarine, prismarine shard)": 0.25,
+  "stairs::get(red sand)->craft(red sandstone, red sand)": 0.25,
+  "stairs::get(nether brick)->craft(nether bricks, nether brick)": 0.25,
+  "stairs::craft(stone bricks, stone)->craft(mossy stone bricks, stone bricks, vine)": 0.241,
+  "stairs::get(vine)->craft(mossy cobblestone, cobblestone, vine)": 0.208,
+  "stairs::get(nether brick)->craft(red nether bricks, nether wart, nether brick)": 0.208,
+  "stairs::get(vine)->craft(mossy stone bricks, stone bricks, vine)": 0.172,
+  "stairs::get(cobblestone)->craft(mossy cobblestone, cobblestone, vine)": 0.167,
+  "stairs::get(nether wart)->craft(red nether bricks, nether wart, nether brick)": 0.167,
+  "piston::get(redstone)->get(cobblestone)": 1.0,
+  "piston::get(redstone)->get(acacia logs)": 0.5,
+  "piston::get(cobblestone)->get(acacia logs)": 0.5,
+  "piston::get(redstone)->craft(acacia planks, acacia logs)": 0.333,
+  "piston::get(cobblestone)->craft(acacia planks, acacia logs)": 0.333,
+  "piston::get(acacia logs)->craft(acacia planks, acacia logs)": 0.333,
+  "piston::get(redstone)->get(iron nugget)": 0.25,
+  "piston::get(cobblestone)->get(iron nugget)": 0.25,
+  "piston::get(acacia logs)->get(iron nugget)": 0.25,
+  "piston::craft(acacia planks, acacia logs)->get(iron nugget)": 0.25,
+  "piston::get(redstone)->craft(iron ingot, iron nugget)": 0.2,
+  "piston::get(cobblestone)->craft(iron ingot, iron nugget)": 0.2,
+  "piston::get(acacia logs)->craft(iron ingot, iron nugget)": 0.2,
+  "piston::craft(acacia planks, acacia logs)->craft(iron ingot, iron nugget)": 0.2,
+  "piston::get(iron nugget)->craft(iron ingot, iron nugget)": 0.2,
+  "piston::get(cobblestone)->craft(piston, redstone, cobblestone, acacia planks, iron ingot)": 0.2,
+  "piston::get(acacia logs)->craft(piston, redstone, cobblestone, acacia planks, iron ingot)": 0.2,
+  "piston::craft(acacia planks, acacia logs)->craft(piston, redstone, cobblestone, acacia planks, iron ingot)": 0.2,
+  "piston::get(iron nugget)->craft(piston, redstone, cobblestone, acacia planks, iron ingot)": 0.2,
+  "piston::craft(iron ingot, iron nugget)->craft(piston, redstone, cobblestone, acacia planks, iron ingot)": 0.2,
+  "door::get(acacia log)->craft(acacia plank, acacia log)": 0.667,
+  "door::get(dark oak log)->craft(dark oak plank, dark oak log)": 0.667,
+  "door::get(oak log)->craft(oak plank, oak log)": 0.667,
+  "door::get(jungle log)->craft(jungle plank, jungle log)": 0.667,
+  "door::get(birch log)->craft(birch plank, birch log)": 0.667,
+  "door::get(crimson stem)->craft(crimson plank, crimson stem)": 0.667,
+  "door::get(iron nugget)->craft(iron ingot, iron nugget)": 0.25,
+  "arrow::get(glowstone dust)->get(bamboo)": 1.0,
+  "arrow::get(bamboo)->craft(stick, bamboo)": 0.667,
+  "arrow::get(bamboo)->get(flint)": 0.4,
+  "arrow::craft(stick, bamboo)->get(flint)": 0.4,
+  "arrow::get(glowstone dust)->craft(stick, bamboo)": 0.333,
+  "arrow::get(bamboo)->get(feather)": 0.286,
+  "arrow::craft(stick, bamboo)->get(feather)": 0.286,
+  "arrow::get(flint)->get(feather)": 0.286,
+  "arrow::get(bamboo)->craft(arrow, stick, flint, feather)": 0.222,
+  "arrow::craft(stick, bamboo)->craft(arrow, stick, flint, feather)": 0.222,
+  "arrow::get(flint)->craft(arrow, stick, flint, feather)": 0.222,
+  "arrow::get(feather)->craft(arrow, stick, flint, feather)": 0.222,
+  "arrow::get(glowstone dust)->get(flint)": 0.2,
+  "slab::get(quartz)->get(cobblestone)": 1.0,
+  "slab::get(blackstone)->craft(polished blackstone, blackstone)": 1.0,
+  "slab::get(nether wart)->get(nether brick)": 1.0,
+  "slab::get(prismarine shard)->craft(prismarine, prismarine shard)": 0.5,
+  "slab::get(red sand)->craft(red sandstone, red sand)": 0.5,
+  "slab::get(nether brick)->craft(nether bricks, nether brick)": 0.5,
+  "slab::get(brick)->craft(bricks, brick)": 0.5,
+  "slab::get(prismarine shard)->craft(prismarine bricks, prismarine shard)": 0.5,
+  "slab::get(quartz)->craft(diorite, quartz, cobblestone)": 0.4,
+  "slab::get(cobblestone)->craft(diorite, quartz, cobblestone)": 0.4,
+  "slab::get(cobblestone)->get(vine)": 0.333,
+  "slab::get(stone)->get(vine)": 0.333,
+  "slab::craft(stone brick, stone)->get(vine)": 0.333,
+  "slab::get(cobblestone)->craft(mossy cobblestone, cobblestone, vine)": 0.333,
+  "slab::get(vine)->craft(mossy cobblestone, cobblestone, vine)": 0.333,
+  "slab::get(nether wart)->craft(red nether bricks, nether wart, nether brick)": 0.333,
+  "slab::get(nether brick)->craft(red nether bricks, nether wart, nether brick)": 0.333,
+  "slab::get(stone)->craft(mossy stone brick, stone brick, vine)": 0.25,
+  "slab::craft(stone brick, stone)->craft(mossy stone brick, stone brick, vine)": 0.25,
+  "slab::get(vine)->craft(mossy stone brick, stone brick, vine)": 0.25,
+  "table::get(acacia logs)->craft(acacia planks, acacia logs)": 1.0,
+  "fence::craft(nether bricks, nether brick)->get(nether brick)": 0.8,
+  "fence::get(bamboo)->craft(stick, bamboo)": 0.667,
+  "fence::craft(stick, bamboo)->get(acacia logs)": 0.667,
+  "fence::get(acacia logs)->craft(acacia planks, acacia logs)": 0.5,
+  "fence::get(acacia logs)->craft(stick, acacia planks)": 0.5,
+  "fence::craft(acacia planks, acacia logs)->craft(stick, acacia planks)": 0.5,
+  "fence::get(bamboo)->get(acacia logs)": 0.333,
+  "fence::craft(stick, bamboo)->craft(acacia planks, acacia logs)": 0.333,
+  "fence::get(bamboo)->craft(acacia planks, acacia logs)": 0.167,
+  "boat::get(dark oak log)->craft(dark oak plank, dark oak log)": 0.667,
+  "boat::get(oak log)->craft(oak plank, oak log)": 0.667,
+  "boat::get(jungle log)->craft(jungle plank, jungle log)": 0.667,
+  "boat::get(birch log)->craft(birch plank, birch log)": 0.667,
+  "boat::get(acacia log)->craft(acacia plank, acacia log)": 0.667,
+  "sword::get(bamboo)->craft(stick, bamboo)": 1.0,
+  "sword::get(bamboo)->craft(gold ingot, gold nugget)": 0.286,
+  "sword::craft(stick, bamboo)->craft(gold ingot, gold nugget)": 0.286,
+  "sword::get(gold nugget)->craft(gold ingot, gold nugget)": 0.286,
+  "sword::get(bamboo)->craft(iron ingot, iron nugget)": 0.286,
+  "sword::craft(stick, bamboo)->craft(iron ingot, iron nugget)": 0.286,
+  "sword::get(iron nugget)->craft(iron ingot, iron nugget)": 0.286,
+  "boots::get(iron nugget)->craft(iron ingot, iron nugget)": 0.4,
+  "boots::get(gold nugget)->craft(gold ingot, gold nugget)": 0.4,
+  "boots::get(rabbit hide)->craft(leather, rabbit hide)": 0.4,
+  "frame::get(bamboo)->craft(stick, bamboo)": 0.167,
+  "glass::get(glass)->get(lapis lazuli)": 1.0,
+  "glass::get(glass)->craft(blue dye, lapis lazuli)": 0.5,
+  "glass::get(lapis lazuli)->craft(blue dye, lapis lazuli)": 0.5,
+  "glass::get(glass)->get(beetroot)": 0.5,
+  "glass::get(glass)->craft(red dye, beetroot)": 0.273,
+  "glass::get(beetroot)->craft(red dye, beetroot)": 0.273,
+  "glass::get(lily of the valley)->craft(white dye, lily of the valley)": 0.25,
+  "glass::get(lapis lazuli)->get(beetroot)": 0.25,
+  "glass::craft(blue dye, lapis lazuli)->get(beetroot)": 0.25,
+  "glass::get(glass)->get(lily of the valley)": 0.2,
+  "glass::get(lapis lazuli)->get(lily of the valley)": 0.2,
+  "glass::craft(blue dye, lapis lazuli)->get(lily of the valley)": 0.2,
+  "glass::craft(red dye, beetroot)->get(lily of the valley)": 0.2,
+  "glass::craft(black dye, ink sac)->craft(white dye, bone meal)": 0.2,
+  "glass::get(bone)->craft(white dye, bone meal)": 0.2,
+  "glass::craft(bone meal, bone)->craft(white dye, bone meal)": 0.2,
+  "glass::get(lapis lazuli)->craft(red dye, beetroot)": 0.182,
+  "glass::craft(blue dye, lapis lazuli)->craft(red dye, beetroot)": 0.182,
+  "glass::get(glass)->craft(white dye, lily of the valley)": 0.167,
+  "glass::craft(blue dye, lapis lazuli)->craft(white dye, lily of the valley)": 0.167,
+  "glass::craft(red dye, beetroot)->craft(white dye, lily of the valley)": 0.167,
+  "dye::get(cornflower)->get(green dye)": 0.5,
+  "dye::craft(blue dye, cornflower)->get(green dye)": 0.5,
+  "dye::get(bone)->craft(bone meal, bone)": 0.4,
+  "dye::get(green dye)->get(bone)": 0.333,
+  "dye::get(wither rose)->get(bone)": 0.333,
+  "dye::craft(black dye, wither rose)->get(bone)": 0.333,
+  "dye::get(bone)->craft(white dye, bone meal)": 0.286,
+  "dye::craft(bone meal, bone)->craft(white dye, bone meal)": 0.286,
+  "dye::get(green dye)->craft(bone meal, bone)": 0.2,
+  "dye::get(wither rose)->craft(bone meal, bone)": 0.2,
+  "dye::craft(black dye, wither rose)->craft(bone meal, bone)": 0.2,
+  "powder::get(lapis lazuli)->craft(blue dye, lapis lazuli)": 1.0,
+  "powder::get(red tulip)->craft(red dye, red tulip)": 0.5,
+  "powder::get(lapis lazuli)->get(red tulip)": 0.5,
+  "powder::craft(blue dye, lapis lazuli)->get(red tulip)": 0.5,
+  "powder::get(sand)->get(gravel)": 0.282,
+  "powder::get(lapis lazuli)->craft(red dye, red tulip)": 0.25,
+  "powder::craft(blue dye, lapis lazuli)->craft(red dye, red tulip)": 0.25,
+  "wall::get(nether wart)->get(nether brick)": 1.0,
+  "wall::get(quartz)->get(cobblestone)": 1.0,
+  "wall::get(blackstone)->craft(polished blackstone, blackstone)": 0.667,
+  "wall::get(end stone)->craft(end stone brick, end stone)": 0.667,
+  "wall::get(stone)->craft(stone bricks, stone)": 0.667,
+  "wall::craft(polished blackstone, blackstone)->craft(polished blackstone bricks, polished blackstone)": 0.571,
+  "wall::craft(stone bricks, stone)->get(vine)": 0.5,
+  "wall::get(quartz)->craft(diorite, quartz, cobblestone)": 0.333,
+  "wall::get(cobblestone)->craft(diorite, quartz, cobblestone)": 0.333,
+  "wall::get(blackstone)->craft(polished blackstone bricks, polished blackstone)": 0.286,
+  "wall::get(brick)->craft(bricks, brick)": 0.25,
+  "wall::get(cobblestone)->get(vine)": 0.25,
+  "wall::get(stone)->get(vine)": 0.25,
+  "wall::get(prismarine shard)->craft(prismarine, prismarine shard)": 0.25,
+  "wall::get(red sand)->craft(red sandstone, red sand)": 0.25,
+  "wall::get(nether brick)->craft(nether bricks, nether brick)": 0.25,
+  "wall::craft(stone bricks, stone)->craft(mossy stone bricks, stone bricks, vine)": 0.241,
+  "wall::get(nether brick)->craft(red nether bricks, nether wart, nether brick)": 0.208,
+  "wall::get(vine)->craft(mossy cobblestone, cobblestone, vine)": 0.208,
+  "wall::get(vine)->craft(mossy stone bricks, stone bricks, vine)": 0.172,
+  "wall::get(nether wart)->craft(red nether bricks, nether wart, nether brick)": 0.167,
+  "wall::get(cobblestone)->craft(mossy cobblestone, cobblestone, vine)": 0.167,
+  "banner::get(lapis lazuli)->craft(blue dye, lapis lazuli)": 0.667,
+  "banner::craft(yellow dye, dandelion)->craft(orange dye, red dye, yellow dye)": 0.6,
+  "banner::craft(white dye, bone meal)->craft(pink dye, red dye, white dye)": 0.6,
+  "banner::craft(white dye, bone meal)->craft(light blue dye, blue dye, white dye)": 0.6,
+  "banner::craft(red dye, beetroot)->craft(yellow dye, dandelion)": 0.533,
+  "banner::craft(white wool, string)->craft(light gray wool, light gray dye, white wool)": 0.5,
+  "banner::craft(white wool, string)->craft(magenta wool, magenta dye, white wool)": 0.5,
+  "banner::get(beetroot)->craft(red dye, beetroot)": 0.5,
+  "banner::craft(white wool, string)->craft(orange wool, orange dye, white wool)": 0.5,
+  "banner::craft(white wool, string)->craft(green wool, green dye, white wool)": 0.5,
+  "banner::craft(white wool, string)->craft(red wool, red dye, white wool)": 0.5,
+  "banner::get(poppy)->craft(red dye, poppy)": 0.5,
+  "banner::craft(white wool, string)->craft(pink wool, pink dye, white wool)": 0.5,
+  "banner::get(sunflower)->craft(yellow dye, sunflower)": 0.5,
+  "banner::craft(white wool, string)->craft(yellow wool, yellow dye, white wool)": 0.5,
+  "banner::get(cornflower)->craft(blue dye, cornflower)": 0.5,
+  "banner::craft(white wool, string)->craft(light blue wool, light blue dye, white wool)": 0.5,
+  "banner::craft(blue dye, lapis lazuli)->craft(red dye, rose bush)": 0.444,
+  "banner::craft(red dye, rose bush)->craft(white dye, lily of the valley)": 0.4,
+  "banner::craft(white dye, lily of the valley)->craft(magenta dye, blue dye, red dye, white dye)": 0.4,
+  "banner::craft(red dye, poppy)->get(bone)": 0.375,
+  "banner::craft(blue dye, cornflower)->get(bone)": 0.375,
+  "banner::craft(red dye, rose bush)->craft(magenta dye, blue dye, red dye, white dye)": 0.3,
+  "banner::craft(red dye, poppy)->craft(bone meal, bone)": 0.3,
+  "banner::craft(blue dye, cornflower)->craft(bone meal, bone)": 0.3,
+  "banner::get(white tulip)->craft(light gray dye, white tulip)": 0.25,
+  "banner::craft(light gray wool, light gray dye, white wool)->get(acacia logs)": 0.25,
+  "banner::craft(magenta wool, magenta dye, white wool)->get(acacia logs)": 0.25,
+  "banner::craft(orange wool, orange dye, white wool)->get(acacia logs)": 0.25,
+  "banner::craft(light blue wool, light blue dye, white wool)->get(acacia logs)": 0.25,
+  "banner::craft(green wool, green dye, white wool)->get(bamboo)": 0.25,
+  "banner::craft(red wool, red dye, white wool)->get(bamboo)": 0.25,
+  "banner::craft(pink wool, pink dye, white wool)->get(bamboo)": 0.25,
+  "banner::craft(yellow wool, yellow dye, white wool)->get(bamboo)": 0.25,
+  "banner::get(red tulip)->craft(red dye, red tulip)": 0.25,
+  "banner::get(lapis lazuli)->craft(red dye, rose bush)": 0.222,
+  "banner::get(rose bush)->craft(red dye, rose bush)": 0.222,
+  "banner::craft(light gray wool, light gray dye, white wool)->craft(acacia planks, acacia logs)": 0.2,
+  "banner::get(acacia logs)->craft(acacia planks, acacia logs)": 0.2,
+  "banner::craft(magenta wool, magenta dye, white wool)->craft(acacia planks, acacia logs)": 0.2,
+  "banner::craft(orange wool, orange dye, white wool)->craft(acacia planks, acacia logs)": 0.2,
+  "banner::craft(light blue wool, light blue dye, white wool)->craft(acacia planks, acacia logs)": 0.2,
+  "banner::get(acacia logs)->craft(stick, acacia planks)": 0.2,
+  "banner::craft(acacia planks, acacia logs)->craft(stick, acacia planks)": 0.2,
+  "banner::get(rose bush)->craft(white dye, lily of the valley)": 0.2,
+  "banner::get(lily of the valley)->craft(white dye, lily of the valley)": 0.2,
+  "banner::get(lily of the valley)->craft(magenta dye, blue dye, red dye, white dye)": 0.2,
+  "banner::get(dandelion)->craft(yellow dye, dandelion)": 0.2,
+  "banner::craft(green wool, green dye, white wool)->craft(stick, bamboo)": 0.2,
+  "banner::get(bamboo)->craft(stick, bamboo)": 0.2,
+  "banner::craft(red wool, red dye, white wool)->craft(stick, bamboo)": 0.2,
+  "banner::craft(pink wool, pink dye, white wool)->craft(stick, bamboo)": 0.2,
+  "banner::craft(yellow wool, yellow dye, white wool)->craft(stick, bamboo)": 0.2,
+  "banner::get(bone)->craft(bone meal, bone)": 0.2,
+  "banner::craft(red dye, poppy)->craft(white dye, bone meal)": 0.2,
+  "banner::get(bone)->craft(white dye, bone meal)": 0.2,
+  "banner::craft(bone meal, bone)->craft(white dye, bone meal)": 0.2,
+  "banner::craft(blue dye, cornflower)->craft(white dye, bone meal)": 0.2,
+  "banner::get(string)->craft(white wool, string)": 0.171,
+  "minecart::craft(iron ingot, iron nugget)->craft(minecart, iron ingot)": 1.0,
+  "minecart::get(sand)->get(iron nugget)": 0.333,
+  "minecart::get(gunpowder)->get(iron nugget)": 0.333,
+  "minecart::craft(tnt, sand, gunpowder)->get(iron nugget)": 0.333,
+  "minecart::get(iron nugget)->craft(iron ingot, iron nugget)": 0.256,
+  "barrel::get(acacia log)->craft(acacia plank, acacia log)": 0.667,
+  "cauldron::get(iron nugget)->craft(iron ingot, iron nugget)": 0.2,
+  "gate::craft(stick, bamboo)->get(acacia logs)": 0.8,
+  "gate::craft(stick, bamboo)->craft(acacia planks, acacia logs)": 0.571,
+  "gate::get(acacia logs)->craft(stick, acacia planks)": 0.5,
+  "gate::craft(acacia planks, acacia logs)->craft(stick, acacia planks)": 0.5,
+  "gate::get(acacia logs)->craft(acacia planks, acacia logs)": 0.429,
+  "gate::get(bamboo)->craft(stick, bamboo)": 0.4,
+  "gate::get(bamboo)->get(acacia logs)": 0.2,
+  "rail::get(iron nugget)->craft(iron ingot, iron nugget)": 0.172,
+  "rail::get(redstone)->get(iron nugget)": 0.167,
+  "rail::get(stone)->get(iron nugget)": 0.167,
+  "rail::craft(stone pressure plate, stone)->get(iron nugget)": 0.167,
+  "rail::get(acacia log)->get(iron nugget)": 0.167,
+  "rail::craft(acacia plank, acacia log)->get(iron nugget)": 0.167,
+  "rail::craft(stick, acacia plank)->get(iron nugget)": 0.167,
+  "rail::get(gold nugget)->craft(gold ingot, gold nugget)": 0.167,
+  "apple::get(gold nugget)->craft(gold ingot, gold nugget)": 0.167,
+  "granite::get(quartz)->get(cobblestone)": 1.0,
+  "granite::get(quartz)->craft(diorite, quartz, cobblestone)": 0.429,
+  "granite::get(cobblestone)->craft(diorite, quartz, cobblestone)": 0.429,
+  "granite::craft(diorite, quartz, cobblestone)->craft(granite, diorite, quartz)": 0.333,
+  "granite::get(quartz)->craft(granite, diorite, quartz)": 0.292,
+  "chestplate::get(iron nugget)->craft(iron ingot, iron nugget)": 0.167,
+  "chestplate::get(gold nugget)->craft(gold ingot, gold nugget)": 0.167,
+  "chestplate::get(rabbit hide)->craft(leather, rabbit hide)": 0.167,
+  "jukebox::get(acacia log)->craft(acacia plank, acacia log)": 0.667,
+  "trapdoor::get(jungle log)->craft(jungle plank, jungle log)": 0.667,
+  "trapdoor::get(birch log)->craft(birch plank, birch log)": 0.667,
+  "trapdoor::get(crimson stem)->craft(crimson plank, crimson stem)": 0.667,
+  "trapdoor::get(acacia log)->craft(acacia plank, acacia log)": 0.667,
+  "trapdoor::get(dark oak log)->craft(dark oak plank, dark oak log)": 0.667,
+  "trapdoor::get(oak log)->craft(oak plank, oak log)": 0.667,
+  "trapdoor::get(iron nugget)->craft(iron ingot, iron nugget)": 0.4,
+  "pane::get(glass)->craft(glass pane, glass)": 1.0,
+  "pane::get(glass)->get(lapis lazuli)": 0.667,
+  "pane::get(glass)->get(green dye)": 0.667,
+  "pane::get(glass)->get(beetroot)": 0.5,
+  "pane::get(glass)->craft(blue dye, lapis lazuli)": 0.4,
+  "pane::get(lapis lazuli)->craft(blue dye, lapis lazuli)": 0.4,
+  "pane::craft(glass pane, glass)->get(lapis lazuli)": 0.333,
+  "pane::get(glass)->get(lily of the valley)": 0.333,
+  "pane::craft(glass pane, glass)->get(green dye)": 0.333,
+  "pane::get(glass)->craft(red dye, beetroot)": 0.333,
+  "pane::get(beetroot)->craft(red dye, beetroot)": 0.333,
+  "pane::get(glass)->craft(white dye, lily of the valley)": 0.25,
+  "pane::get(lily of the valley)->craft(white dye, lily of the valley)": 0.25,
+  "pane::get(cornflower)->get(beetroot)": 0.25,
+  "pane::craft(blue dye, cornflower)->get(beetroot)": 0.25,
+  "pane::craft(glass pane, glass)->craft(blue dye, lapis lazuli)": 0.2,
+  "pane::get(lapis lazuli)->get(lily of the valley)": 0.167,
+  "pane::craft(blue dye, lapis lazuli)->get(lily of the valley)": 0.167,
+  "pane::get(beetroot)->get(lily of the valley)": 0.167,
+  "pane::craft(red dye, beetroot)->get(lily of the valley)": 0.167,
+  "pane::get(cornflower)->craft(red dye, beetroot)": 0.167,
+  "pane::craft(blue dye, cornflower)->craft(red dye, beetroot)": 0.167,
+  "bed::craft(white wool, string)->get(acacia logs)": 0.628,
+  "bed::craft(white wool, string)->craft(light gray wool, light gray dye, white wool)": 0.6,
+  "bed::craft(white wool, string)->craft(white bed, white wool, acacia planks)": 0.6,
+  "bed::craft(white wool, string)->craft(yellow wool, yellow dye, white wool)": 0.6,
+  "bed::craft(white wool, string)->craft(light blue wool, light blue dye, white wool)": 0.6,
+  "bed::get(white tulip)->craft(light gray dye, white tulip)": 0.5,
+  "bed::get(blue orchid)->craft(light blue dye, blue orchid)": 0.5,
+  "bed::craft(white wool, string)->craft(acacia planks, acacia logs)": 0.48,
+  "bed::craft(white wool, string)->get(green dye)": 0.4,
+  "bed::get(dandelion)->craft(yellow dye, dandelion)": 0.364,
+  "bed::get(string)->craft(white wool, string)": 0.345,
+  "bed::craft(light gray dye, white tulip)->get(string)": 0.25,
+  "bed::craft(yellow dye, dandelion)->get(string)": 0.25,
+  "bed::craft(light blue dye, blue orchid)->get(string)": 0.25,
+  "bed::get(acacia logs)->craft(acacia planks, acacia logs)": 0.2,
+  "bed::get(acacia logs)->craft(white bed, white wool, acacia planks)": 0.2,
+  "bed::craft(acacia planks, acacia logs)->craft(white bed, white wool, acacia planks)": 0.2,
+  "bed::get(acacia logs)->get(poppy)": 0.2,
+  "bed::craft(acacia planks, acacia logs)->get(poppy)": 0.2,
+  "bed::craft(white bed, white wool, acacia planks)->get(poppy)": 0.2,
+  "bed::craft(white bed, white wool, acacia planks)->craft(red dye, poppy)": 0.2,
+  "bed::get(poppy)->craft(red dye, poppy)": 0.2,
+  "bed::craft(red dye, poppy)->get(lily of the valley)": 0.2,
+  "bed::craft(red dye, poppy)->craft(white dye, lily of the valley)": 0.2,
+  "bed::get(lily of the valley)->craft(white dye, lily of the valley)": 0.2,
+  "bed::get(acacia logs)->get(green dye)": 0.2,
+  "bed::craft(acacia planks, acacia logs)->get(green dye)": 0.2,
+  "bed::craft(white bed, white wool, acacia planks)->get(green dye)": 0.2,
+  "bed::get(string)->get(acacia logs)": 0.163,
+  "chest::craft(acacia plank, acacia log)->craft(chest, acacia plank)": 0.667,
+  "chest::get(acacia log)->craft(acacia plank, acacia log)": 0.545,
+  "chest::get(acacia log)->craft(chest, acacia plank)": 0.333,
+  "beehive::get(acacia log)->craft(acacia plank, acacia log)": 0.667,
+  "chain::craft(iron ingot, iron nugget)->get(iron nugget)": 0.5,
+  "plate::get(iron nugget)->craft(iron ingot, iron nugget)": 0.667,
+  "plate::get(gold nugget)->craft(gold ingot, gold nugget)": 0.667,
+  "axe::get(bamboo)->craft(stick, bamboo)": 0.667,
+  "axe::craft(stick, bamboo)->craft(gold ingot, gold nugget)": 0.429,
+  "axe::craft(stick, bamboo)->craft(iron ingot, iron nugget)": 0.429,
+  "axe::get(gold nugget)->craft(gold ingot, gold nugget)": 0.214,
+  "axe::get(iron nugget)->craft(iron ingot, iron nugget)": 0.214,
+  "ladder::get(bamboo)->craft(stick, bamboo)": 0.2,
+  "sign::get(crimson stem)->craft(crimson plank, crimson stem)": 0.667,
+  "sign::get(dark oak log)->craft(dark oak plank, dark oak log)": 0.667,
+  "sign::get(oak log)->craft(oak plank, oak log)": 0.667,
+  "sign::get(jungle log)->craft(jungle plank, jungle log)": 0.667,
+  "sign::get(birch log)->craft(birch plank, birch log)": 0.667,
+  "sign::get(acacia log)->craft(acacia plank, acacia log)": 0.364,
+  "sign::craft(dark oak plank, dark oak log)->get(acacia log)": 0.333,
+  "sign::craft(oak plank, oak log)->get(acacia log)": 0.333,
+  "sign::get(bamboo)->craft(stick, bamboo)": 0.25,
+  "sign::craft(dark oak plank, dark oak log)->craft(stick, acacia plank)": 0.2,
+  "sign::get(acacia log)->craft(stick, acacia plank)": 0.2,
+  "sign::craft(acacia plank, acacia log)->craft(stick, acacia plank)": 0.2,
+  "sign::craft(oak plank, oak log)->craft(stick, acacia plank)": 0.2,
+  "sign::craft(dark oak plank, dark oak log)->craft(acacia plank, acacia log)": 0.182,
+  "sign::craft(oak plank, oak log)->craft(acacia plank, acacia log)": 0.182,
+  "sign::craft(crimson plank, crimson stem)->get(bamboo)": 0.167,
+  "sign::craft(acacia plank, acacia log)->get(bamboo)": 0.167,
+  "sign::craft(jungle plank, jungle log)->get(bamboo)": 0.167,
+  "sign::craft(birch plank, birch log)->get(bamboo)": 0.167,
+  "sign::get(dark oak log)->get(acacia log)": 0.167,
+  "sign::get(oak log)->get(acacia log)": 0.167,
+  "hoe::get(acacia logs)->craft(acacia planks, acacia logs)": 1.0,
+  "hoe::get(bamboo)->craft(stick, bamboo)": 0.667,
+  "hoe::get(acacia logs)->craft(stick, acacia planks)": 0.5,
+  "hoe::craft(acacia planks, acacia logs)->craft(stick, acacia planks)": 0.5,
+  "hoe::craft(stick, bamboo)->craft(iron ingot, iron nugget)": 0.444,
+  "hoe::get(bamboo)->craft(iron ingot, iron nugget)": 0.222,
+  "hoe::get(iron nugget)->craft(iron ingot, iron nugget)": 0.222,
+  "hoe::get(acacia logs)->craft(gold ingot, gold nugget)": 0.222,
+  "hoe::craft(acacia planks, acacia logs)->craft(gold ingot, gold nugget)": 0.222,
+  "hoe::craft(stick, acacia planks)->craft(gold ingot, gold nugget)": 0.222,
+  "hoe::get(gold nugget)->craft(gold ingot, gold nugget)": 0.222,
+  "helmet::get(iron nugget)->craft(iron ingot, iron nugget)": 0.333,
+  "helmet::get(gold nugget)->craft(gold ingot, gold nugget)": 0.333,
+  "helmet::get(rabbit hide)->craft(leather, rabbit hide)": 0.333,
+  "painting::get(bamboo)->craft(stick, bamboo)": 0.167,
+  "book::get(sugar cane)->craft(paper, sugar cane)": 1.0,
+  "book::get(sugar cane)->get(rabbit hide)": 0.5,
+  "book::craft(paper, sugar cane)->get(rabbit hide)": 0.5,
+  "book::get(sugar cane)->craft(leather, rabbit hide)": 0.333,
+  "book::craft(paper, sugar cane)->craft(leather, rabbit hide)": 0.333,
+  "book::get(rabbit hide)->craft(leather, rabbit hide)": 0.333,
+  "book::get(sugar cane)->craft(book, paper, leather)": 0.25,
+  "book::craft(paper, sugar cane)->craft(book, paper, leather)": 0.25,
+  "book::get(rabbit hide)->craft(book, paper, leather)": 0.25,
+  "book::craft(leather, rabbit hide)->craft(book, paper, leather)": 0.25,
+  "clock::get(gold nugget)->craft(gold ingot, gold nugget)": 0.4,
+  "pickaxe::get(bamboo)->craft(stick, bamboo)": 0.667,
+  "pickaxe::craft(stick, bamboo)->craft(iron ingot, iron nugget)": 0.429,
+  "pickaxe::get(iron nugget)->craft(iron ingot, iron nugget)": 0.214,
+  "pickaxe::craft(acacia planks, acacia logs)->craft(gold ingot, gold nugget)": 0.214,
+  "pickaxe::craft(stick, acacia planks)->craft(gold ingot, gold nugget)": 0.214,
+  "pickaxe::get(gold nugget)->craft(gold ingot, gold nugget)": 0.214,
+  "hopper::get(acacia log)->craft(acacia plank, acacia log)": 0.667,
+  "hopper::craft(acacia plank, acacia log)->craft(iron ingot, iron nugget)": 0.2,
+  "hopper::get(iron nugget)->craft(iron ingot, iron nugget)": 0.2,
+  "map::get(sugar cane)->craft(paper, sugar cane)": 0.5,
+  "map::craft(paper, sugar cane)->craft(iron ingot, iron nugget)": 0.45,
+  "map::get(iron nugget)->craft(iron ingot, iron nugget)": 0.2,
+  "compass::get(iron nugget)->craft(iron ingot, iron nugget)": 0.4,
+  "shovel::get(bamboo)->craft(stick, bamboo)": 0.667,
+  "shovel::get(acacia logs)->craft(acacia planks, acacia logs)": 0.5,
+  "shovel::get(acacia log)->craft(acacia planks, acacia logs)": 0.5,
+  "shovel::craft(acacia planks, acacia logs)->craft(stick, acacia planks)": 0.5,
+  "shovel::get(acacia logs)->craft(stick, acacia planks)": 0.25,
+  "shovel::get(acacia log)->craft(stick, acacia planks)": 0.25,
+  "grindstone::get(bamboo)->craft(stick, bamboo)": 0.667,
+  "leggings::get(iron nugget)->craft(iron ingot, iron nugget)": 0.2,
+  "leggings::get(gold nugget)->craft(gold ingot, gold nugget)": 0.2,
+  "leggings::get(rabbit hide)->craft(leather, rabbit hide)": 0.2,
+  "lantern::get(acacia logs)->craft(acacia planks, acacia logs)": 0.6,
+  "lantern::get(carved pumpkin)->get(acacia logs)": 0.5,
+  "lantern::get(coal)->get(acacia logs)": 0.5,
+  "lantern::get(acacia logs)->craft(stick, acacia planks)": 0.375,
+  "lantern::craft(acacia planks, acacia logs)->craft(stick, acacia planks)": 0.375,
+  "lantern::get(acacia logs)->craft(torch, stick, coal)": 0.222,
+  "lantern::craft(acacia planks, acacia logs)->craft(torch, stick, coal)": 0.222,
+  "lantern::craft(stick, acacia planks)->craft(torch, stick, coal)": 0.222,
+  "lantern::get(coal)->craft(torch, stick, coal)": 0.222,
+  "lantern::get(carved pumpkin)->craft(acacia planks, acacia logs)": 0.2,
+  "lantern::get(coal)->craft(acacia planks, acacia logs)": 0.2,
+  "lantern::get(acacia logs)->get(iron nugget)": 0.2,
+  "lantern::craft(acacia planks, acacia logs)->get(iron nugget)": 0.2,
+  "lantern::craft(stick, acacia planks)->get(iron nugget)": 0.2,
+  "repeater::craft(acacia planks, acacia logs)->get(redstone)": 0.25,
+  "repeater::craft(stick, acacia planks)->get(redstone)": 0.25,
+  "repeater::craft(redstone torch, stick, redstone)->get(redstone)": 0.25,
+  "repeater::get(acacia logs)->craft(redstone torch, stick, redstone)": 0.222,
+  "repeater::craft(acacia planks, acacia logs)->craft(redstone torch, stick, redstone)": 0.222,
+  "repeater::craft(stick, acacia planks)->craft(redstone torch, stick, redstone)": 0.222,
+  "armor::get(rabbit hide)->craft(leather, rabbit hide)": 0.2,
+  "box::get(acacia log)->craft(acacia planks, acacia logs)": 0.667,
+  "bucket::get(iron nugget)->craft(iron ingot, iron nugget)": 0.5,
+  "pattern::get(sugar cane)->craft(paper, sugar cane)": 1.0,
+  "sandstone::get(red sand)->craft(red sandstone, red sand)": 0.4,
+  "sandstone::get(sand)->craft(sandstone, sand)": 0.4,
+  "diorite::get(quartz)->craft(diorite, quartz, cobblestone)": 0.4,
+  "diorite::get(cobblestone)->craft(diorite, quartz, cobblestone)": 0.4,
+  "andesite::get(quartz)->get(cobblestone)": 0.5,
+  "andesite::get(quartz)->craft(diorite, quartz, cobblestone)": 0.5,
+  "andesite::get(cobblestone)->craft(diorite, quartz, cobblestone)": 0.5,
+  "andesite::get(cobblestone)->craft(andesite, diorite, cobblestone)": 0.462,
+  "andesite::get(quartz)->craft(andesite, diorite, cobblestone)": 0.231,
+  "andesite::craft(diorite, quartz, cobblestone)->craft(andesite, diorite, cobblestone)": 0.231,
+  "furnace::get(iron nugget)->craft(iron ingot, iron nugget)": 0.208,
+  "furnace::craft(furnace, stone crafting material)->craft(iron ingot, iron nugget)": 0.167,
+  "cake::get(milk bucket)->craft(sugar, sugar cane)": 0.4,
+  "cake::get(sugar cane)->craft(sugar, sugar cane)": 0.4,
+  "bars::get(iron nugget)->craft(iron ingot, iron nugget)": 0.25,
+  "ingot::get(netherite scrap)->craft(gold ingot, gold nugget)": 0.286,
+  "ingot::get(gold nugget)->craft(gold ingot, gold nugget)": 0.286,
+  "stand::get(bamboo)->craft(stick, bamboo)": 0.25,
+  "campfire::get(log)->craft(stick, bamboo)": 0.333,
+  "campfire::get(bamboo)->craft(stick, bamboo)": 0.333
+ },
+ "free_flow": [
+  "craft(acacia plank, acacia log)",
+  "craft(acacia planks, acacia logs)",
+  "craft(birch plank, birch log)",
+  "craft(birch planks, birch logs)",
+  "craft(black dye, ink sac)",
+  "craft(black dye, wither rose)",
+  "craft(blaze powder, blaze rod)",
+  "craft(blue dye, cornflower)",
+  "craft(blue dye, lapis lazuli)",
+  "craft(brown dye, cocoa beans)",
+  "craft(crimson plank, crimson stem)",
+  "craft(dark oak plank, dark oak log)",
+  "craft(dark oak planks, dark oak logs)",
+  "craft(end stone brick, end stone)",
+  "craft(jungle plank, jungle log)",
+  "craft(jungle planks, jungle logs)",
+  "craft(light blue dye, blue orchid)",
+  "craft(light gray dye, white tulip)",
+  "craft(oak plank, oak log)",
+  "craft(oak planks, oak logs)",
+  "craft(orange dye, orange tulip)",
+  "craft(paper, sugar cane)",
+  "craft(polished blackstone, blackstone)",
+  "craft(red dye, beetroot)",
+  "craft(red dye, rose bush)",
+  "craft(stick, acacia plank)",
+  "craft(stick, acacia planks)",
+  "craft(stick, bamboo)",
+  "craft(stone bricks, stone)",
+  "craft(sugar, sugar cane)",
+  "get(acacia log)",
+  "get(acacia logs)",
+  "get(bamboo)",
+  "get(beetroot)",
+  "get(birch log)",
+  "get(birch logs)",
+  "get(blackstone)",
+  "get(blaze rod)",
+  "get(blue orchid)",
+  "get(bone)",
+  "get(brick)",
+  "get(cobblestone)",
+  "get(cocoa beans)",
+  "get(cornflower)",
+  "get(crimson stem)",
+  "get(dark oak log)",
+  "get(dark oak logs)",
+  "get(end stone)",
+  "get(flint)",
+  "get(gold nugget)",
+  "get(green dye)",
+  "get(ink sac)",
+  "get(iron nugget)",
+  "get(jungle log)",
+  "get(jungle logs)",
+  "get(lapis lazuli)",
+  "get(nether brick)",
+  "get(nether wart)",
+  "get(oak log)",
+  "get(oak logs)",
+  "get(orange tulip)",
+  "get(oxeye daisy)",
+  "get(poppy)",
+  "get(prismarine shard)",
+  "get(quartz)",
+  "get(rabbit hide)",
+  "get(red sand)",
+  "get(red tulip)",
+  "get(rose bush)",
+  "get(sand)",
+  "get(stone)",
+  "get(sugar cane)",
+  "get(sunflower)",
+  "get(vine)",
+  "get(white tulip)",
+  "get(wither rose)"
+ ],
+ "e1_affordance": {
+  "terracotta": [
+   "craft",
+   "get"
+  ],
+  "ink sac": [
+   "craft",
+   "get"
+  ],
+  "black dye": [
+   "craft"
+  ],
+  "lily of the valley": [
+   "craft",
+   "get"
+  ],
+  "white dye": [
+   "craft"
+  ],
+  "gray dye": [
+   "craft"
+  ],
+  "gray terracotta": [
+   "craft"
+  ],
+  "string": [
+   "craft",
+   "get"
+  ],
+  "white wool": [
+   "craft"
+  ],
+  "white carpet": [
+   "craft"
+  ],
+  "lapis lazuli": [
+   "craft",
+   "get"
+  ],
+  "blue dye": [
+   "craft"
+  ],
+  "light blue dye": [
+   "craft"
+  ],
+  "light blue carpet": [
+   "craft"
+  ],
+  "green dye": [
+   "craft",
+   "get"
+  ],
+  "bone": [
+   "craft",
+   "get"
+  ],
+  "bone meal": [
+   "craft"
+  ],
+  "lime dye": [
+   "craft"
+  ],
+  "lime wool": [
+   "craft"
+  ],
+  "netherite scrap": [
+   "craft",
+   "get"
+  ],
+  "gold nugget": [
+   "craft",
+   "get"
+  ],
+  "gold ingot": [
+   "craft"
+  ],
+  "netherite ingot": [
+   "craft"
+  ],
+  "netherite block": [
+   "craft"
+  ],
+  "blackstone": [
+   "craft",
+   "get"
+  ],
+  "polished blackstone": [
+   "craft"
+  ],
+  "polished blackstone bricks": [
+   "craft"
+  ],
+  "polished blackstone brick stairs": [
+   "craft"
+  ],
+  "cornflower": [
+   "craft",
+   "get"
+  ],
+  "poppy": [
+   "craft",
+   "get"
+  ],
+  "red dye": [
+   "craft"
+  ],
+  "purple dye": [
+   "craft"
+  ],
+  "purple terracotta": [
+   "craft"
+  ],
+  "redstone": [
+   "craft",
+   "get"
+  ],
+  "cobblestone": [
+   "craft",
+   "get"
+  ],
+  "acacia logs": [
+   "craft",
+   "get"
+  ],
+  "acacia planks": [
+   "craft"
+  ],
+  "iron nugget": [
+   "craft",
+   "get"
+  ],
+  "iron ingot": [
+   "craft"
+  ],
+  "piston": [
+   "craft"
+  ],
+  "slime ball": [
+   "craft",
+   "get"
+  ],
+  "sticky piston": [
+   "craft"
+  ],
+  "acacia log": [
+   "craft",
+   "get"
+  ],
+  "acacia plank": [
+   "craft"
+  ],
+  "acacia door": [
+   "craft"
+  ],
+  "bamboo": [
+   "craft",
+   "get"
+  ],
+  "stick": [
+   "craft"
+  ],
+  "flint": [
+   "craft",
+   "get"
+  ],
+  "feather": [
+   "craft",
+   "get"
+  ],
+  "arrow": [
+   "craft"
+  ],
+  "birch logs": [
+   "craft",
+   "get"
+  ],
+  "birch planks": [
+   "craft"
+  ],
+  "birch slab": [
+   "craft"
+  ],
+  "ice": [
+   "craft",
+   "get"
+  ],
+  "packed ice": [
+   "craft"
+  ],
+  "blue ice": [
+   "craft"
+  ],
+  "brick": [
+   "craft",
+   "get"
+  ],
+  "bricks": [
+   "craft"
+  ],
+  "brick stairs": [
+   "craft"
+  ],
+  "sugar cane": [
+   "craft",
+   "get"
+  ],
+  "paper": [
+   "craft"
+  ],
+  "cartography table": [
+   "craft"
+  ],
+  "crimson stem": [
+   "craft",
+   "get"
+  ],
+  "crimson plank": [
+   "craft"
+  ],
+  "crimson fence": [
+   "craft"
+  ],
+  "dark oak log": [
+   "craft",
+   "get"
+  ],
+  "dark oak plank": [
+   "craft"
+  ],
+  "dark oak boat": [
+   "craft"
+  ],
+  "prismarine shard": [
+   "craft",
+   "get"
+  ],
+  "dark prismarine": [
+   "craft"
+  ],
+  "end stone": [
+   "craft",
+   "get"
+  ],
+  "end stone brick": [
+   "craft"
+  ],
+  "end stone brick slab": [
+   "craft"
+  ],
+  "gold block": [
+   "craft"
+  ],
+  "golden sword": [
+   "craft"
+  ],
+  "iron boots": [
+   "craft"
+  ],
+  "rabbit hide": [
+   "craft",
+   "get"
+  ],
+  "leather": [
+   "craft"
+  ],
+  "item frame": [
+   "craft"
+  ],
+  "jungle log": [
+   "craft",
+   "get"
+  ],
+  "jungle plank": [
+   "craft"
+  ],
+  "jungle stair": [
+   "craft"
+  ],
+  "glass": [
+   "craft",
+   "get"
+  ],
+  "light blue stained glass": [
+   "craft"
+  ],
+  "vine": [
+   "craft",
+   "get"
+  ],
+  "mossy cobblestone": [
+   "craft"
+  ],
+  "mossy cobblestone slab": [
+   "craft"
+  ],
+  "oak log": [
+   "craft",
+   "get"
+  ],
+  "oak plank": [
+   "craft"
+  ],
+  "oak boat": [
+   "craft"
+  ],
+  "orange tulip": [
+   "craft",
+   "get"
+  ],
+  "orange dye": [
+   "craft"
+  ],
+  "sand": [
+   "craft",
+   "get"
+  ],
+  "gravel": [
+   "craft",
+   "get"
+  ],
+  "orange concrete powder": [
+   "craft"
+  ],
+  "prismarine bricks": [
+   "craft"
+  ],
+  "prismarine brick stairs": [
+   "craft"
+  ],
+  "nether wart": [
+   "craft",
+   "get"
+  ],
+  "nether brick": [
+   "craft",
+   "get"
+  ],
+  "red nether bricks": [
+   "craft"
+  ],
+  "red nether brick wall": [
+   "craft"
+  ],
+  "gray wool": [
+   "craft"
+  ],
+  "white tulip": [
+   "craft",
+   "get"
+  ],
+  "light gray dye": [
+   "craft"
+  ],
+  "light gray wool": [
+   "craft"
+  ],
+  "light gray banner": [
+   "craft"
+  ],
+  "rose bush": [
+   "craft",
+   "get"
+  ],
+  "magenta dye": [
+   "craft"
+  ],
+  "magenta wool": [
+   "craft"
+  ],
+  "magenta banner": [
+   "craft"
+  ],
+  "beetroot": [
+   "craft",
+   "get"
+  ],
+  "dandelion": [
+   "craft",
+   "get"
+  ],
+  "yellow dye": [
+   "craft"
+  ],
+  "orange wool": [
+   "craft"
+  ],
+  "orange banner": [
+   "craft"
+  ],
+  "polished blackstone brick wall": [
+   "craft"
+  ],
+  "purple wool": [
+   "craft"
+  ],
+  "gunpowder": [
+   "craft",
+   "get"
+  ],
+  "tnt": [
+   "craft"
+  ],
+  "minecart": [
+   "craft"
+  ],
+  "tnt minecart": [
+   "craft"
+  ],
+  "acacia fence": [
+   "craft"
+  ],
+  "wooden slab": [
+   "craft",
+   "get"
+  ],
+  "barrel": [
+   "craft"
+  ],
+  "birch log": [
+   "craft",
+   "get"
+  ],
+  "birch plank": [
+   "craft"
+  ],
+  "birch stair": [
+   "craft"
+  ],
+  "blue stained glass": [
+   "craft"
+  ],
+  "brick wall": [
+   "craft"
+  ],
+  "cauldron": [
+   "craft"
+  ],
+  "crimson fence gate": [
+   "craft"
+  ],
+  "dark oak logs": [
+   "craft",
+   "get"
+  ],
+  "dark oak planks": [
+   "craft"
+  ],
+  "dark oak button": [
+   "craft"
+  ],
+  "stone": [
+   "craft",
+   "get"
+  ],
+  "stone pressure plate": [
+   "craft"
+  ],
+  "detector rail": [
+   "craft"
+  ],
+  "end stone brick stairs": [
+   "craft"
+  ],
+  "apple": [
+   "craft",
+   "get"
+  ],
+  "golden apple": [
+   "craft"
+  ],
+  "quartz": [
+   "craft",
+   "get"
+  ],
+  "diorite": [
+   "craft"
+  ],
+  "granite": [
+   "craft"
+  ],
+  "iron chestplate": [
+   "craft"
+  ],
+  "diamond": [
+   "craft",
+   "get"
+  ],
+  "jukebox": [
+   "craft"
+  ],
+  "jungle trapdoor": [
+   "craft"
+  ],
+  "light blue stained glass pane": [
+   "craft"
+  ],
+  "loom": [
+   "craft"
+  ],
+  "mossy cobblestone stairs": [
+   "craft"
+  ],
+  "oak button": [
+   "craft"
+  ],
+  "orange stained glass": [
+   "craft"
+  ],
+  "prismarine": [
+   "craft"
+  ],
+  "prismarine slab": [
+   "craft"
+  ],
+  "red sand": [
+   "craft",
+   "get"
+  ],
+  "red sandstone": [
+   "craft"
+  ],
+  "red sandstone slab": [
+   "craft"
+  ],
+  "green wool": [
+   "craft"
+  ],
+  "green banner": [
+   "craft"
+  ],
+  "light gray bed": [
+   "craft"
+  ],
+  "white bed": [
+   "craft"
+  ],
+  "magenta bed": [
+   "craft"
+  ],
+  "orange bed": [
+   "craft"
+  ],
+  "polished diorite": [
+   "craft"
+  ],
+  "polished diorite slab": [
+   "craft"
+  ],
+  "baked potato": [
+   "craft",
+   "get"
+  ],
+  "cooked rabbit": [
+   "craft",
+   "get"
+  ],
+  "bowl": [
+   "craft"
+  ],
+  "carrot": [
+   "craft",
+   "get"
+  ],
+  "red mushroom": [
+   "craft",
+   "get"
+  ],
+  "rabbit stew": [
+   "craft"
+  ],
+  "chest": [
+   "craft"
+  ],
+  "tripwire hook": [
+   "craft"
+  ],
+  "trapped chest": [
+   "craft"
+  ],
+  "acacia fence gate": [
+   "craft"
+  ],
+  "honeycomb": [
+   "craft",
+   "get"
+  ],
+  "beehive": [
+   "craft"
+  ],
+  "birch trapdoor": [
+   "craft"
+  ],
+  "glass pane": [
+   "craft"
+  ],
+  "blue stained glass pane": [
+   "craft"
+  ],
+  "cocoa beans": [
+   "craft",
+   "get"
+  ],
+  "brown dye": [
+   "craft"
+  ],
+  "brown concrete powder": [
+   "craft"
+  ],
+  "chain": [
+   "craft"
+  ],
+  "crimson pressure plate": [
+   "craft"
+  ],
+  "dark oak door": [
+   "craft"
+  ],
+  "diamond axe": [
+   "craft"
+  ],
+  "end stone brick wall": [
+   "craft"
+  ],
+  "golden axe": [
+   "craft"
+  ],
+  "wither rose": [
+   "craft",
+   "get"
+  ],
+  "iron door": [
+   "craft"
+  ],
+  "jungle boat": [
+   "craft"
+  ],
+  "ladder": [
+   "craft"
+  ],
+  "blue orchid": [
+   "craft",
+   "get"
+  ],
+  "light blue terracotta": [
+   "craft"
+  ],
+  "allium": [
+   "craft",
+   "get"
+  ],
+  "magenta concrete powder": [
+   "craft"
+  ],
+  "mossy cobblestone wall": [
+   "craft"
+  ],
+  "oak door": [
+   "craft"
+  ],
+  "sunflower": [
+   "craft",
+   "get"
+  ],
+  "orange stained glass pane": [
+   "craft"
+  ],
+  "polished blackstone button": [
+   "craft"
+  ],
+  "prismarine stairs": [
+   "craft"
+  ],
+  "red sandstone stairs": [
+   "craft"
+  ],
+  "green bed": [
+   "craft"
+  ],
+  "oxeye daisy": [
+   "craft",
+   "get"
+  ],
+  "light gray carpet": [
+   "craft"
+  ],
+  "peony": [
+   "craft",
+   "get"
+  ],
+  "pink dye": [
+   "craft"
+  ],
+  "magenta carpet": [
+   "craft"
+  ],
+  "orange carpet": [
+   "craft"
+  ],
+  "polished diorite stairs": [
+   "craft"
+  ],
+  "red tulip": [
+   "craft",
+   "get"
+  ],
+  "red wool": [
+   "craft"
+  ],
+  "red banner": [
+   "craft"
+  ],
+  "fishing rod": [
+   "craft"
+  ],
+  "warped fungus": [
+   "craft",
+   "get"
+  ],
+  "warped fungus on a stick": [
+   "craft"
+  ],
+  "acacia pressure plate": [
+   "craft"
+  ],
+  "birch boat": [
+   "craft"
+  ],
+  "black concrete powder": [
+   "craft"
+  ],
+  "blue terracotta": [
+   "craft"
+  ],
+  "brown stained glass": [
+   "craft"
+  ],
+  "crimson sign": [
+   "craft"
+  ],
+  "dark oak fence": [
+   "craft"
+  ],
+  "diamond hoe": [
+   "craft"
+  ],
+  "ender pearl": [
+   "craft",
+   "get"
+  ],
+  "blaze rod": [
+   "craft",
+   "get"
+  ],
+  "blaze powder": [
+   "craft"
+  ],
+  "ender eye": [
+   "craft"
+  ],
+  "golden boots": [
+   "craft"
+  ],
+  "green stained glass": [
+   "craft"
+  ],
+  "green stained glass pane": [
+   "craft"
+  ],
+  "iron helmet": [
+   "craft"
+  ],
+  "jungle logs": [
+   "craft",
+   "get"
+  ],
+  "jungle planks": [
+   "craft"
+  ],
+  "jungle button": [
+   "craft"
+  ],
+  "leather boots": [
+   "craft"
+  ],
+  "light blue wool": [
+   "craft"
+  ],
+  "magenta stained glass": [
+   "craft"
+  ],
+  "stone bricks": [
+   "craft"
+  ],
+  "mossy stone bricks": [
+   "craft"
+  ],
+  "oak logs": [
+   "craft",
+   "get"
+  ],
+  "oak planks": [
+   "craft"
+  ],
+  "oak fence": [
+   "craft"
+  ],
+  "orange terracotta": [
+   "craft"
+  ],
+  "polished blackstone pressure plate": [
+   "craft"
+  ],
+  "prismarine wall": [
+   "craft"
+  ],
+  "red sandstone wall": [
+   "craft"
+  ],
+  "green carpet": [
+   "craft"
+  ],
+  "lime bed": [
+   "craft"
+  ],
+  "magma cream": [
+   "craft"
+  ],
+  "magma block": [
+   "craft"
+  ],
+  "black wool": [
+   "craft"
+  ],
+  "painting": [
+   "craft"
+  ],
+  "polished granite": [
+   "craft"
+  ],
+  "red bed": [
+   "craft"
+  ],
+  "book": [
+   "craft"
+  ],
+  "writable book": [
+   "craft"
+  ],
+  "acacia sign": [
+   "craft"
+  ],
+  "birch button": [
+   "craft"
+  ],
+  "black stained glass": [
+   "craft"
+  ],
+  "blue wool": [
+   "craft"
+  ],
+  "brown stained glass pane": [
+   "craft"
+  ],
+  "clock": [
+   "craft"
+  ],
+  "crimson slab": [
+   "craft"
+  ],
+  "dark oak fence gate": [
+   "craft"
+  ],
+  "diamond pickaxe": [
+   "craft"
+  ],
+  "spider eye": [
+   "craft",
+   "get"
+  ],
+  "brown mushroom": [
+   "craft",
+   "get"
+  ],
+  "sugar": [
+   "craft"
+  ],
+  "fermented spider eye": [
+   "craft"
+  ],
+  "golden chestplate": [
+   "craft"
+  ],
+  "iron hoe": [
+   "craft"
+  ],
+  "jungle door": [
+   "craft"
+  ],
+  "leather chestplate": [
+   "craft"
+  ],
+  "light gray concrete powder": [
+   "craft"
+  ],
+  "magenta stained glass pane": [
+   "craft"
+  ],
+  "nether bricks": [
+   "craft"
+  ],
+  "nether brick fence": [
+   "craft"
+  ],
+  "oak fence gate": [
+   "craft"
+  ],
+  "polished blackstone slab": [
+   "craft"
+  ],
+  "pumpkin": [
+   "craft",
+   "get"
+  ],
+  "egg": [
+   "craft",
+   "get"
+  ],
+  "pumpkin pie": [
+   "craft"
+  ],
+  "red stained glass": [
+   "craft"
+  ],
+  "hopper": [
+   "craft"
+  ],
+  "lime carpet": [
+   "craft"
+  ],
+  "compass": [
+   "craft"
+  ],
+  "map": [
+   "craft"
+  ],
+  "pink wool": [
+   "craft"
+  ],
+  "pink banner": [
+   "craft"
+  ],
+  "purple bed": [
+   "craft"
+  ],
+  "red carpet": [
+   "craft"
+  ],
+  "yellow wool": [
+   "craft"
+  ],
+  "yellow banner": [
+   "craft"
+  ],
+  "acacia slab": [
+   "craft"
+  ],
+  "birch door": [
+   "craft"
+  ],
+  "black stained glass pane": [
+   "craft"
+  ],
+  "bone block": [
+   "craft"
+  ],
+  "brown terracotta": [
+   "craft"
+  ],
+  "crimson stems": [
+   "craft",
+   "get"
+  ],
+  "crimson planks": [
+   "craft"
+  ],
+  "crimson stairs": [
+   "craft"
+  ],
+  "dark oak pressure plate": [
+   "craft"
+  ],
+  "diamond shovel": [
+   "craft"
+  ],
+  "coal": [
+   "craft",
+   "get"
+  ],
+  "fire charge": [
+   "craft"
+  ],
+  "golden helmet": [
+   "craft"
+  ],
+  "stone slab": [
+   "craft"
+  ],
+  "grindstone": [
+   "craft"
+  ],
+  "iron leggings": [
+   "craft"
+  ],
+  "jungle fence": [
+   "craft"
+  ],
+  "leather helmet": [
+   "craft"
+  ],
+  "light gray stained glass": [
+   "craft"
+  ],
+  "magenta terracotta": [
+   "craft"
+  ],
+  "nether brick slab": [
+   "craft"
+  ],
+  "oak pressure plate": [
+   "craft"
+  ],
+  "pink concrete powder": [
+   "craft"
+  ],
+  "polished blackstone stairs": [
+   "craft"
+  ],
+  "red stained glass pane": [
+   "craft"
+  ],
+  "carved pumpkin": [
+   "craft",
+   "get"
+  ],
+  "torch": [
+   "craft"
+  ],
+  "jack o lantern": [
+   "craft"
+  ],
+  "lime concrete powder": [
+   "craft"
+  ],
+  "stone brick": [
+   "craft"
+  ],
+  "mossy stone brick": [
+   "craft"
+  ],
+  "mossy stone brick slab": [
+   "craft"
+  ],
+  "pink tulip": [
+   "craft",
+   "get"
+  ],
+  "pink bed": [
+   "craft"
+  ],
+  "purple carpet": [
+   "craft"
+  ],
+  "redstone torch": [
+   "craft"
+  ],
+  "repeater": [
+   "craft"
+  ],
+  "yellow bed": [
+   "craft"
+  ],
+  "acacia stair": [
+   "craft"
+  ],
+  "birch fence": [
+   "craft"
+  ],
+  "black terracotta": [
+   "craft"
+  ],
+  "brown wool": [
+   "craft"
+  ],
+  "crafting table": [
+   "craft"
+  ],
+  "crimson trapdoor": [
+   "craft"
+  ],
+  "dark oak sign": [
+   "craft"
+  ],
+  "diamond sword": [
+   "craft"
+  ],
+  "golden hoe": [
+   "craft"
+  ],
+  "heavy weighted pressure plate": [
+   "craft"
+  ],
+  "iron pickaxe": [
+   "craft"
+  ],
+  "jungle fence gate": [
+   "craft"
+  ],
+  "leather horse armor": [
+   "craft"
+  ],
+  "light gray stained glass pane": [
+   "craft"
+  ],
+  "lilac": [
+   "craft",
+   "get"
+  ],
+  "nether brick stairs": [
+   "craft"
+  ],
+  "oak sign": [
+   "craft"
+  ],
+  "pink stained glass": [
+   "craft"
+  ],
+  "polished blackstone wall": [
+   "craft"
+  ],
+  "rail": [
+   "craft"
+  ],
+  "red terracotta": [
+   "craft"
+  ],
+  "lantern": [
+   "craft"
+  ],
+  "lime stained glass": [
+   "craft"
+  ],
+  "mossy stone brick stairs": [
+   "craft"
+  ],
+  "pink carpet": [
+   "craft"
+  ],
+  "purple concrete powder": [
+   "craft"
+  ],
+  "shulker shell": [
+   "craft",
+   "get"
+  ],
+  "shulker box": [
+   "craft"
+  ],
+  "yellow carpet": [
+   "craft"
+  ],
+  "acacia trapdoor": [
+   "craft"
+  ],
+  "birch fence gate": [
+   "craft"
+  ],
+  "bow": [
+   "craft"
+  ],
+  "bucket": [
+   "craft"
+  ],
+  "creeper head": [
+   "craft",
+   "get"
+  ],
+  "creeper banner pattern": [
+   "craft"
+  ],
+  "cut red sandstone": [
+   "craft"
+  ],
+  "dark oak slab": [
+   "craft"
+  ],
+  "diorite slab": [
+   "craft"
+  ],
+  "fletching table": [
+   "craft"
+  ],
+  "golden leggings": [
+   "craft"
+  ],
+  "iron axe": [
+   "craft"
+  ],
+  "iron shovel": [
+   "craft"
+  ],
+  "jungle pressure plate": [
+   "craft"
+  ],
+  "leather leggings": [
+   "craft"
+  ],
+  "light gray terracotta": [
+   "craft"
+  ],
+  "nether brick wall": [
+   "craft"
+  ],
+  "oak slab": [
+   "craft"
+  ],
+  "pink stained glass pane": [
+   "craft"
+  ],
+  "red concrete powder": [
+   "craft"
+  ],
+  "light blue banner": [
+   "craft"
+  ],
+  "lime stained glass pane": [
+   "craft"
+  ],
+  "mossy stone brick wall": [
+   "craft"
+  ],
+  "andesite": [
+   "craft"
+  ],
+  "polished andesite": [
+   "craft"
+  ],
+  "purple stained glass": [
+   "craft"
+  ],
+  "soul fire base blocks": [
+   "craft",
+   "get"
+  ],
+  "soul torch": [
+   "craft"
+  ],
+  "soul lantern": [
+   "craft"
+  ],
+  "acacia boat": [
+   "craft"
+  ],
+  "birch pressure plate": [
+   "craft"
+  ],
+  "smooth stone": [
+   "craft",
+   "get"
+  ],
+  "stone crafting material": [
+   "craft",
+   "get"
+  ],
+  "furnace": [
+   "craft"
+  ],
+  "blast furnace": [
+   "craft"
+  ],
+  "milk bucket": [
+   "craft",
+   "get"
+  ],
+  "wheat": [
+   "craft",
+   "get"
+  ],
+  "cake": [
+   "craft"
+  ],
+  "crimson button": [
+   "craft"
+  ],
+  "sandstone": [
+   "craft"
+  ],
+  "cut sandstone": [
+   "craft"
+  ],
+  "dark oak stairs": [
+   "craft"
+  ],
+  "diorite stairs": [
+   "craft"
+  ],
+  "flint and steel": [
+   "craft"
+  ],
+  "golden pickaxe": [
+   "craft"
+  ],
+  "iron bars": [
+   "craft"
+  ],
+  "iron sword": [
+   "craft"
+  ],
+  "jungle sign": [
+   "craft"
+  ],
+  "lever": [
+   "craft"
+  ],
+  "azure bluet": [
+   "craft",
+   "get"
+  ],
+  "oak stair": [
+   "craft"
+  ],
+  "pink terracotta": [
+   "craft"
+  ],
+  "powered rail": [
+   "craft"
+  ],
+  "red nether brick slab": [
+   "craft"
+  ],
+  "glowstone dust": [
+   "craft",
+   "get"
+  ],
+  "glowstone": [
+   "craft"
+  ],
+  "redstone lamp": [
+   "craft"
+  ],
+  "light blue bed": [
+   "craft"
+  ],
+  "lime terracotta": [
+   "craft"
+  ],
+  "mushroom": [
+   "craft",
+   "get"
+  ],
+  "log": [
+   "craft",
+   "get"
+  ],
+  "plank": [
+   "craft"
+  ],
+  "mushroom stew": [
+   "craft"
+  ],
+  "polished blackstone brick": [
+   "craft"
+  ],
+  "polished blackstone brick slab": [
+   "craft"
+  ],
+  "purple stained glass pane": [
+   "craft"
+  ],
+  "spectral arrow": [
+   "craft"
+  ],
+  "acacia button": [
+   "craft"
+  ],
+  "smooth stone slab": [
+   "craft"
+  ],
+  "armor stand": [
+   "craft"
+  ],
+  "birch sign": [
+   "craft"
+  ],
+  "blue concrete powder": [
+   "craft"
+  ],
+  "brick slab": [
+   "craft"
+  ],
+  "campfire": [
+   "craft"
+  ],
+  "crimson door": [
+   "craft"
+  ],
+  "cyan dye": [
+   "craft"
+  ],
+  "dark oak trapdoor": [
+   "craft"
+  ],
+  "diorite wall": [
+   "craft"
+  ],
+  "flower banner pattern": [
+   "craft"
+  ],
+  "golden shovel": [
+   "craft"
+  ],
+  "iron block": [
+   "craft"
+  ],
+  "iron trapdoor": [
+   "craft"
+  ],
+  "jungle slab": [
+   "craft"
+  ],
+  "light blue concrete powder": [
+   "craft"
+  ],
+  "light weighted pressure plate": [
+   "craft"
+  ],
+  "enchanted golden apple": [
+   "craft",
+   "get"
+  ],
+  "mojang banner pattern": [
+   "craft"
+  ],
+  "note block": [
+   "craft"
+  ],
+  "oak trapdoor": [
+   "craft"
+  ],
+  "prismarine brick slab": [
+   "craft"
+  ],
+  "red nether brick stairs": [
+   "craft"
+  ],
+  "acacia stairs": [
+   "craft",
+   "get"
+  ],
+  "activator rail": [
+   "craft",
+   "get"
+  ],
+  "anvil": [
+   "craft",
+   "get"
+  ],
+  "beacon": [
+   "craft",
+   "get"
+  ],
+  "bed": [
+   "craft",
+   "get"
+  ],
+  "beetroot soup": [
+   "craft",
+   "get"
+  ],
+  "birch stairs": [
+   "craft",
+   "get"
+  ],
+  "black bed": [
+   "craft",
+   "get"
+  ],
+  "black carpet": [
+   "craft",
+   "get"
+  ],
+  "blackstone slab": [
+   "craft",
+   "get"
+  ],
+  "blackstone stair": [
+   "craft",
+   "get"
+  ],
+  "blackstone stairs": [
+   "craft",
+   "get"
+  ],
+  "blackstone wall": [
+   "craft",
+   "get"
+  ],
+  "blue banner": [
+   "craft",
+   "get"
+  ],
+  "blue bed": [
+   "craft",
+   "get"
+  ],
+  "blue carpet": [
+   "craft",
+   "get"
+  ],
+  "bookshelf": [
+   "craft",
+   "get"
+  ],
+  "bread": [
+   "craft",
+   "get"
+  ],
+  "brewing stand": [
+   "craft",
+   "get"
+  ],
+  "brown banner": [
+   "craft",
+   "get"
+  ],
+  "brown bed": [
+   "craft",
+   "get"
+  ],
+  "brown carpet": [
+   "craft",
+   "get"
+  ],
+  "carrot on a stick": [
+   "craft",
+   "get"
+  ],
+  "chest minecart": [
+   "craft",
+   "get"
+  ],
+  "chiseled stone bricks": [
+   "craft",
+   "get"
+  ],
+  "coal block": [
+   "craft",
+   "get"
+  ],
+  "coals": [
+   "get"
+  ],
+  "coarse dirt": [
+   "craft",
+   "get"
+  ],
+  "cobblestone slab": [
+   "craft",
+   "get"
+  ],
+  "cobblestone stair": [
+   "craft",
+   "get"
+  ],
+  "cobblestone stairs": [
+   "craft",
+   "get"
+  ],
+  "cobblestone wall": [
+   "craft",
+   "get"
+  ],
+  "comparator": [
+   "craft",
+   "get"
+  ],
+  "composter": [
+   "craft",
+   "get"
+  ],
+  "cookie": [
+   "craft",
+   "get"
+  ],
+  "crossbow": [
+   "craft",
+   "get"
+  ],
+  "crying obsidian": [
+   "craft",
+   "get"
+  ],
+  "cyan banner": [
+   "craft",
+   "get"
+  ],
+  "cyan bed": [
+   "craft",
+   "get"
+  ],
+  "cyan concrete powder": [
+   "craft",
+   "get"
+  ],
+  "cyan stained glass": [
+   "craft",
+   "get"
+  ],
+  "cyan stained glass pane": [
+   "craft",
+   "get"
+  ],
+  "cyan terracotta": [
+   "craft",
+   "get"
+  ],
+  "cyan wool": [
+   "craft",
+   "get"
+  ],
+  "dark": [
+   "get"
+  ],
+  "daylight detector": [
+   "craft",
+   "get"
+  ],
+  "diamond block": [
+   "craft",
+   "get"
+  ],
+  "diamond boots": [
+   "craft",
+   "get"
+  ],
+  "diamond chestplate": [
+   "craft",
+   "get"
+  ],
+  "diamond helmet": [
+   "craft",
+   "get"
+  ],
+  "diamond leggings": [
+   "craft",
+   "get"
+  ],
+  "diorite stair": [
+   "craft",
+   "get"
+  ],
+  "dirt": [
+   "get"
+  ],
+  "dispenser": [
+   "craft",
+   "get"
+  ],
+  "dropper": [
+   "craft",
+   "get"
+  ],
+  "enchanting table": [
+   "craft",
+   "get"
+  ],
+  "end crystal": [
+   "craft",
+   "get"
+  ],
+  "end rod": [
+   "craft",
+   "get"
+  ],
+  "end stone bricks": [
+   "craft",
+   "get"
+  ],
+  "flower pot": [
+   "craft",
+   "get"
+  ],
+  "furnace minecart": [
+   "craft",
+   "get"
+  ],
+  "ghast tear": [
+   "get"
+  ],
+  "glass bottle": [
+   "craft",
+   "get"
+  ],
+  "glistering melon slice": [
+   "craft",
+   "get"
+  ],
+  "golden carrot": [
+   "craft",
+   "get"
+  ],
+  "granite slab": [
+   "craft",
+   "get"
+  ],
+  "granite stairs": [
+   "craft",
+   "get"
+  ],
+  "granite wall": [
+   "craft",
+   "get"
+  ],
+  "gray banner": [
+   "craft",
+   "get"
+  ],
+  "gray bed": [
+   "craft",
+   "get"
+  ],
+  "gray carpet": [
+   "craft",
+   "get"
+  ],
+  "gray concrete powder": [
+   "craft",
+   "get"
+  ],
+  "gray stained glass": [
+   "craft",
+   "get"
+  ],
+  "gray stained glass pane": [
+   "craft",
+   "get"
+  ],
+  "green concrete powder": [
+   "craft",
+   "get"
+  ],
+  "green terracotta": [
+   "craft",
+   "get"
+  ],
+  "hay block": [
+   "craft",
+   "get"
+  ],
+  "honey block": [
+   "craft",
+   "get"
+  ],
+  "honey bottle": [
+   "craft",
+   "get"
+  ],
+  "honeycomb block": [
+   "craft",
+   "get"
+  ],
+  "jungle stairs": [
+   "craft",
+   "get"
+  ],
+  "lapis block": [
+   "craft",
+   "get"
+  ],
+  "lead": [
+   "craft",
+   "get"
+  ],
+  "lectern": [
+   "craft",
+   "get"
+  ],
+  "lime banner": [
+   "craft",
+   "get"
+  ],
+  "lodestone": [
+   "craft",
+   "get"
+  ],
+  "logs": [
+   "craft",
+   "get"
+  ],
+  "melon slice": [
+   "get"
+  ],
+  "minecraft magenta banner": [
+   "craft",
+   "get"
+  ],
+  "minecraft magenta wool": [
+   "craft",
+   "get"
+  ],
+  "nether star": [
+   "get"
+  ],
+  "nether wart block": [
+   "craft",
+   "get"
+  ],
+  "oak stairs": [
+   "craft",
+   "get"
+  ],
+  "observer": [
+   "craft",
+   "get"
+  ],
+  "obsidian": [
+   "get"
+  ],
+  "planks": [
+   "craft",
+   "get"
+  ],
+  "polished blackstone brick stair": [
+   "craft",
+   "get"
+  ],
+  "popped chorus fruit": [
+   "get"
+  ],
+  "prismarine crystals": [
+   "craft",
+   "get"
+  ],
+  "pumpkin seeds": [
+   "get"
+  ],
+  "purple banner": [
+   "craft",
+   "get"
+  ],
+  "quartz block": [
+   "craft",
+   "get"
+  ],
+  "red nether brick": [
+   "craft",
+   "get"
+  ],
+  "redstone block": [
+   "craft",
+   "get"
+  ],
+  "respawn anchor": [
+   "craft",
+   "get"
+  ],
+  "sandstone stairs": [
+   "craft",
+   "get"
+  ],
+  "sandstone wall": [
+   "craft",
+   "get"
+  ],
+  "scaffolding": [
+   "craft",
+   "get"
+  ],
+  "sea lantern": [
+   "craft",
+   "get"
+  ],
+  "shears": [
+   "craft",
+   "get"
+  ],
+  "shield": [
+   "craft",
+   "get"
+  ],
+  "skull banner pattern": [
+   "craft",
+   "get"
+  ],
+  "slime block": [
+   "craft",
+   "get"
+  ],
+  "smithing table": [
+   "craft",
+   "get"
+  ],
+  "smoker": [
+   "craft",
+   "get"
+  ],
+  "soul campfire": [
+   "craft",
+   "get"
+  ],
+  "soul fire base block": [
+   "craft",
+   "get"
+  ],
+  "spruce fence": [
+   "craft",
+   "get"
+  ],
+  "spruce log": [
+   "craft",
+   "get"
+  ],
+  "spruce logs": [
+   "craft",
+   "get"
+  ],
+  "spruce plank": [
+   "craft",
+   "get"
+  ],
+  "spruce planks": [
+   "craft",
+   "get"
+  ],
+  "spruce sign": [
+   "craft",
+   "get"
+  ],
+  "stone axe": [
+   "craft",
+   "get"
+  ],
+  "stone brick slab": [
+   "craft",
+   "get"
+  ],
+  "stone brick stairs": [
+   "craft",
+   "get"
+  ],
+  "stone brick wall": [
+   "craft",
+   "get"
+  ],
+  "stone button": [
+   "craft",
+   "get"
+  ],
+  "stone crafting materials": [
+   "craft",
+   "get"
+  ],
+  "stone hoe": [
+   "craft",
+   "get"
+  ],
+  "stone pickaxe": [
+   "craft",
+   "get"
+  ],
+  "stone shovel": [
+   "craft",
+   "get"
+  ],
+  "stone stairs": [
+   "craft",
+   "get"
+  ],
+  "stone tool materials": [
+   "craft",
+   "get"
+  ],
+  "stonecutter": [
+   "craft",
+   "get"
+  ],
+  "target": [
+   "craft",
+   "get"
+  ],
+  "terracott": [
+   "craft",
+   "get"
+  ],
+  "warped fence": [
+   "craft",
+   "get"
+  ],
+  "warped fence gate": [
+   "craft",
+   "get"
+  ],
+  "warped plank": [
+   "craft",
+   "get"
+  ],
+  "warped planks": [
+   "craft",
+   "get"
+  ],
+  "warped sign": [
+   "craft",
+   "get"
+  ],
+  "warped stem": [
+   "craft",
+   "get"
+  ],
+  "warped stems": [
+   "craft",
+   "get"
+  ],
+  "white banner": [
+   "craft",
+   "get"
+  ],
+  "white concrete powder": [
+   "craft",
+   "get"
+  ],
+  "white stained glass": [
+   "craft",
+   "get"
+  ],
+  "white stained glass pane": [
+   "craft",
+   "get"
+  ],
+  "white terracotta": [
+   "craft",
+   "get"
+  ],
+  "wither skeleton skull": [
+   "craft",
+   "get"
+  ],
+  "wooden axe": [
+   "craft",
+   "get"
+  ],
+  "wooden hoe": [
+   "craft",
+   "get"
+  ],
+  "wooden pickaxe": [
+   "craft",
+   "get"
+  ],
+  "wooden shovel": [
+   "craft",
+   "get"
+  ],
+  "wooden slabs": [
+   "craft",
+   "get"
+  ],
+  "wooden sword": [
+   "craft",
+   "get"
+  ],
+  "wool": [
+   "craft",
+   "get"
+  ],
+  "yellow concrete powder": [
+   "craft",
+   "get"
+  ],
+  "yellow stained glass": [
+   "craft",
+   "get"
+  ],
+  "yellow stained glass pane": [
+   "craft",
+   "get"
+  ],
+  "yellow terracotta": [
+   "craft",
+   "get"
+  ]
+ },
+ "object_verbs": [
+  "craft",
+  "get"
+ ],
+ "e2_preconditions": {
+  "craft|1": [
+   "exists"
+  ],
+  "craft|2": [
+   "exists"
+  ],
+  "craft|3": [
+   "exists"
+  ],
+  "craft|4": [
+   "exists"
+  ]
+ },
+ "e3_lifecycle": {
+  "craft|0|iron ingot": [
+   "crafted"
+  ],
+  "craft|0|prismarine bricks": [
+   "crafted"
+  ]
+ },
+ "effects": {
+  "craft": {
+   "appears:acacia plank": 4,
+   "appears:red nether brick": 2,
+   "state:prismarine brick stairs->crafted": 1,
+   "appears:wool": 1,
+   "appears:minecraft magenta wool": 1,
+   "appears:minecraft magenta banner": 1,
+   "state:purple wool->crafted": 1,
+   "state:tnt->crafted": 1,
+   "state:iron ingot->crafted": 1,
+   "state:rabbit stew->crafted": 1
+  },
+  "get": {
+   "appears:acacia log": 5,
+   "appears:rabbit hide": 2,
+   "appears:blackstone": 1,
+   "appears:bamboo": 1,
+   "appears:string": 1,
+   "appears:oak logs": 1,
+   "appears:green dye": 1,
+   "appears:acacia logs": 1,
+   "appears:wither rose": 1,
+   "appears:jungle log": 1
+  }
+ },
+ "completion": {
+  "acacia stairs": {
+   "triplets": [
+    [
+     "acacia stairs",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "acacia stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "acacia stairs",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "acacia stairs",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "acacia stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "activator rail": {
+   "triplets": [
+    [
+     "activator rail",
+     "UsedFor",
+     "activating minecarts"
+    ],
+    [
+     "activator rail",
+     "UsedFor",
+     "transportation"
+    ],
+    [
+     "activator rail",
+     "HasProperty",
+     "redstone component"
+    ],
+    [
+     "activator rail",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "activator rail",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "anvil": {
+   "triplets": [
+    [
+     "anvil",
+     "UsedFor",
+     "repairing items"
+    ],
+    [
+     "anvil",
+     "UsedFor",
+     "renaming items"
+    ],
+    [
+     "anvil",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "anvil",
+     "HasProperty",
+     "heavy"
+    ],
+    [
+     "anvil",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "anvil",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "beacon": {
+   "triplets": [
+    [
+     "beacon",
+     "UsedFor",
+     "providing status effects"
+    ],
+    [
+     "beacon",
+     "UsedFor",
+     "lighting"
+    ],
+    [
+     "beacon",
+     "HasProperty",
+     "glowing"
+    ],
+    [
+     "beacon",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "beacon",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "bed": {
+   "triplets": [
+    [
+     "bed",
+     "UsedFor",
+     "sleeping"
+    ],
+    [
+     "bed",
+     "UsedFor",
+     "setting spawn point"
+    ],
+    [
+     "bed",
+     "HasProperty",
+     "comfortable"
+    ],
+    [
+     "bed",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "bed",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "beetroot soup": {
+   "triplets": [
+    [
+     "beetroot soup",
+     "UsedFor",
+     "eating"
+    ],
+    [
+     "beetroot soup",
+     "UsedFor",
+     "restoring hunger"
+    ],
+    [
+     "beetroot soup",
+     "HasProperty",
+     "edible"
+    ],
+    [
+     "beetroot soup",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "beetroot soup",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "birch stairs": {
+   "triplets": [
+    [
+     "birch stairs",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "birch stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "birch stairs",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "birch stairs",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "birch stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "black bed": {
+   "triplets": [
+    [
+     "black bed",
+     "UsedFor",
+     "sleeping"
+    ],
+    [
+     "black bed",
+     "UsedFor",
+     "setting spawn point"
+    ],
+    [
+     "black bed",
+     "HasProperty",
+     "black"
+    ],
+    [
+     "black bed",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "black bed",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "black carpet": {
+   "triplets": [
+    [
+     "black carpet",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "black carpet",
+     "UsedFor",
+     "covering floors"
+    ],
+    [
+     "black carpet",
+     "HasProperty",
+     "black"
+    ],
+    [
+     "black carpet",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "black carpet",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "blackstone slab": {
+   "triplets": [
+    [
+     "blackstone slab",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "blackstone slab",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "blackstone slab",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "blackstone slab",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "blackstone slab",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "blackstone stair": {
+   "triplets": [
+    [
+     "blackstone stair",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "blackstone stair",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "blackstone stair",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "blackstone stair",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "blackstone stair",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "blackstone stairs": {
+   "triplets": [
+    [
+     "blackstone stairs",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "blackstone stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "blackstone stairs",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "blackstone stairs",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "blackstone stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "blackstone wall": {
+   "triplets": [
+    [
+     "blackstone wall",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "blackstone wall",
+     "UsedFor",
+     "defense"
+    ],
+    [
+     "blackstone wall",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "blackstone wall",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "blackstone wall",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "blue banner": {
+   "triplets": [
+    [
+     "blue banner",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "blue banner",
+     "UsedFor",
+     "marking"
+    ],
+    [
+     "blue banner",
+     "HasProperty",
+     "blue"
+    ],
+    [
+     "blue banner",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "blue banner",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "blue bed": {
+   "triplets": [
+    [
+     "blue bed",
+     "UsedFor",
+     "sleeping"
+    ],
+    [
+     "blue bed",
+     "UsedFor",
+     "setting spawn point"
+    ],
+    [
+     "blue bed",
+     "HasProperty",
+     "blue"
+    ],
+    [
+     "blue bed",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "blue bed",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "blue carpet": {
+   "triplets": [
+    [
+     "blue carpet",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "blue carpet",
+     "UsedFor",
+     "covering floors"
+    ],
+    [
+     "blue carpet",
+     "HasProperty",
+     "blue"
+    ],
+    [
+     "blue carpet",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "blue carpet",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "bookshelf": {
+   "triplets": [
+    [
+     "bookshelf",
+     "UsedFor",
+     "storing books"
+    ],
+    [
+     "bookshelf",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "bookshelf",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "bookshelf",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "bookshelf",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "bread": {
+   "triplets": [
+    [
+     "bread",
+     "UsedFor",
+     "eating"
+    ],
+    [
+     "bread",
+     "UsedFor",
+     "restoring hunger"
+    ],
+    [
+     "bread",
+     "HasProperty",
+     "edible"
+    ],
+    [
+     "bread",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "bread",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "brewing stand": {
+   "triplets": [
+    [
+     "brewing stand",
+     "UsedFor",
+     "brewing potions"
+    ],
+    [
+     "brewing stand",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "brewing stand",
+     "HasProperty",
+     "functional"
+    ],
+    [
+     "brewing stand",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "brewing stand",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "brown banner": {
+   "triplets": [
+    [
+     "brown banner",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "brown banner",
+     "UsedFor",
+     "marking"
+    ],
+    [
+     "brown banner",
+     "HasProperty",
+     "brown"
+    ],
+    [
+     "brown banner",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "brown banner",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "brown bed": {
+   "triplets": [
+    [
+     "brown bed",
+     "UsedFor",
+     "sleeping"
+    ],
+    [
+     "brown bed",
+     "UsedFor",
+     "setting spawn point"
+    ],
+    [
+     "brown bed",
+     "HasProperty",
+     "brown"
+    ],
+    [
+     "brown bed",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "brown bed",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "brown carpet": {
+   "triplets": [
+    [
+     "brown carpet",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "brown carpet",
+     "UsedFor",
+     "covering floors"
+    ],
+    [
+     "brown carpet",
+     "HasProperty",
+     "brown"
+    ],
+    [
+     "brown carpet",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "brown carpet",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "carrot on a stick": {
+   "triplets": [
+    [
+     "carrot on a stick",
+     "UsedFor",
+     "controlling pigs"
+    ],
+    [
+     "carrot on a stick",
+     "UsedFor",
+     "transportation"
+    ],
+    [
+     "carrot on a stick",
+     "HasProperty",
+     "tool"
+    ],
+    [
+     "carrot on a stick",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "carrot on a stick",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "chest minecart": {
+   "triplets": [
+    [
+     "chest minecart",
+     "UsedFor",
+     "transporting items"
+    ],
+    [
+     "chest minecart",
+     "UsedFor",
+     "storage"
+    ],
+    [
+     "chest minecart",
+     "HasProperty",
+     "storage"
+    ],
+    [
+     "chest minecart",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "chest minecart",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "chiseled stone bricks": {
+   "triplets": [
+    [
+     "chiseled stone bricks",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "chiseled stone bricks",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "chiseled stone bricks",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "chiseled stone bricks",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "chiseled stone bricks",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "coal block": {
+   "triplets": [
+    [
+     "coal block",
+     "UsedFor",
+     "fuel"
+    ],
+    [
+     "coal block",
+     "UsedFor",
+     "storage"
+    ],
+    [
+     "coal block",
+     "HasProperty",
+     "black"
+    ],
+    [
+     "coal block",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "coal block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "coals": {
+   "triplets": [
+    [
+     "coals",
+     "UsedFor",
+     "fuel"
+    ],
+    [
+     "coals",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "coals",
+     "HasProperty",
+     "black"
+    ],
+    [
+     "coals",
+     "CapableOf",
+     "be obtained"
+    ],
+    [
+     "coals",
+     "ReceivesAction",
+     "mined"
+    ]
+   ],
+   "verbs": [
+    "get"
+   ]
+  },
+  "coarse dirt": {
+   "triplets": [
+    [
+     "coarse dirt",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "coarse dirt",
+     "UsedFor",
+     "landscaping"
+    ],
+    [
+     "coarse dirt",
+     "HasProperty",
+     "dirt"
+    ],
+    [
+     "coarse dirt",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "coarse dirt",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cobblestone slab": {
+   "triplets": [
+    [
+     "cobblestone slab",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "cobblestone slab",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "cobblestone slab",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "cobblestone slab",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "cobblestone slab",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cobblestone stair": {
+   "triplets": [
+    [
+     "cobblestone stair",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "cobblestone stair",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "cobblestone stair",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "cobblestone stair",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "cobblestone stair",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cobblestone stairs": {
+   "triplets": [
+    [
+     "cobblestone stairs",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "cobblestone stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "cobblestone stairs",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "cobblestone stairs",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "cobblestone stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cobblestone wall": {
+   "triplets": [
+    [
+     "cobblestone wall",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "cobblestone wall",
+     "UsedFor",
+     "defense"
+    ],
+    [
+     "cobblestone wall",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "cobblestone wall",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "cobblestone wall",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "comparator": {
+   "triplets": [
+    [
+     "comparator",
+     "UsedFor",
+     "comparing redstone signals"
+    ],
+    [
+     "comparator",
+     "UsedFor",
+     "redstone logic"
+    ],
+    [
+     "comparator",
+     "HasProperty",
+     "redstone component"
+    ],
+    [
+     "comparator",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "comparator",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "composter": {
+   "triplets": [
+    [
+     "composter",
+     "UsedFor",
+     "composting"
+    ],
+    [
+     "composter",
+     "UsedFor",
+     "creating bone meal"
+    ],
+    [
+     "composter",
+     "HasProperty",
+     "functional"
+    ],
+    [
+     "composter",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "composter",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cookie": {
+   "triplets": [
+    [
+     "cookie",
+     "UsedFor",
+     "eating"
+    ],
+    [
+     "cookie",
+     "UsedFor",
+     "restoring hunger"
+    ],
+    [
+     "cookie",
+     "HasProperty",
+     "edible"
+    ],
+    [
+     "cookie",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "cookie",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "crossbow": {
+   "triplets": [
+    [
+     "crossbow",
+     "UsedFor",
+     "shooting"
+    ],
+    [
+     "crossbow",
+     "UsedFor",
+     "combat"
+    ],
+    [
+     "crossbow",
+     "HasProperty",
+     "weapon"
+    ],
+    [
+     "crossbow",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "crossbow",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "crying obsidian": {
+   "triplets": [
+    [
+     "crying obsidian",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "crying obsidian",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "crying obsidian",
+     "HasProperty",
+     "glowing"
+    ],
+    [
+     "crying obsidian",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "crying obsidian",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cyan banner": {
+   "triplets": [
+    [
+     "cyan banner",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "cyan banner",
+     "UsedFor",
+     "marking"
+    ],
+    [
+     "cyan banner",
+     "HasProperty",
+     "cyan"
+    ],
+    [
+     "cyan banner",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "cyan banner",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cyan bed": {
+   "triplets": [
+    [
+     "cyan bed",
+     "UsedFor",
+     "sleeping"
+    ],
+    [
+     "cyan bed",
+     "UsedFor",
+     "setting spawn point"
+    ],
+    [
+     "cyan bed",
+     "HasProperty",
+     "cyan"
+    ],
+    [
+     "cyan bed",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "cyan bed",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cyan concrete powder": {
+   "triplets": [
+    [
+     "cyan concrete powder",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "cyan concrete powder",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "cyan concrete powder",
+     "HasProperty",
+     "cyan"
+    ],
+    [
+     "cyan concrete powder",
+     "CapableOf",
+     "be crafted"
+    ],
+    [
+     "cyan concrete powder",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cyan stained glass": {
+   "triplets": [
+    [
+     "cyan stained glass",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "cyan stained glass",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "cyan stained glass",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "cyan stained glass",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "cyan stained glass",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "cyan stained glass",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cyan stained glass pane": {
+   "triplets": [
+    [
+     "cyan stained glass pane",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "cyan stained glass pane",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "cyan stained glass pane",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "cyan stained glass pane",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "cyan stained glass pane",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "cyan stained glass pane",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cyan terracotta": {
+   "triplets": [
+    [
+     "cyan terracotta",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "cyan terracotta",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "cyan terracotta",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "cyan terracotta",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "cyan terracotta",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "cyan terracotta",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "cyan wool": {
+   "triplets": [
+    [
+     "cyan wool",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "cyan wool",
+     "HasProperty",
+     "soft"
+    ],
+    [
+     "cyan wool",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "cyan wool",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "cyan wool",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "cyan wool",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "dark": {
+   "triplets": [
+    [
+     "dark",
+     "HasProperty",
+     "absence of light"
+    ],
+    [
+     "dark",
+     "HasProperty",
+     "low visibility"
+    ],
+    [
+     "dark",
+     "UsedFor",
+     "hiding"
+    ],
+    [
+     "dark",
+     "CapableOf",
+     "cause mobs to spawn"
+    ],
+    [
+     "dark",
+     "ReceivesAction",
+     "created"
+    ]
+   ],
+   "verbs": [
+    "get"
+   ]
+  },
+  "daylight detector": {
+   "triplets": [
+    [
+     "daylight detector",
+     "UsedFor",
+     "detecting daylight"
+    ],
+    [
+     "daylight detector",
+     "UsedFor",
+     "redstone signal"
+    ],
+    [
+     "daylight detector",
+     "CapableOf",
+     "emit redstone power"
+    ],
+    [
+     "daylight detector",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "daylight detector",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "diamond block": {
+   "triplets": [
+    [
+     "diamond block",
+     "HasProperty",
+     "valuable"
+    ],
+    [
+     "diamond block",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "diamond block",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "diamond block",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "diamond block",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "diamond block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "diamond boots": {
+   "triplets": [
+    [
+     "diamond boots",
+     "HasProperty",
+     "protective"
+    ],
+    [
+     "diamond boots",
+     "HasProperty",
+     "durable"
+    ],
+    [
+     "diamond boots",
+     "UsedFor",
+     "protection"
+    ],
+    [
+     "diamond boots",
+     "UsedFor",
+     "armor"
+    ],
+    [
+     "diamond boots",
+     "CapableOf",
+     "be worn"
+    ],
+    [
+     "diamond boots",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "diamond chestplate": {
+   "triplets": [
+    [
+     "diamond chestplate",
+     "HasProperty",
+     "protective"
+    ],
+    [
+     "diamond chestplate",
+     "HasProperty",
+     "durable"
+    ],
+    [
+     "diamond chestplate",
+     "UsedFor",
+     "protection"
+    ],
+    [
+     "diamond chestplate",
+     "UsedFor",
+     "armor"
+    ],
+    [
+     "diamond chestplate",
+     "CapableOf",
+     "be worn"
+    ],
+    [
+     "diamond chestplate",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "diamond helmet": {
+   "triplets": [
+    [
+     "diamond helmet",
+     "HasProperty",
+     "protective"
+    ],
+    [
+     "diamond helmet",
+     "HasProperty",
+     "durable"
+    ],
+    [
+     "diamond helmet",
+     "UsedFor",
+     "protection"
+    ],
+    [
+     "diamond helmet",
+     "UsedFor",
+     "armor"
+    ],
+    [
+     "diamond helmet",
+     "CapableOf",
+     "be worn"
+    ],
+    [
+     "diamond helmet",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "diamond leggings": {
+   "triplets": [
+    [
+     "diamond leggings",
+     "HasProperty",
+     "protective"
+    ],
+    [
+     "diamond leggings",
+     "HasProperty",
+     "durable"
+    ],
+    [
+     "diamond leggings",
+     "UsedFor",
+     "protection"
+    ],
+    [
+     "diamond leggings",
+     "UsedFor",
+     "armor"
+    ],
+    [
+     "diamond leggings",
+     "CapableOf",
+     "be worn"
+    ],
+    [
+     "diamond leggings",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "diorite stair": {
+   "triplets": [
+    [
+     "diorite stair",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "diorite stair",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "diorite stair",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "diorite stair",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "diorite stair",
+     "CapableOf",
+     "be climbed"
+    ],
+    [
+     "diorite stair",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "dirt": {
+   "triplets": [
+    [
+     "dirt",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "dirt",
+     "HasProperty",
+     "brown"
+    ],
+    [
+     "dirt",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "dirt",
+     "UsedFor",
+     "farming"
+    ],
+    [
+     "dirt",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "dirt",
+     "CapableOf",
+     "grow plants"
+    ],
+    [
+     "dirt",
+     "ReceivesAction",
+     "dug"
+    ]
+   ],
+   "verbs": [
+    "get"
+   ]
+  },
+  "dispenser": {
+   "triplets": [
+    [
+     "dispenser",
+     "UsedFor",
+     "dispensing items"
+    ],
+    [
+     "dispenser",
+     "UsedFor",
+     "redstone"
+    ],
+    [
+     "dispenser",
+     "CapableOf",
+     "shoot arrows"
+    ],
+    [
+     "dispenser",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "dispenser",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "dropper": {
+   "triplets": [
+    [
+     "dropper",
+     "UsedFor",
+     "dropping items"
+    ],
+    [
+     "dropper",
+     "UsedFor",
+     "redstone"
+    ],
+    [
+     "dropper",
+     "CapableOf",
+     "eject items"
+    ],
+    [
+     "dropper",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "dropper",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "enchanting table": {
+   "triplets": [
+    [
+     "enchanting table",
+     "UsedFor",
+     "enchanting items"
+    ],
+    [
+     "enchanting table",
+     "UsedFor",
+     "magic"
+    ],
+    [
+     "enchanting table",
+     "CapableOf",
+     "enchant tools"
+    ],
+    [
+     "enchanting table",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "enchanting table",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "end crystal": {
+   "triplets": [
+    [
+     "end crystal",
+     "HasProperty",
+     "explosive"
+    ],
+    [
+     "end crystal",
+     "UsedFor",
+     "healing ender dragon"
+    ],
+    [
+     "end crystal",
+     "UsedFor",
+     "respawn ender dragon"
+    ],
+    [
+     "end crystal",
+     "CapableOf",
+     "explode"
+    ],
+    [
+     "end crystal",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "end crystal",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "end rod": {
+   "triplets": [
+    [
+     "end rod",
+     "HasProperty",
+     "light source"
+    ],
+    [
+     "end rod",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "end rod",
+     "UsedFor",
+     "lighting"
+    ],
+    [
+     "end rod",
+     "CapableOf",
+     "emit light"
+    ],
+    [
+     "end rod",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "end rod",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "end stone bricks": {
+   "triplets": [
+    [
+     "end stone bricks",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "end stone bricks",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "end stone bricks",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "end stone bricks",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "end stone bricks",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "flower pot": {
+   "triplets": [
+    [
+     "flower pot",
+     "UsedFor",
+     "holding plants"
+    ],
+    [
+     "flower pot",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "flower pot",
+     "CapableOf",
+     "hold flowers"
+    ],
+    [
+     "flower pot",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "flower pot",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "furnace minecart": {
+   "triplets": [
+    [
+     "furnace minecart",
+     "UsedFor",
+     "transportation"
+    ],
+    [
+     "furnace minecart",
+     "UsedFor",
+     "moving on rails"
+    ],
+    [
+     "furnace minecart",
+     "CapableOf",
+     "move"
+    ],
+    [
+     "furnace minecart",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "furnace minecart",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "ghast tear": {
+   "triplets": [
+    [
+     "ghast tear",
+     "HasProperty",
+     "valuable"
+    ],
+    [
+     "ghast tear",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "ghast tear",
+     "UsedFor",
+     "brewing"
+    ],
+    [
+     "ghast tear",
+     "CapableOf",
+     "be obtained"
+    ],
+    [
+     "ghast tear",
+     "ReceivesAction",
+     "collected"
+    ]
+   ],
+   "verbs": [
+    "get"
+   ]
+  },
+  "glass bottle": {
+   "triplets": [
+    [
+     "glass bottle",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "glass bottle",
+     "UsedFor",
+     "holding liquids"
+    ],
+    [
+     "glass bottle",
+     "UsedFor",
+     "brewing"
+    ],
+    [
+     "glass bottle",
+     "CapableOf",
+     "hold water"
+    ],
+    [
+     "glass bottle",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "glistering melon slice": {
+   "triplets": [
+    [
+     "glistering melon slice",
+     "HasProperty",
+     "shiny"
+    ],
+    [
+     "glistering melon slice",
+     "UsedFor",
+     "brewing"
+    ],
+    [
+     "glistering melon slice",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "glistering melon slice",
+     "CapableOf",
+     "be eaten"
+    ],
+    [
+     "glistering melon slice",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "golden carrot": {
+   "triplets": [
+    [
+     "golden carrot",
+     "HasProperty",
+     "valuable"
+    ],
+    [
+     "golden carrot",
+     "UsedFor",
+     "brewing"
+    ],
+    [
+     "golden carrot",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "golden carrot",
+     "CapableOf",
+     "be eaten"
+    ],
+    [
+     "golden carrot",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "granite slab": {
+   "triplets": [
+    [
+     "granite slab",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "granite slab",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "granite slab",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "granite slab",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "granite slab",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "granite stairs": {
+   "triplets": [
+    [
+     "granite stairs",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "granite stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "granite stairs",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "granite stairs",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "granite stairs",
+     "CapableOf",
+     "be climbed"
+    ],
+    [
+     "granite stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "granite wall": {
+   "triplets": [
+    [
+     "granite wall",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "granite wall",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "granite wall",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "granite wall",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "granite wall",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "gray banner": {
+   "triplets": [
+    [
+     "gray banner",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "gray banner",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "gray banner",
+     "UsedFor",
+     "marking"
+    ],
+    [
+     "gray banner",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "gray banner",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "gray bed": {
+   "triplets": [
+    [
+     "gray bed",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "gray bed",
+     "UsedFor",
+     "sleeping"
+    ],
+    [
+     "gray bed",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "gray bed",
+     "CapableOf",
+     "be slept in"
+    ],
+    [
+     "gray bed",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "gray bed",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "gray carpet": {
+   "triplets": [
+    [
+     "gray carpet",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "gray carpet",
+     "HasProperty",
+     "soft"
+    ],
+    [
+     "gray carpet",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "gray carpet",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "gray carpet",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "gray concrete powder": {
+   "triplets": [
+    [
+     "gray concrete powder",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "gray concrete powder",
+     "HasProperty",
+     "powdery"
+    ],
+    [
+     "gray concrete powder",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "gray concrete powder",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "gray concrete powder",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "gray concrete powder",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "gray stained glass": {
+   "triplets": [
+    [
+     "gray stained glass",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "gray stained glass",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "gray stained glass",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "gray stained glass",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "gray stained glass",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "gray stained glass",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "gray stained glass pane": {
+   "triplets": [
+    [
+     "gray stained glass pane",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "gray stained glass pane",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "gray stained glass pane",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "gray stained glass pane",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "gray stained glass pane",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "gray stained glass pane",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "green concrete powder": {
+   "triplets": [
+    [
+     "green concrete powder",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "green concrete powder",
+     "HasProperty",
+     "powdery"
+    ],
+    [
+     "green concrete powder",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "green concrete powder",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "green concrete powder",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "green concrete powder",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "green terracotta": {
+   "triplets": [
+    [
+     "green terracotta",
+     "HasProperty",
+     "colored"
+    ],
+    [
+     "green terracotta",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "green terracotta",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "green terracotta",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "green terracotta",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "green terracotta",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "hay block": {
+   "triplets": [
+    [
+     "hay block",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "hay block",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "hay block",
+     "UsedFor",
+     "feeding animals"
+    ],
+    [
+     "hay block",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "hay block",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "hay block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "honey block": {
+   "triplets": [
+    [
+     "honey block",
+     "HasProperty",
+     "sticky"
+    ],
+    [
+     "honey block",
+     "HasProperty",
+     "translucent"
+    ],
+    [
+     "honey block",
+     "UsedFor",
+     "sliding"
+    ],
+    [
+     "honey block",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "honey block",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "honey block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "honey bottle": {
+   "triplets": [
+    [
+     "honey bottle",
+     "HasProperty",
+     "sweet"
+    ],
+    [
+     "honey bottle",
+     "UsedFor",
+     "drinking"
+    ],
+    [
+     "honey bottle",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "honey bottle",
+     "CapableOf",
+     "be drunk"
+    ],
+    [
+     "honey bottle",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "honeycomb block": {
+   "triplets": [
+    [
+     "honeycomb block",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "honeycomb block",
+     "HasProperty",
+     "yellow"
+    ],
+    [
+     "honeycomb block",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "honeycomb block",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "honeycomb block",
+     "CapableOf",
+     "be placed"
+    ],
+    [
+     "honeycomb block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "jungle stairs": {
+   "triplets": [
+    [
+     "jungle stairs",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "jungle stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "jungle stairs",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "jungle stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "lapis block": {
+   "triplets": [
+    [
+     "lapis block",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "lapis block",
+     "UsedFor",
+     "enchanting"
+    ],
+    [
+     "lapis block",
+     "HasProperty",
+     "blue"
+    ],
+    [
+     "lapis block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "lead": {
+   "triplets": [
+    [
+     "lead",
+     "UsedFor",
+     "leading animals"
+    ],
+    [
+     "lead",
+     "CapableOf",
+     "pull mobs"
+    ],
+    [
+     "lead",
+     "HasProperty",
+     "string-like"
+    ],
+    [
+     "lead",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "lectern": {
+   "triplets": [
+    [
+     "lectern",
+     "UsedFor",
+     "holding books"
+    ],
+    [
+     "lectern",
+     "UsedFor",
+     "reading"
+    ],
+    [
+     "lectern",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "lectern",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "lime banner": {
+   "triplets": [
+    [
+     "lime banner",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "lime banner",
+     "HasProperty",
+     "green"
+    ],
+    [
+     "lime banner",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "lodestone": {
+   "triplets": [
+    [
+     "lodestone",
+     "UsedFor",
+     "compass pointing"
+    ],
+    [
+     "lodestone",
+     "HasProperty",
+     "magnetic"
+    ],
+    [
+     "lodestone",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "logs": {
+   "triplets": [
+    [
+     "logs",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "logs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "logs",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "logs",
+     "ReceivesAction",
+     "chopped"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "melon slice": {
+   "triplets": [
+    [
+     "melon slice",
+     "UsedFor",
+     "eating"
+    ],
+    [
+     "melon slice",
+     "HasProperty",
+     "edible"
+    ],
+    [
+     "melon slice",
+     "HasProperty",
+     "green"
+    ],
+    [
+     "melon slice",
+     "ReceivesAction",
+     "eaten"
+    ]
+   ],
+   "verbs": [
+    "get"
+   ]
+  },
+  "minecraft magenta banner": {
+   "triplets": [
+    [
+     "minecraft magenta banner",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "minecraft magenta banner",
+     "HasProperty",
+     "magenta"
+    ],
+    [
+     "minecraft magenta banner",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "minecraft magenta wool": {
+   "triplets": [
+    [
+     "minecraft magenta wool",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "minecraft magenta wool",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "minecraft magenta wool",
+     "HasProperty",
+     "magenta"
+    ],
+    [
+     "minecraft magenta wool",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "nether star": {
+   "triplets": [
+    [
+     "nether star",
+     "UsedFor",
+     "crafting beacons"
+    ],
+    [
+     "nether star",
+     "HasProperty",
+     "rare"
+    ],
+    [
+     "nether star",
+     "ReceivesAction",
+     "dropped"
+    ]
+   ],
+   "verbs": [
+    "get"
+   ]
+  },
+  "nether wart block": {
+   "triplets": [
+    [
+     "nether wart block",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "nether wart block",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "nether wart block",
+     "HasProperty",
+     "red"
+    ],
+    [
+     "nether wart block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "oak stairs": {
+   "triplets": [
+    [
+     "oak stairs",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "oak stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "oak stairs",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "oak stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "observer": {
+   "triplets": [
+    [
+     "observer",
+     "UsedFor",
+     "detecting block updates"
+    ],
+    [
+     "observer",
+     "CapableOf",
+     "emit redstone signal"
+    ],
+    [
+     "observer",
+     "HasProperty",
+     "redstone component"
+    ],
+    [
+     "observer",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "obsidian": {
+   "triplets": [
+    [
+     "obsidian",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "obsidian",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "obsidian",
+     "HasProperty",
+     "hard"
+    ],
+    [
+     "obsidian",
+     "ReceivesAction",
+     "mined"
+    ]
+   ],
+   "verbs": [
+    "get"
+   ]
+  },
+  "planks": {
+   "triplets": [
+    [
+     "planks",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "planks",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "planks",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "planks",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "polished blackstone brick stair": {
+   "triplets": [
+    [
+     "polished blackstone brick stair",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "polished blackstone brick stair",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "polished blackstone brick stair",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "polished blackstone brick stair",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "popped chorus fruit": {
+   "triplets": [
+    [
+     "popped chorus fruit",
+     "UsedFor",
+     "eating"
+    ],
+    [
+     "popped chorus fruit",
+     "HasProperty",
+     "edible"
+    ],
+    [
+     "popped chorus fruit",
+     "ReceivesAction",
+     "eaten"
+    ]
+   ],
+   "verbs": [
+    "get"
+   ]
+  },
+  "prismarine crystals": {
+   "triplets": [
+    [
+     "prismarine crystals",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "prismarine crystals",
+     "HasProperty",
+     "blue"
+    ],
+    [
+     "prismarine crystals",
+     "ReceivesAction",
+     "mined"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "pumpkin seeds": {
+   "triplets": [
+    [
+     "pumpkin seeds",
+     "UsedFor",
+     "planting"
+    ],
+    [
+     "pumpkin seeds",
+     "UsedFor",
+     "growing pumpkins"
+    ],
+    [
+     "pumpkin seeds",
+     "HasProperty",
+     "edible"
+    ],
+    [
+     "pumpkin seeds",
+     "ReceivesAction",
+     "planted"
+    ]
+   ],
+   "verbs": [
+    "get"
+   ]
+  },
+  "purple banner": {
+   "triplets": [
+    [
+     "purple banner",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "purple banner",
+     "HasProperty",
+     "purple"
+    ],
+    [
+     "purple banner",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "quartz block": {
+   "triplets": [
+    [
+     "quartz block",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "quartz block",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "quartz block",
+     "HasProperty",
+     "white"
+    ],
+    [
+     "quartz block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "red nether brick": {
+   "triplets": [
+    [
+     "red nether brick",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "red nether brick",
+     "HasProperty",
+     "red"
+    ],
+    [
+     "red nether brick",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "redstone block": {
+   "triplets": [
+    [
+     "redstone block",
+     "UsedFor",
+     "powering redstone"
+    ],
+    [
+     "redstone block",
+     "CapableOf",
+     "emit redstone signal"
+    ],
+    [
+     "redstone block",
+     "HasProperty",
+     "red"
+    ],
+    [
+     "redstone block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "respawn anchor": {
+   "triplets": [
+    [
+     "respawn anchor",
+     "UsedFor",
+     "setting spawn point"
+    ],
+    [
+     "respawn anchor",
+     "CapableOf",
+     "respawn player"
+    ],
+    [
+     "respawn anchor",
+     "HasProperty",
+     "glowing"
+    ],
+    [
+     "respawn anchor",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "sandstone stairs": {
+   "triplets": [
+    [
+     "sandstone stairs",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "sandstone stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "sandstone stairs",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "sandstone stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "sandstone wall": {
+   "triplets": [
+    [
+     "sandstone wall",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "sandstone wall",
+     "UsedFor",
+     "defense"
+    ],
+    [
+     "sandstone wall",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "sandstone wall",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "scaffolding": {
+   "triplets": [
+    [
+     "scaffolding",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "scaffolding",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "scaffolding",
+     "HasProperty",
+     "temporary"
+    ],
+    [
+     "scaffolding",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "sea lantern": {
+   "triplets": [
+    [
+     "sea lantern",
+     "UsedFor",
+     "lighting"
+    ],
+    [
+     "sea lantern",
+     "CapableOf",
+     "emit light"
+    ],
+    [
+     "sea lantern",
+     "HasProperty",
+     "glowing"
+    ],
+    [
+     "sea lantern",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "shears": {
+   "triplets": [
+    [
+     "shears",
+     "UsedFor",
+     "shearing"
+    ],
+    [
+     "shears",
+     "UsedFor",
+     "cutting"
+    ],
+    [
+     "shears",
+     "CapableOf",
+     "cut wool"
+    ],
+    [
+     "shears",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "shield": {
+   "triplets": [
+    [
+     "shield",
+     "UsedFor",
+     "blocking attacks"
+    ],
+    [
+     "shield",
+     "UsedFor",
+     "defense"
+    ],
+    [
+     "shield",
+     "CapableOf",
+     "block damage"
+    ],
+    [
+     "shield",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "skull banner pattern": {
+   "triplets": [
+    [
+     "skull banner pattern",
+     "UsedFor",
+     "crafting banners"
+    ],
+    [
+     "skull banner pattern",
+     "UsedFor",
+     "decoration"
+    ],
+    [
+     "skull banner pattern",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "slime block": {
+   "triplets": [
+    [
+     "slime block",
+     "UsedFor",
+     "bouncing"
+    ],
+    [
+     "slime block",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "slime block",
+     "HasProperty",
+     "bouncy"
+    ],
+    [
+     "slime block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "smithing table": {
+   "triplets": [
+    [
+     "smithing table",
+     "UsedFor",
+     "upgrading gear"
+    ],
+    [
+     "smithing table",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "smithing table",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "smithing table",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "smoker": {
+   "triplets": [
+    [
+     "smoker",
+     "UsedFor",
+     "cooking food"
+    ],
+    [
+     "smoker",
+     "CapableOf",
+     "cook food"
+    ],
+    [
+     "smoker",
+     "HasProperty",
+     "stone"
+    ],
+    [
+     "smoker",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "soul campfire": {
+   "triplets": [
+    [
+     "soul campfire",
+     "UsedFor",
+     "lighting"
+    ],
+    [
+     "soul campfire",
+     "UsedFor",
+     "cooking"
+    ],
+    [
+     "soul campfire",
+     "HasProperty",
+     "blue flame"
+    ],
+    [
+     "soul campfire",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "soul fire base block": {
+   "triplets": [
+    [
+     "soul fire base block",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "soul fire base block",
+     "HasProperty",
+     "soul fire"
+    ],
+    [
+     "soul fire base block",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "spruce fence": {
+   "triplets": [
+    [
+     "spruce fence",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "spruce fence",
+     "UsedFor",
+     "enclosing"
+    ],
+    [
+     "spruce fence",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "spruce fence",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "spruce log": {
+   "triplets": [
+    [
+     "spruce log",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "spruce log",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "spruce log",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "spruce log",
+     "ReceivesAction",
+     "chopped"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "spruce logs": {
+   "triplets": [
+    [
+     "spruce logs",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "spruce logs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "spruce logs",
+     "HasProperty",
+     "wooden"
+    ],
+    [
+     "spruce logs",
+     "ReceivesAction",
+     "chopped"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "spruce plank": {
+   "triplets": [
+    [
+     "spruce plank",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "spruce plank",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "spruce plank",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "spruce plank",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "spruce planks": {
+   "triplets": [
+    [
+     "spruce planks",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "spruce planks",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "spruce planks",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "spruce planks",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "spruce sign": {
+   "triplets": [
+    [
+     "spruce sign",
+     "UsedFor",
+     "displaying text"
+    ],
+    [
+     "spruce sign",
+     "UsedFor",
+     "labeling"
+    ],
+    [
+     "spruce sign",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "spruce sign",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone axe": {
+   "triplets": [
+    [
+     "stone axe",
+     "UsedFor",
+     "chopping wood"
+    ],
+    [
+     "stone axe",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "stone axe",
+     "CapableOf",
+     "cut wood"
+    ],
+    [
+     "stone axe",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone brick slab": {
+   "triplets": [
+    [
+     "stone brick slab",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "stone brick slab",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "stone brick slab",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone brick stairs": {
+   "triplets": [
+    [
+     "stone brick stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "stone brick stairs",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "stone brick stairs",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "stone brick stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone brick wall": {
+   "triplets": [
+    [
+     "stone brick wall",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "stone brick wall",
+     "UsedFor",
+     "blocking"
+    ],
+    [
+     "stone brick wall",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "stone brick wall",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone button": {
+   "triplets": [
+    [
+     "stone button",
+     "UsedFor",
+     "activating mechanisms"
+    ],
+    [
+     "stone button",
+     "CapableOf",
+     "emit redstone signal"
+    ],
+    [
+     "stone button",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "stone button",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone crafting materials": {
+   "triplets": [
+    [
+     "stone crafting materials",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "stone crafting materials",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "stone crafting materials",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone hoe": {
+   "triplets": [
+    [
+     "stone hoe",
+     "UsedFor",
+     "tilling soil"
+    ],
+    [
+     "stone hoe",
+     "UsedFor",
+     "farming"
+    ],
+    [
+     "stone hoe",
+     "CapableOf",
+     "till soil"
+    ],
+    [
+     "stone hoe",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone pickaxe": {
+   "triplets": [
+    [
+     "stone pickaxe",
+     "UsedFor",
+     "mining"
+    ],
+    [
+     "stone pickaxe",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "stone pickaxe",
+     "CapableOf",
+     "mine stone"
+    ],
+    [
+     "stone pickaxe",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone shovel": {
+   "triplets": [
+    [
+     "stone shovel",
+     "UsedFor",
+     "digging"
+    ],
+    [
+     "stone shovel",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "stone shovel",
+     "CapableOf",
+     "dig soil"
+    ],
+    [
+     "stone shovel",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone stairs": {
+   "triplets": [
+    [
+     "stone stairs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "stone stairs",
+     "UsedFor",
+     "climbing"
+    ],
+    [
+     "stone stairs",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "stone stairs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stone tool materials": {
+   "triplets": [
+    [
+     "stone tool materials",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "stone tool materials",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "stone tool materials",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "stonecutter": {
+   "triplets": [
+    [
+     "stonecutter",
+     "UsedFor",
+     "cutting stone"
+    ],
+    [
+     "stonecutter",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "stonecutter",
+     "CapableOf",
+     "cut stone"
+    ],
+    [
+     "stonecutter",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "target": {
+   "triplets": [
+    [
+     "target",
+     "UsedFor",
+     "shooting"
+    ],
+    [
+     "target",
+     "UsedFor",
+     "practicing archery"
+    ],
+    [
+     "target",
+     "CapableOf",
+     "emit redstone signal"
+    ],
+    [
+     "target",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "terracott": {
+   "triplets": [
+    [
+     "terracott",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "terracott",
+     "UsedFor",
+     "decorating"
+    ],
+    [
+     "terracott",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "terracott",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "warped fence": {
+   "triplets": [
+    [
+     "warped fence",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "warped fence",
+     "UsedFor",
+     "blocking"
+    ],
+    [
+     "warped fence",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "warped fence",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "warped fence gate": {
+   "triplets": [
+    [
+     "warped fence gate",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "warped fence gate",
+     "UsedFor",
+     "controlling access"
+    ],
+    [
+     "warped fence gate",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "warped fence gate",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "warped plank": {
+   "triplets": [
+    [
+     "warped plank",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "warped plank",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "warped plank",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "warped plank",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "warped planks": {
+   "triplets": [
+    [
+     "warped planks",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "warped planks",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "warped planks",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "warped planks",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "warped sign": {
+   "triplets": [
+    [
+     "warped sign",
+     "UsedFor",
+     "displaying text"
+    ],
+    [
+     "warped sign",
+     "UsedFor",
+     "labeling"
+    ],
+    [
+     "warped sign",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "warped sign",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "warped stem": {
+   "triplets": [
+    [
+     "warped stem",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "warped stem",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "warped stem",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "warped stem",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "warped stems": {
+   "triplets": [
+    [
+     "warped stems",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "warped stems",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "warped stems",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "warped stems",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "white banner": {
+   "triplets": [
+    [
+     "white banner",
+     "UsedFor",
+     "decorating"
+    ],
+    [
+     "white banner",
+     "UsedFor",
+     "marking"
+    ],
+    [
+     "white banner",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "white banner",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "white concrete powder": {
+   "triplets": [
+    [
+     "white concrete powder",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "white concrete powder",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "white concrete powder",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "white concrete powder",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "white stained glass": {
+   "triplets": [
+    [
+     "white stained glass",
+     "UsedFor",
+     "decorating"
+    ],
+    [
+     "white stained glass",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "white stained glass",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "white stained glass",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "white stained glass pane": {
+   "triplets": [
+    [
+     "white stained glass pane",
+     "UsedFor",
+     "decorating"
+    ],
+    [
+     "white stained glass pane",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "white stained glass pane",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "white stained glass pane",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "white terracotta": {
+   "triplets": [
+    [
+     "white terracotta",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "white terracotta",
+     "UsedFor",
+     "decorating"
+    ],
+    [
+     "white terracotta",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "white terracotta",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "wither skeleton skull": {
+   "triplets": [
+    [
+     "wither skeleton skull",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "wither skeleton skull",
+     "UsedFor",
+     "decorating"
+    ],
+    [
+     "wither skeleton skull",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "wither skeleton skull",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "wooden axe": {
+   "triplets": [
+    [
+     "wooden axe",
+     "UsedFor",
+     "chopping wood"
+    ],
+    [
+     "wooden axe",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "wooden axe",
+     "CapableOf",
+     "cut wood"
+    ],
+    [
+     "wooden axe",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "wooden hoe": {
+   "triplets": [
+    [
+     "wooden hoe",
+     "UsedFor",
+     "tilling soil"
+    ],
+    [
+     "wooden hoe",
+     "UsedFor",
+     "farming"
+    ],
+    [
+     "wooden hoe",
+     "CapableOf",
+     "till soil"
+    ],
+    [
+     "wooden hoe",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "wooden pickaxe": {
+   "triplets": [
+    [
+     "wooden pickaxe",
+     "UsedFor",
+     "mining"
+    ],
+    [
+     "wooden pickaxe",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "wooden pickaxe",
+     "CapableOf",
+     "mine stone"
+    ],
+    [
+     "wooden pickaxe",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "wooden shovel": {
+   "triplets": [
+    [
+     "wooden shovel",
+     "UsedFor",
+     "digging"
+    ],
+    [
+     "wooden shovel",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "wooden shovel",
+     "CapableOf",
+     "dig soil"
+    ],
+    [
+     "wooden shovel",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "wooden slabs": {
+   "triplets": [
+    [
+     "wooden slabs",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "wooden slabs",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "wooden slabs",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "wooden sword": {
+   "triplets": [
+    [
+     "wooden sword",
+     "UsedFor",
+     "fighting"
+    ],
+    [
+     "wooden sword",
+     "UsedFor",
+     "combat"
+    ],
+    [
+     "wooden sword",
+     "CapableOf",
+     "attack"
+    ],
+    [
+     "wooden sword",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "wool": {
+   "triplets": [
+    [
+     "wool",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "wool",
+     "UsedFor",
+     "decorating"
+    ],
+    [
+     "wool",
+     "HasProperty",
+     "flammable"
+    ],
+    [
+     "wool",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "yellow concrete powder": {
+   "triplets": [
+    [
+     "yellow concrete powder",
+     "UsedFor",
+     "crafting"
+    ],
+    [
+     "yellow concrete powder",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "yellow concrete powder",
+     "HasProperty",
+     "solid"
+    ],
+    [
+     "yellow concrete powder",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "yellow stained glass": {
+   "triplets": [
+    [
+     "yellow stained glass",
+     "UsedFor",
+     "decorating"
+    ],
+    [
+     "yellow stained glass",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "yellow stained glass",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "yellow stained glass",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "yellow stained glass pane": {
+   "triplets": [
+    [
+     "yellow stained glass pane",
+     "UsedFor",
+     "decorating"
+    ],
+    [
+     "yellow stained glass pane",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "yellow stained glass pane",
+     "HasProperty",
+     "transparent"
+    ],
+    [
+     "yellow stained glass pane",
+     "ReceivesAction",
+     "crafted"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  },
+  "yellow terracotta": {
+   "triplets": [
+    [
+     "yellow terracotta",
+     "HasProperty",
+     "yellow"
+    ],
+    [
+     "yellow terracotta",
+     "HasProperty",
+     "hard"
+    ],
+    [
+     "yellow terracotta",
+     "UsedFor",
+     "making pottery"
+    ],
+    [
+     "yellow terracotta",
+     "UsedFor",
+     "building"
+    ],
+    [
+     "yellow terracotta",
+     "CapableOf",
+     "be shaped"
+    ],
+    [
+     "yellow terracotta",
+     "ReceivesAction",
+     "fired"
+    ]
+   ],
+   "verbs": [
+    "craft",
+    "get"
+   ]
+  }
+ },
+ "n_entities_completed": 161
+}

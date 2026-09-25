@@ -1,0 +1,10 @@
+{"id": "sciworld/dev/test-conductivity/450", "dataset": "sciworld", "task_type": "test-conductivity", "task_name": "test-conductivity", "variation": 450, "goal": ""}
+{"id": "sciworld/dev/identify-life-stages-1/6", "dataset": "sciworld", "task_type": "identify-life-stages-1", "task_name": "identify-life-stages-1", "variation": 6, "goal": ""}
+{"id": "sciworld/dev/mendelian-genetics-unknown-plant/240", "dataset": "sciworld", "task_type": "mendelian-genetics-unknown-plant", "task_name": "mendelian-genetics-unknown-plant", "variation": 240, "goal": ""}
+{"id": "sciworld/dev/identify-life-stages-2/4", "dataset": "sciworld", "task_type": "identify-life-stages-2", "task_name": "identify-life-stages-2", "variation": 4, "goal": ""}
+{"id": "sciworld/dev/change-the-state-of-matter-of/14", "dataset": "sciworld", "task_type": "change-the-state-of-matter-of", "task_name": "change-the-state-of-matter-of", "variation": 14, "goal": ""}
+{"id": "sciworld/dev/find-plant/150", "dataset": "sciworld", "task_type": "find-plant", "task_name": "find-plant", "variation": 150, "goal": ""}
+{"id": "sciworld/dev/inclined-plane-friction-unnamed-surfaces/80", "dataset": "sciworld", "task_type": "inclined-plane-friction-unnamed-surfaces", "task_name": "inclined-plane-friction-unnamed-surfaces", "variation": 80, "goal": ""}
+{"id": "sciworld/dev/inclined-plane-friction-named-surfaces/692", "dataset": "sciworld", "task_type": "inclined-plane-friction-named-surfaces", "task_name": "inclined-plane-friction-named-surfaces", "variation": 692, "goal": ""}
+{"id": "sciworld/dev/test-conductivity-of-unknown-substances/300", "dataset": "sciworld", "task_type": "test-conductivity-of-unknown-substances", "task_name": "test-conductivity-of-unknown-substances", "variation": 300, "goal": ""}
+{"id": "sciworld/dev/freeze/14", "dataset": "sciworld", "task_type": "freeze", "task_name": "freeze", "variation": 14, "goal": ""}

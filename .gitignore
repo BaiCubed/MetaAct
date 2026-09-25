@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+logs/runs/*
+!logs/runs/.gitkeep
+fig/
+*.pdf
+!assets/*
+.DS_Store

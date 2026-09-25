@@ -1,0 +1,6 @@
+{"id": "textcraft/dev/sticky-piston/120", "dataset": "textcraft", "task_type": "piston", "target": "sticky piston", "depth": 3, "seed": 120, "goal": ""}
+{"id": "textcraft/dev/tnt-minecart/121", "dataset": "textcraft", "task_type": "minecart", "target": "tnt minecart", "depth": 3, "seed": 121, "goal": ""}
+{"id": "textcraft/dev/trapped-chest/122", "dataset": "textcraft", "task_type": "chest", "target": "trapped chest", "depth": 3, "seed": 122, "goal": ""}
+{"id": "textcraft/dev/warped-fungus-on-a-stick/123", "dataset": "textcraft", "task_type": "stick", "target": "warped fungus on a stick", "depth": 3, "seed": 123, "goal": ""}
+{"id": "textcraft/dev/writable-book/124", "dataset": "textcraft", "task_type": "book", "target": "writable book", "depth": 3, "seed": 124, "goal": ""}
+{"id": "textcraft/dev/yellow-banner/125", "dataset": "textcraft", "task_type": "banner", "target": "yellow banner", "depth": 3, "seed": 125, "goal": ""}

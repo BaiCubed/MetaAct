@@ -1,0 +1,41 @@
+[
+ {
+  "task_type": "webshop",
+  "variant": "Full Union",
+  "rules": 2,
+  "cov": 0.3571,
+  "rho": 0.4082,
+  "eff": 0.0,
+  "ok": 0.0,
+  "J": 0.3827,
+  "passed": true,
+  "held_cov": 0.4103,
+  "held_ok": 0.0
+ },
+ {
+  "task_type": "webshop",
+  "variant": "Minimal Pruned",
+  "rules": 1,
+  "cov": 0.3571,
+  "rho": 0.4082,
+  "eff": 0.0,
+  "ok": 0.0,
+  "J": 0.3827,
+  "passed": true,
+  "held_cov": 0.4103,
+  "held_ok": 0.0
+ },
+ {
+  "task_type": "webshop",
+  "variant": "Top-1",
+  "rules": 1,
+  "cov": 0.3571,
+  "rho": 0.4082,
+  "eff": 0.0,
+  "ok": 0.0,
+  "J": 0.3827,
+  "passed": true,
+  "held_cov": 0.4103,
+  "held_ok": 0.0
+ }
+]

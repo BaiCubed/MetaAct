@@ -1,0 +1,254 @@
+{
+ "Your task is to boil lead. For compounds without a boiling point, combusting the substance is also acceptable. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Begin by locating the lead, then apply heat to bring it to a boil; if a substance does not have a boiling point, burning it is an allowed alternative.",
+  "reorder": "First, focus on the substance. For compounds without a boiling point, combusting the substance is also acceptable. Then, take actions that will cause it to change its state of matter. Your task is to boil lead.",
+  "synonym": "Your task is to boil lead. For compounds lacking a boiling point, combusting the substance is also permissible. First, focus on the substance. Then, take steps that will cause it to change its state of matter.",
+  "distractor": "Your task is to boil lead. For compounds without a boiling point, combusting the substance is also acceptable. First, focus on the substance. Then, take actions that will cause it to change its state of matter. Be careful not to inhale any fumes during the process.",
+  "control": "Your task is to melt gold. For compounds without a melting point, freezing the substance is also acceptable. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to boil tin. For compounds without a boiling point, combusting the substance is also acceptable. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Your objective is to bring tin to a boil. If a compound lacks a boiling point, burning it is also permissible. Start by locating the substance, then perform actions to induce a phase change.",
+  "reorder": "First, focus on the substance. Then, take actions that will cause it to change its state of matter. Your task is to boil tin. For compounds without a boiling point, combusting the substance is also acceptable.",
+  "synonym": "Your goal is to boil tin. For compounds lacking a boiling point, combusting the substance is also permitted. First, concentrate on the substance. Then, take steps that will cause it to change its state of matter.",
+  "distractor": "Your task is to boil tin. For compounds without a boiling point, combusting the substance is also acceptable. First, focus on the substance. Then, take actions that will cause it to change its state of matter. Ensure you are wearing proper safety equipment during the experiment.",
+  "control": "Your task is to boil gold. For compounds without a boiling point, combusting the substance is also acceptable. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to change the state of matter of lead. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Begin by locating the lead, then perform actions to alter its state of matter.",
+  "reorder": "Take actions that will cause it to change its state of matter, but first focus on the substance lead.",
+  "synonym": "Your task is to modify the state of matter of lead. First, concentrate on the substance. Then, take steps that will cause it to change its state of matter.",
+  "distractor": "Your task is to change the state of matter of lead. First, focus on the substance. Then, take actions that will cause it to change its state of matter, which is a fundamental concept in physics.",
+  "control": "Your task is to change the state of matter of gold. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to change the state of matter of tin. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Begin by locating the tin, then perform actions to alter its physical state.",
+  "reorder": "First, focus on the substance. Your task is to change the state of matter of tin. Then, take actions that will cause it to change its state of matter.",
+  "synonym": "Your job is to change the state of matter of tin. First, concentrate on the substance. Then, perform actions that will cause it to alter its state of matter.",
+  "distractor": "Your task is to change the state of matter of tin. First, focus on the substance. Then, take actions that will cause it to change its state of matter, ensuring you follow proper safety protocols.",
+  "control": "Your task is to change the state of matter of gold. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to determine if unknown substance U is electrically conductive. The unknown substance U is located around the workshop. First, focus on the unknown substance U. If it is electrically conductive, place it in the green box. If it is electrically nonconductive, place it in the blue box.": {
+  "paraphrase": "Your goal is to ascertain whether unknown substance U conducts electricity. You can find unknown substance U around the workshop. Begin by focusing on unknown substance U. Should it be electrically conductive, put it inside the green box. Should it be electrically nonconductive, put it inside the blue box.",
+  "reorder": "The unknown substance U is located around the workshop. Your task is to determine if unknown substance U is electrically conductive. If it is electrically nonconductive, place it in the blue box. If it is electrically conductive, place it in the green box. First, focus on the unknown substance U.",
+  "synonym": "Your job is to determine if unknown substance U is electrically conductive. The unknown substance U is situated around the workshop. First, focus on the unknown substance U. If it is electrically conductive, put it in the green box. If it is electrically nonconductive, put it in the blue box.",
+  "distractor": "Your task is to determine if unknown substance U is electrically conductive. The unknown substance U is located around the workshop. First, focus on the unknown substance U. If it is electrically conductive, place it in the green box. If it is electrically nonconductive, place it in the blue box. Make sure to wipe the substance clean before sorting it.",
+  "control": "Your task is to determine if unknown liquid Z is magnetic. The unknown liquid Z is located around the laboratory. First, focus on the unknown liquid Z. If it is magnetic, place it in the red chest. If it is non-magnetic, place it in the yellow chest."
+ },
+ "Your task is to determine if unknown substance U is electrically conductive. The unknown substance U is located around the workshop. First, focus on the unknown substance U. If it is electrically conductive, place it in the red box. If it is electrically nonconductive, place it in the green box.": {
+  "paraphrase": "You need to assess the electrical conductivity of unknown substance U, which can be found around the workshop. Begin by locating and focusing on unknown substance U. Should the substance prove to be electrically conductive, put it inside the red box; should it be electrically nonconductive, put it inside the green box.",
+  "reorder": "The unknown substance U is located around the workshop. First, focus on the unknown substance U. Your task is to determine if unknown substance U is electrically conductive. If it is electrically conductive, place it in the red box. If it is electrically nonconductive, place it in the green box.",
+  "synonym": "Your job is to ascertain if unknown substance U is electrically conductive. The unknown substance U is found around the workshop. First, concentrate on the unknown substance U. If it is electrically conductive, put it in the red box. If it is electrically nonconductive, put it in the green box.",
+  "distractor": "Your task is to determine if unknown substance U is electrically conductive. The unknown substance U is located around the workshop. First, focus on the unknown substance U. If it is electrically conductive, place it in the red box. If it is electrically nonconductive, place it in the green box. Make sure the workshop lights are on before you begin.",
+  "control": "Your task is to determine if unknown liquid Z is magnetic. The unknown liquid Z is located around the laboratory. First, focus on the unknown liquid Z. If it is magnetic, place it in the blue bucket. If it is non-magnetic, place it in the yellow bucket."
+ },
+ "Your task is to determine whether spherical seed shape is a dominant or recessive trait in the unknown D plant. If the trait is dominant, focus on the green box. If the trait is recessive, focus on the blue box.": {
+  "paraphrase": "You need to find out if spherical seed shape acts as a dominant or recessive trait in the unknown D plant, then focus on the green box if it is dominant or the blue box if it is recessive.",
+  "reorder": "Focus on the green box if spherical seed shape is a dominant trait in the unknown D plant, but focus on the blue box if the trait is recessive; your task is to determine which it is.",
+  "synonym": "Your job is to ascertain whether spherical seed shape is a dominant or recessive trait in the unknown D plant. If the trait is dominant, concentrate on the green box. If the trait is recessive, concentrate on the blue box.",
+  "distractor": "Your task is to determine whether spherical seed shape is a dominant or recessive trait in the unknown D plant. If the trait is dominant, focus on the green box. If the trait is recessive, focus on the blue box, which is located near the window.",
+  "control": "Your task is to determine whether wrinkled seed shape is a dominant or recessive trait in the unknown F plant. If the trait is dominant, focus on the red box. If the trait is recessive, focus on the yellow box."
+ },
+ "Your task is to determine whether spherical seed shape is a dominant or recessive trait in the unknown D plant. If the trait is dominant, focus on the red box. If the trait is recessive, focus on the green box.": {
+  "paraphrase": "You need to find out if the unknown D plant has dominant or recessive spherical seed shape. In the event the trait is dominant, pay attention to the red box; otherwise, if it is recessive, pay attention to the green box.",
+  "reorder": "If the trait is dominant, focus on the red box; if the trait is recessive, focus on the green box, as you determine whether spherical seed shape is a dominant or recessive trait in the unknown D plant.",
+  "synonym": "Your job is to ascertain whether spherical seed shape is a dominant or recessive trait in the unknown D plant. If the trait is dominant, concentrate on the red box. If the trait is recessive, concentrate on the green box.",
+  "distractor": "Your task is to determine whether spherical seed shape is a dominant or recessive trait in the unknown D plant. If the trait is dominant, focus on the red box. If the trait is recessive, focus on the green box, which is located near the bottom of the screen.",
+  "control": "Your task is to determine whether wrinkled seed shape is a dominant or recessive trait in the unknown Z plant. If the trait is dominant, focus on the blue box. If the trait is recessive, focus on the yellow box."
+ },
+ "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the orange box in the living room.": {
+  "paraphrase": "Locate a non-living thing, then transport it to the orange box located in the living room.",
+  "reorder": "First, focus on the thing. Your task is to find a(n) non-living thing. Then, move it to the orange box in the living room.",
+  "synonym": "Your job is to locate a non-living thing. First, concentrate on the thing. Then, transport it to the orange box in the living room.",
+  "distractor": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the orange box in the living room, which is near the window.",
+  "control": "Your task is to find a(n) living creature. First, focus on the creature. Then, move it to the purple crate in the kitchen."
+ },
+ "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the yellow box in the living room.": {
+  "paraphrase": "Locate a non-living thing, concentrate on it, and then transport it to the yellow box located in the living room.",
+  "reorder": "First, focus on the thing. Your task is to find a(n) non-living thing. Then, move it to the yellow box in the living room.",
+  "synonym": "Your job is to locate a non-living thing. First, concentrate on the thing. Then, transport it to the yellow box in the living room.",
+  "distractor": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the yellow box in the living room, which is near the window.",
+  "control": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the blue crate in the kitchen."
+ },
+ "Your task is to focus on the 4 life stages of the dove, starting from earliest to latest.": {
+  "paraphrase": "Arrange the four life stages of the dove in chronological order, beginning with the earliest stage and ending with the latest.",
+  "reorder": "Starting from earliest to latest, focus on the 4 life stages of the dove.",
+  "synonym": "Concentrate on the 4 life stages of the dove, proceeding from earliest to latest.",
+  "distractor": "Focus on the 4 life stages of the dove, starting from earliest to latest, as shown in the biology textbook diagram.",
+  "control": "Focus on the 4 life stages of the eagle, starting from earliest to latest."
+ },
+ "Your task is to focus on the 4 life stages of the giant tortoise, starting from earliest to latest.": {
+  "paraphrase": "Beginning with the earliest and proceeding to the latest, describe the four life stages of the giant tortoise.",
+  "reorder": "Starting from earliest to latest, your task is to focus on the 4 life stages of the giant tortoise.",
+  "synonym": "Your job is to focus on the 4 life stages of the giant tortoise, beginning from earliest to latest.",
+  "distractor": "Your task is to focus on the 4 life stages of the giant tortoise, starting from earliest to latest, which are fascinating to observe.",
+  "control": "Your task is to focus on the 4 life stages of the emperor penguin, starting from earliest to latest."
+ },
+ "Your task is to focus on the life stages of the lemon plant, starting from earliest to latest. The plants are located outside.": {
+  "paraphrase": "Beginning with the earliest phase and proceeding to the latest, describe the life cycle of the lemon plants situated outdoors.",
+  "reorder": "The plants are located outside; your task is to focus on the life stages of the lemon plant, starting from earliest to latest.",
+  "synonym": "Your job is to concentrate on the life stages of the lemon plant, beginning from earliest to latest. The plants are positioned outside.",
+  "distractor": "Your task is to focus on the life stages of the lemon plant, starting from earliest to latest, which will help identify the optimal harvest time. The plants are located outside.",
+  "control": "Your task is to focus on the life stages of the oak tree, starting from earliest to latest. The plants are located inside."
+ },
+ "Your task is to focus on the life stages of the orange plant, starting from earliest to latest. The plants are located outside.": {
+  "paraphrase": "Concentrate on the developmental phases of the orange plant, ordered from the initial stage to the final stage. The plants are situated outdoors.",
+  "reorder": "The plants are located outside. Your task is to focus on the life stages of the orange plant, starting from earliest to latest.",
+  "synonym": "Your job is to focus on the life stages of the orange plant, beginning from earliest to latest. The plants are situated outside.",
+  "distractor": "Your task is to focus on the life stages of the orange plant, starting from earliest to latest. The plants are located outside in the garden.",
+  "control": "Your task is to focus on the life stages of the apple tree, starting from earliest to latest. The plants are located inside."
+ },
+ "Your task is to freeze lead. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Begin by locating the lead, then perform the necessary steps to transform it into a solid state.",
+  "reorder": "Take actions that will cause it to change its state of matter after first focusing on the substance, in order to freeze the lead.",
+  "synonym": "Your objective is to freeze lead. First, concentrate on the substance. Then, execute actions that will cause it to alter its state of matter.",
+  "distractor": "Your task is to freeze lead. First, focus on the substance. Then, take actions that will cause it to change its state of matter, ensuring the container remains stable.",
+  "control": "Your task is to freeze water. First, focus on the liquid. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to freeze tin. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Your goal is to solidify tin. Begin by locating the substance, then perform the necessary steps to alter its physical state.",
+  "reorder": "First, focus on the substance. Then, take actions that will cause it to change its state of matter. Your task is to freeze tin.",
+  "synonym": "Your job is to freeze tin. First, concentrate on the substance. Then, execute actions that will cause it to change its state of matter.",
+  "distractor": "Your task is to freeze tin. First, focus on the substance. Then, take actions that will cause it to change its state of matter, which is a common procedure in metallurgy.",
+  "control": "Your task is to freeze gold. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to grow a orange. This will require growing several plants, and them being crosspollinated to produce fruit.  Seeds can be found in the bathroom. To complete the task, focus on the grown orange.": {
+  "paraphrase": "Your objective is to cultivate an orange, which involves raising multiple plants and cross-pollinating them to generate fruit, with seeds located in the bathroom, and success depends on centering your attention on the mature orange.",
+  "reorder": "Seeds can be found in the bathroom. To complete the task, focus on the grown orange. Your task is to grow a orange. This will require growing several plants, and them being crosspollinated to produce fruit.",
+  "synonym": "Your goal is to grow a orange. This will necessitate cultivating several plants, and them being crosspollinated to yield fruit. Seeds can be located in the bathroom. To finish the task, focus on the grown orange.",
+  "distractor": "Your task is to grow a orange. This will require growing several plants, and them being crosspollinated to produce fruit. Seeds can be found in the bathroom. To complete the task, focus on the grown orange. The bathroom also contains a watering can that might be useful.",
+  "control": "Your task is to grow a pineapple. This will require growing several trees, and them being crosspollinated to produce fruit. Seeds can be found in the kitchen. To complete the task, focus on the grown pineapple."
+ },
+ "Your task is to measure the temperature of unknown substance B, which is located around the bathroom. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 200.0 degrees celsius, place it in the yellow box. If the unknown substance B temperature is below 200.0 degrees celsius, place it in the purple box. The boxes are located around the bathroom.": {
+  "paraphrase": "Use the thermometer to check the temperature of unknown substance B found in the bathroom. If the reading exceeds 200.0 degrees celsius, put the substance in the yellow box; otherwise, put it in the purple box, both of which are in the bathroom.",
+  "reorder": "First, focus on the thermometer. Next, focus on the unknown substance B, which is located around the bathroom. The boxes are located around the bathroom. If the unknown substance B temperature is above 200.0 degrees celsius, place it in the yellow box. If the unknown substance B temperature is below 200.0 degrees celsius, place it in the purple box.",
+  "synonym": "Your task is to measure the temperature of unknown substance B, which is situated around the bathroom. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 200.0 degrees celsius, put it in the yellow box. If the unknown substance B temperature is below 200.0 degrees celsius, put it in the purple box. The boxes are situated around the bathroom.",
+  "distractor": "Your task is to measure the temperature of unknown substance B, which is located around the bathroom. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 200.0 degrees celsius, place it in the yellow box. If the unknown substance B temperature is below 200.0 degrees celsius, place it in the purple box. The boxes are located around the bathroom. Make sure to record the temperature reading in your notebook.",
+  "control": "Your task is to measure the temperature of unknown substance G, which is located around the kitchen. First, focus on the thermostat. Next, focus on the unknown substance G. If the unknown substance G temperature is above 75.0 degrees fahrenheit, place it in the green chest. If the unknown substance G temperature is below 75.0 degrees fahrenheit, place it in the orange chest. The chests are located around the kitchen."
+ },
+ "Your task is to measure the temperature of wire, which is located around the living room. First, focus on the thermometer. Next, focus on the wire. If the wire temperature is above 200.0 degrees celsius, place it in the red box. If the wire temperature is below 200.0 degrees celsius, place it in the green box. The boxes are located around the bathroom.": {
+  "paraphrase": "Locate the wire in the living room and measure its temperature using the thermometer. If the reading exceeds 200.0 degrees celsius, put the wire in the red box; otherwise, put it in the green box, both of which are in the bathroom.",
+  "reorder": "First, focus on the thermometer. Next, focus on the wire, which is located around the living room. The boxes are located around the bathroom. If the wire temperature is above 200.0 degrees celsius, place it in the red box. If the wire temperature is below 200.0 degrees celsius, place it in the green box.",
+  "synonym": "Your job is to measure the temperature of wire, which is situated around the living room. First, focus on the thermometer. Next, focus on the wire. If the wire temperature is above 200.0 degrees celsius, put it in the red box. If the wire temperature is below 200.0 degrees celsius, put it in the green box. The boxes are situated around the bathroom.",
+  "distractor": "Your task is to measure the temperature of wire, which is located around the living room. First, focus on the thermometer. Next, focus on the wire. If the wire temperature is above 200.0 degrees celsius, place it in the red box. If the wire temperature is below 200.0 degrees celsius, place it in the green box. The boxes are located around the bathroom. Make sure you record the temperature reading on a notepad.",
+  "control": "Your task is to measure the temperature of pipe, which is located around the living room. First, focus on the thermostat. Next, focus on the pipe. If the pipe temperature is above 200.0 degrees celsius, place it in the blue crate. If the pipe temperature is below 200.0 degrees celsius, place it in the yellow crate. The crates are located around the kitchen."
+ },
+ "Your task is to melt lead. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Your objective is to liquefy lead. Begin by concentrating on the substance, then perform actions that will induce a change in its state of matter.",
+  "reorder": "First, focus on the substance. Then, take actions that will cause it to change its state of matter. Your task is to melt lead.",
+  "synonym": "Your job is to melt lead. Start by focusing on the substance. Then, execute actions that will cause it to change its state of matter.",
+  "distractor": "Your task is to melt lead. First, focus on the substance. Then, take actions that will cause it to change its state of matter. Be careful not to inhale any fumes during the process.",
+  "control": "Your task is to freeze mercury. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to melt tin. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Your objective is to liquefy tin. Begin by concentrating on the substance, then perform actions to alter its physical state.",
+  "reorder": "First, focus on the substance. Then, take actions that will cause it to change its state of matter. Your task is to melt tin.",
+  "synonym": "Your job is to melt tin. First, concentrate on the substance. Then, perform actions that will cause it to change its state of matter.",
+  "distractor": "Your task is to melt tin. First, focus on the substance. Then, take actions that will cause it to change its state of matter while ensuring safety precautions are followed.",
+  "control": "Your task is to freeze mercury. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to use chemistry to create violet paint. When you are done, focus on the violet paint.": {
+  "paraphrase": "Employ chemistry techniques to produce violet paint, then direct your attention to the violet paint upon completion.",
+  "reorder": "When you are done, focus on the violet paint; your task is to use chemistry to create violet paint.",
+  "synonym": "Your job is to utilize chemistry to make violet paint. When you are finished, concentrate on the violet paint.",
+  "distractor": "Your task is to use chemistry to create violet paint, which is a popular color for artistic projects. When you are done, focus on the violet paint.",
+  "control": "Your task is to use chemistry to create crimson dye. When you are done, focus on the crimson dye."
+ },
+ "Your task is to use chemistry to create violet-red paint. When you are part-way done, focus on the intermediate (secondary color) paint you created.  When you are completely done, focus on the violet paint.": {
+  "paraphrase": "Your goal is to produce violet-red paint using chemistry. Halfway through the process, attend to the intermediate secondary color paint you made. Once you have finished, attend to the violet paint.",
+  "reorder": "When you are part-way done, focus on the intermediate (secondary color) paint you created. When you are completely done, focus on the violet paint. Your task is to use chemistry to create violet-red paint.",
+  "synonym": "Your objective is to use chemistry to produce violet-red paint. When you are part-way done, concentrate on the intermediate (secondary color) paint you created. When you are completely done, concentrate on the violet paint.",
+  "distractor": "Your task is to use chemistry to create violet-red paint. When you are part-way done, focus on the intermediate (secondary color) paint you created. When you are completely done, focus on the violet paint, which is the final product of the experiment.",
+  "control": "Your task is to use chemistry to create orange paint. When you are part-way done, focus on the intermediate (secondary color) paint you created. When you are completely done, focus on the green paint."
+ },
+ "Your task is to boil water. For compounds without a boiling point, combusting the substance is also acceptable. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Your goal is to bring water to a boil. If a compound lacks a boiling point, burning the substance is also permissible. Begin by focusing on the substance. Afterward, perform actions to induce a change in its state of matter.",
+  "reorder": "First, focus on the substance. Your task is to boil water. For compounds without a boiling point, combusting the substance is also acceptable. Then, take actions that will cause it to change its state of matter.",
+  "synonym": "Your task is to boil water. For compounds lacking a boiling point, combusting the substance is also acceptable. First, focus on the substance. Then, take steps that will cause it to change its state of matter.",
+  "distractor": "Your task is to boil water. For compounds without a boiling point, combusting the substance is also acceptable. First, focus on the substance. Then, take actions that will cause it to change its state of matter. Be careful not to spill any liquid during the process.",
+  "control": "Your task is to melt ice. For compounds without a melting point, freezing the substance is also acceptable. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to change the state of matter of water. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Start by focusing on the substance water, then perform actions to alter its state of matter.",
+  "reorder": "Take actions that will cause it to change its state of matter, but first focus on the substance water.",
+  "synonym": "Your goal is to change the state of matter of water. First, focus on the substance. Then, take steps that will cause it to change its state of matter.",
+  "distractor": "Your task is to change the state of matter of water. First, focus on the substance. Then, take actions that will cause it to change its state of matter, keeping in mind the ambient temperature.",
+  "control": "Your task is to change the state of matter of mercury. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to determine if unknown substance B is electrically conductive. The unknown substance B is located around the workshop. First, focus on the unknown substance B. If it is electrically conductive, place it in the red box. If it is electrically nonconductive, place it in the green box.": {
+  "paraphrase": "You need to assess the electrical conductivity of unknown substance B, which can be found around the workshop. Begin by locating unknown substance B. Should it conduct electricity, put it inside the red box; otherwise, if it does not conduct electricity, put it inside the green box.",
+  "reorder": "The unknown substance B is located around the workshop. Your task is to determine if unknown substance B is electrically conductive. First, focus on the unknown substance B. If it is electrically conductive, place it in the red box. If it is electrically nonconductive, place it in the green box.",
+  "synonym": "Your job is to ascertain if unknown substance B is electrically conductive. The unknown substance B is situated around the workshop. First, direct your attention to the unknown substance B. If it is electrically conductive, put it in the red box. If it is electrically nonconductive, put it in the green box.",
+  "distractor": "Your task is to determine if unknown substance B is electrically conductive. The unknown substance B is located around the workshop. First, focus on the unknown substance B. If it is electrically conductive, place it in the red box. If it is electrically nonconductive, place it in the green box. Make sure to wipe the substance clean before testing it.",
+  "control": "Your task is to determine if unknown liquid C is magnetic. The unknown liquid C is located around the laboratory. First, focus on the unknown liquid C. If it is magnetic, place it in the blue bucket. If it is non-magnetic, place it in the yellow bucket."
+ },
+ "Your task is to determine whether blue seed color is a dominant or recessive trait in the unknown E plant. If the trait is dominant, focus on the red box. If the trait is recessive, focus on the green box.": {
+  "paraphrase": "You need to find out if the unknown E plant has blue seed color as a dominant or recessive trait, then focus on the red box for dominant or the green box for recessive.",
+  "reorder": "If the trait is dominant, focus on the red box; if the trait is recessive, focus on the green box, after determining whether blue seed color is a dominant or recessive trait in the unknown E plant.",
+  "synonym": "Your task is to ascertain whether blue seed color is a dominant or recessive trait in the unknown E plant. If the trait is dominant, concentrate on the red box. If the trait is recessive, concentrate on the green box.",
+  "distractor": "Your task is to determine whether blue seed color is a dominant or recessive trait in the unknown E plant, which is located in the laboratory. If the trait is dominant, focus on the red box. If the trait is recessive, focus on the green box.",
+  "control": "Your task is to determine whether yellow flower color is a dominant or recessive trait in the unknown F plant. If the trait is dominant, focus on the blue circle. If the trait is recessive, focus on the yellow triangle."
+ },
+ "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the kitchen.": {
+  "paraphrase": "Locate a non-living thing, then transport it to the kitchen's red box.",
+  "reorder": "First, focus on the thing. Your task is to find a(n) non-living thing. Then, move it to the red box in the kitchen.",
+  "synonym": "Your job is to locate a non-living thing. First, concentrate on the thing. Then, transport it to the red box in the kitchen.",
+  "distractor": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the kitchen, which is located near the counter.",
+  "control": "Your task is to find a(n) living creature. First, focus on the creature. Then, move it to the blue bowl in the bathroom."
+ },
+ "Your task is to focus on the 4 life stages of the turtle, starting from earliest to latest.": {
+  "paraphrase": "Arrange the four life stages of the turtle in chronological order, beginning with the earliest and ending with the latest.",
+  "reorder": "Starting from earliest to latest, focus on the 4 life stages of the turtle.",
+  "synonym": "Concentrate on the 4 life stages of the turtle, starting from earliest to latest.",
+  "distractor": "Focus on the 4 life stages of the turtle, starting from earliest to latest, as this sequence is critical for understanding reptile development.",
+  "control": "Focus on the 4 growth phases of the butterfly, starting from earliest to latest."
+ },
+ "Your task is to focus on the life stages of the apple plant, starting from earliest to latest. The plants are located outside.": {
+  "paraphrase": "You must concentrate on the apple plant's life stages, beginning with the earliest and proceeding to the latest, noting that the plants are situated outdoors.",
+  "reorder": "The plants are located outside; your task is to focus on the life stages of the apple plant, starting from earliest to latest.",
+  "synonym": "Your duty is to concentrate on the life stages of the apple plant, beginning from earliest to latest. The plants are situated outside.",
+  "distractor": "Your task is to focus on the life stages of the apple plant, starting from earliest to latest. The plants are located outside and receive plenty of sunlight.",
+  "control": "Your task is to focus on the life stages of the oak tree, starting from earliest to latest. The plants are located inside."
+ },
+ "Your task is to freeze water. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Begin by concentrating on the water, then perform actions to alter its state of matter.",
+  "reorder": "Focus on the substance first, then take actions that will cause it to change its state of matter to freeze water.",
+  "synonym": "Your task is to freeze water. First, focus on the substance. Then, take steps that will cause it to change its state of matter.",
+  "distractor": "Your task is to freeze water. First, focus on the substance. Then, take actions that will cause it to change its state of matter after locating a suitable container.",
+  "control": "Your task is to boil oil. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to grow a apple. This will require growing several plants, and them being crosspollinated to produce fruit.  Seeds can be found in the kitchen. To complete the task, focus on the grown apple.": {
+  "paraphrase": "Your objective is to cultivate an apple, which involves raising multiple plants that must cross-pollinate to yield fruit. You can locate seeds in the kitchen. To finish the task, concentrate on the mature apple.",
+  "reorder": "Seeds can be found in the kitchen. To complete the task, focus on the grown apple. Your task is to grow a apple. This will require growing several plants, and them being crosspollinated to produce fruit.",
+  "synonym": "Your job is to grow a apple. This will necessitate growing several plants, and them being crosspollinated to generate fruit. Seeds can be located in the kitchen. To finish the task, focus on the grown apple.",
+  "distractor": "Your task is to grow a apple. This will require growing several plants, and them being crosspollinated to produce fruit. Seeds can be found in the kitchen, which is located down the hall. To complete the task, focus on the grown apple.",
+  "control": "Your task is to grow a banana. This will require growing several trees, and them being crosspollinated to produce fruit. Seeds can be found in the pantry. To complete the task, focus on the grown banana."
+ },
+ "Your task is to measure the temperature of unknown substance B, which is located around the living room. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 100.0 degrees celsius, place it in the red box. If the unknown substance B temperature is below 100.0 degrees celsius, place it in the green box. The boxes are located around the bathroom.": {
+  "paraphrase": "Locate unknown substance B in the living room and measure its temperature using the thermometer. If the temperature exceeds 100.0 degrees celsius, put the substance in the red box; otherwise, put it in the green box. You can find the boxes in the bathroom.",
+  "reorder": "First, focus on the thermometer. Next, focus on the unknown substance B, which is located around the living room. The boxes are located around the bathroom. If the unknown substance B temperature is above 100.0 degrees celsius, place it in the red box. If the unknown substance B temperature is below 100.0 degrees celsius, place it in the green box.",
+  "synonym": "Your task is to gauge the temperature of unknown substance B, which is situated around the living room. First, look at the thermometer. Next, look at the unknown substance B. If the unknown substance B temperature is above 100.0 degrees celsius, put it in the red box. If the unknown substance B temperature is below 100.0 degrees celsius, put it in the green box. The boxes are situated around the bathroom.",
+  "distractor": "Your task is to measure the temperature of unknown substance B, which is located around the living room. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 100.0 degrees celsius, place it in the red box. If the unknown substance B temperature is below 100.0 degrees celsius, place it in the green box. The boxes are located around the bathroom. Make sure to handle the substance carefully to avoid spills.",
+  "control": "Your task is to measure the temperature of unknown substance X, which is located around the kitchen. First, focus on the thermostat. Next, focus on the unknown substance X. If the unknown substance X temperature is above 100.0 degrees celsius, place it in the blue chest. If the unknown substance X temperature is below 100.0 degrees celsius, place it in the yellow chest. The chests are located around the bedroom."
+ },
+ "Your task is to melt water. First, focus on the substance. Then, take actions that will cause it to change its state of matter.": {
+  "paraphrase": "Begin by concentrating on the water, then perform actions to transform it into a liquid state.",
+  "reorder": "Take actions that will cause it to change its state of matter after you focus on the substance.",
+  "synonym": "Your task is to melt water. First, concentrate on the substance. Then, take steps that will cause it to change its state of matter.",
+  "distractor": "Your task is to melt water. First, focus on the substance. Then, take actions that will cause it to change its state of matter while ensuring the container remains stable.",
+  "control": "Your task is to melt chocolate. First, focus on the substance. Then, take actions that will cause it to change its state of matter."
+ },
+ "Your task is to use chemistry to create green paint. When you are done, focus on the green paint.": {
+  "paraphrase": "Your goal is to produce green paint through chemistry, then center your attention on the green paint once it is finished.",
+  "reorder": "When you are done, focus on the green paint; your task is to use chemistry to create green paint.",
+  "synonym": "Your objective is to employ chemistry to produce green paint. When you are finished, concentrate on the green paint.",
+  "distractor": "Your task is to use chemistry to create green paint, which is a popular color for art projects. When you are done, focus on the green paint.",
+  "control": "Your task is to use chemistry to create red dye. When you are done, focus on the red dye."
+ },
+ "Your task is to use chemistry to create green-blue paint. When you are part-way done, focus on the intermediate (secondary color) paint you created.  When you are completely done, focus on the green paint.": {
+  "paraphrase": "Employ chemistry to produce green-blue paint. Upon partial completion, attend to the intermediate secondary color paint you made. Once fully finished, attend to the green paint.",
+  "reorder": "When you are part-way done, focus on the intermediate (secondary color) paint you created; when you are completely done, focus on the green paint; your task is to use chemistry to create green-blue paint.",
+  "synonym": "Your job is to utilize chemistry to produce green-blue paint. When you are partially finished, concentrate on the intermediate (secondary color) paint you created. When you are fully done, concentrate on the green paint.",
+  "distractor": "Your task is to use chemistry to create green-blue paint, which is useful for art projects. When you are part-way done, focus on the intermediate (secondary color) paint you created. When you are completely done, focus on the green paint.",
+  "control": "Your task is to use chemistry to create red-orange paint. When you are part-way done, focus on the intermediate (secondary color) paint you created. When you are completely done, focus on the yellow paint."
+ }
+}

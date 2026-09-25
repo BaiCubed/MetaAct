@@ -1,0 +1,20 @@
+{"id": "textcraft/test/cyan-concrete-powder/40", "dataset": "textcraft", "task_type": "powder", "target": "cyan concrete powder", "depth": 3, "seed": 40, "goal": ""}
+{"id": "textcraft/test/cyan-stained-glass/41", "dataset": "textcraft", "task_type": "glass", "target": "cyan stained glass", "depth": 3, "seed": 41, "goal": ""}
+{"id": "textcraft/test/cyan-stained-glass-pane/42", "dataset": "textcraft", "task_type": "pane", "target": "cyan stained glass pane", "depth": 3, "seed": 42, "goal": ""}
+{"id": "textcraft/test/cyan-terracotta/43", "dataset": "textcraft", "task_type": "terracotta", "target": "cyan terracotta", "depth": 3, "seed": 43, "goal": ""}
+{"id": "textcraft/test/cyan-wool/44", "dataset": "textcraft", "task_type": "wool", "target": "cyan wool", "depth": 3, "seed": 44, "goal": ""}
+{"id": "textcraft/test/dark-prismarine-slab/45", "dataset": "textcraft", "task_type": "slab", "target": "dark prismarine slab", "depth": 3, "seed": 45, "goal": ""}
+{"id": "textcraft/test/dark-prismarine-stairs/46", "dataset": "textcraft", "task_type": "stairs", "target": "dark prismarine stairs", "depth": 3, "seed": 46, "goal": ""}
+{"id": "textcraft/test/dispenser/47", "dataset": "textcraft", "task_type": "dispenser", "target": "dispenser", "depth": 3, "seed": 47, "goal": ""}
+{"id": "textcraft/test/enchanting-table/48", "dataset": "textcraft", "task_type": "table", "target": "enchanting table", "depth": 3, "seed": 48, "goal": ""}
+{"id": "textcraft/test/end-crystal/49", "dataset": "textcraft", "task_type": "crystal", "target": "end crystal", "depth": 3, "seed": 49, "goal": ""}
+{"id": "textcraft/test/ender-chest/50", "dataset": "textcraft", "task_type": "chest", "target": "ender chest", "depth": 3, "seed": 50, "goal": ""}
+{"id": "textcraft/test/furnace-minecart/51", "dataset": "textcraft", "task_type": "minecart", "target": "furnace minecart", "depth": 3, "seed": 51, "goal": ""}
+{"id": "textcraft/test/granite-slab/52", "dataset": "textcraft", "task_type": "slab", "target": "granite slab", "depth": 3, "seed": 52, "goal": ""}
+{"id": "textcraft/test/granite-stairs/53", "dataset": "textcraft", "task_type": "stairs", "target": "granite stairs", "depth": 3, "seed": 53, "goal": ""}
+{"id": "textcraft/test/granite-wall/54", "dataset": "textcraft", "task_type": "wall", "target": "granite wall", "depth": 3, "seed": 54, "goal": ""}
+{"id": "textcraft/test/gray-bed/55", "dataset": "textcraft", "task_type": "bed", "target": "gray bed", "depth": 3, "seed": 55, "goal": ""}
+{"id": "textcraft/test/gray-carpet/56", "dataset": "textcraft", "task_type": "carpet", "target": "gray carpet", "depth": 3, "seed": 56, "goal": ""}
+{"id": "textcraft/test/gray-concrete-powder/57", "dataset": "textcraft", "task_type": "powder", "target": "gray concrete powder", "depth": 3, "seed": 57, "goal": ""}
+{"id": "textcraft/test/gray-stained-glass/58", "dataset": "textcraft", "task_type": "glass", "target": "gray stained glass", "depth": 3, "seed": 58, "goal": ""}
+{"id": "textcraft/test/gray-stained-glass-pane/59", "dataset": "textcraft", "task_type": "pane", "target": "gray stained glass pane", "depth": 3, "seed": 59, "goal": ""}

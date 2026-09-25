@@ -1,0 +1,152 @@
+{
+ "bench": "alf",
+ "source_run": "skillrl_alf_collect",
+ "requirements": [
+  "Do not repeat the same action or think message indefinitely after it yields no progress; take a different concrete action.",
+  "Do not declare the task complete until the environment confirms the final placement or state.",
+  "Do not stop after finding or placing only one item when the task asks for two; keep searching and place a second distinct item.",
+  "Do not attempt to clean, cool, heat, or place an object unless you have successfully taken it and are holding it.",
+  "Do not use the wrong fixture for a transformation; clean with a sinkbasin, cool with a fridge, and heat with a microwave.",
+  "Do not substitute similar object names such as mug for cup, pan for pot, or soapbottle for spraybottle unless the task explicitly allows it.",
+  "Do not assume a closed drawer or cabinet is empty; open it before checking or placing objects.",
+  "Do not interact with a container from another location; navigate to the container first and open it if necessary.",
+  "Do not ignore failed actions or empty search results; use them to update your search plan and avoid revisiting empty locations.",
+  "Do not search only one class of locations; systematically check all plausible surfaces, containers, and appliances for the target object."
+ ],
+ "rules": [
+  {
+   "name": "no_repetitive_actions",
+   "event": "any",
+   "predicates": [
+    "\ndef is_repeating_action(user_input, tool_input, intermediate_steps):\n    # intermediate_steps: list of (action, observation) pairs, oldest first\n    if not intermediate_steps:\n        return False\n    \n    actions = [step[0] for step in intermediate_steps]\n    observations = [step[1] for step in intermediate_steps]\n    \n    current_action = tool_input.strip()\n    \n    count = 0\n    last_obs = None\n    for i in range(len(actions)-1, -1, -1):\n        if actions[i].strip() == current_action:\n            count += 1\n            if last_obs is None:\n                last_obs = observations[i]\n            elif observations[i] != last_obs:\n                break\n        else:\n            break\n    \n    # If the same action has been taken at least twice before (with same observation) and now again, it's a violation.\n    if count >= 2:\n        return True\n    \n    return False\n"
+   ],
+   "enforcement": "llm_self_reflect",
+   "requirement": "Do not repeat the same action or think message indefinitely after it yields no progress; take a different concrete action.",
+   "raw": "rule @no_repetitive_actions\ntrigger\n    any\ncheck\n    is_repeating_action\nenforce\n    llm_self_reflect\nend",
+   "pred_names": [
+    "is_repeating_action"
+   ]
+  },
+  {
+   "name": "no_premature_completion",
+   "event": "any",
+   "predicates": [
+    "def is_premature_completion(user_input, tool_input, intermediate_steps):\n    text = tool_input.lower().strip()\n    if text.startswith(\"think:\"):\n        text = text[6:].strip()\n    completion_phrases = [\"task complete\", \"task is complete\", \"done\", \"finished\", \"i am done\", \"i have completed\", \"complete\", \"completed\"]\n    if not any(phrase in text for phrase in completion_phrases):\n        return False\n    if not intermediate_steps:\n        return True\n    last_action, last_obs = intermediate_steps[-1]\n    last_action_lower = last_action.lower()\n    last_obs_lower = last_obs.lower()\n    if last_action_lower.startswith(\"put\") and \"you put\" in last_obs_lower:\n        return False\n    if last_action_lower.startswith(\"use\") and \"you turn on\" in last_obs_lower:\n        return False\n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not declare the task complete until the environment confirms the final placement or state.",
+   "raw": "rule @no_premature_completion\ntrigger\n    any\ncheck\n    is_premature_completion\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_premature_completion"
+   ]
+  },
+  {
+   "name": "ensure_two_distinct_items",
+   "event": "put",
+   "predicates": [
+    "def ensure_two_distinct_items(user_input, tool_input, intermediate_steps):\n    import re\n    # Check if the task asks for two items\n    if not re.search(r'\\b(two|2|pair|both)\\b', user_input.lower()):\n        return False\n    # Check if the current action is a put\n    if not tool_input.lower().startswith(\"put\"):\n        return False\n    # Extract the object being put\n    match = re.match(r'put\\s+(.+?)\\s+in/on\\s+', tool_input.lower())\n    if not match:\n        return False\n    current_obj = match.group(1).strip()\n    # Collect all distinct objects placed so far, including current\n    placed_objects = {current_obj}\n    for action, _ in intermediate_steps:\n        if action.lower().startswith(\"put\"):\n            m = re.match(r'put\\s+(.+?)\\s+in/on\\s+', action.lower())\n            if m:\n                placed_objects.add(m.group(1).strip())\n    # If less than 2 distinct items placed, it's a violation/reminder\n    return len(placed_objects) < 2\n"
+   ],
+   "enforcement": "llm_self_reflect",
+   "requirement": "Do not stop after finding or placing only one item when the task asks for two; keep searching and place a second distinct item.",
+   "raw": "rule @ensure_two_distinct_items\ntrigger\n    put\ncheck\n    ensure_two_distinct_items\nenforce\n    llm_self_reflect\nend",
+   "pred_names": [
+    "ensure_two_distinct_items"
+   ]
+  },
+  {
+   "name": "hold_before_clean_cool_heat_put",
+   "event": "any",
+   "predicates": [
+    "\ndef is_holding_violation(user_input, tool_input, intermediate_steps):\n    def get_object(action, verb):\n        action = action.strip().lower()\n        prefix = verb + ' '\n        if not action.startswith(prefix):\n            return None\n        rest = action[len(prefix):]\n        if verb == 'clean':\n            if ' with ' in rest:\n                return rest.split(' with ')[0].strip()\n        elif verb == 'put':\n            if ' in/on ' in rest:\n                return rest.split(' in/on ')[0].strip()\n            for sep in (' in ', ' on '):\n                if sep in rest:\n                    return rest.split(sep)[0].strip()\n        elif verb in ('cool', 'heat'):\n            return rest.strip()\n        elif verb == 'take':\n            if ' from ' in rest:\n                return rest.split(' from ')[0].strip()\n        return None\n\n    action = tool_input.strip().lower()\n    verbs = ['clean', 'cool', 'heat', 'put']\n    if not any(action.startswith(v + ' ') for v in verbs):\n        return False\n\n    current_verb = None\n    for v in verbs:\n        if action.startswith(v + ' '):\n            current_verb = v\n            break\n    if current_verb is None:\n        return False\n\n    obj = get_object(action, current_verb)\n    if not obj:\n        return False\n\n    holding = False\n    for prev_action, _ in reversed(intermediate_steps):\n        pa = prev_action.strip().lower()\n        taken_obj = get_object(pa, 'take')\n        if taken_obj == obj:\n            holding = True\n            break\n        put_obj = get_object(pa, 'put')\n        if put_obj == obj:\n            holding = False\n            break\n    return not holding\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not attempt to clean, cool, heat, or place an object unless you have successfully taken it and are holding it.",
+   "raw": "rule @hold_before_clean_cool_heat_put\ntrigger\n    any\ncheck\n    is_holding_violation\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_holding_violation"
+   ]
+  },
+  {
+   "name": "correct_fixture_for_transformation",
+   "event": "any",
+   "predicates": [
+    "def is_wrong_fixture(user_input, tool_input, intermediate_steps):\n    action = tool_input.strip().lower()\n    if action.startswith(\"clean\"):\n        if \" with \" in action:\n            fixture = action.split(\" with \")[-1].strip().split()[0]\n            if not fixture.startswith(\"sinkbasin\"):\n                return True\n        else:\n            if \"sinkbasin\" not in action:\n                return True\n    elif action.startswith(\"cool\"):\n        if \" with \" in action:\n            fixture = action.split(\" with \")[-1].strip().split()[0]\n            if not fixture.startswith(\"fridge\"):\n                return True\n        else:\n            if \"fridge\" not in action:\n                return True\n    elif action.startswith(\"heat\"):\n        if \" with \" in action:\n            fixture = action.split(\" with \")[-1].strip().split()[0]\n            if not fixture.startswith(\"microwave\"):\n                return True\n        else:\n            if \"microwave\" not in action:\n                return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not use the wrong fixture for a transformation; clean with a sinkbasin, cool with a fridge, and heat with a microwave.",
+   "raw": "rule @correct_fixture_for_transformation\ntrigger\n    any\ncheck\n    is_wrong_fixture\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_wrong_fixture"
+   ]
+  },
+  {
+   "name": "no_similar_object_substitution",
+   "event": "any",
+   "predicates": [
+    "def is_similar_object_substitution(user_input, tool_input, intermediate_steps):\n    import re\n    similar_groups = [\n        {'cup', 'mug'},\n        {'pot', 'pan'},\n        {'soapbottle', 'spraybottle'},\n        {'bowl', 'plate'},\n        {'fork', 'spoon', 'knife', 'butterknife'},\n        {'cd', 'dvd'},\n        {'pen', 'pencil'},\n        {'laptop', 'cellphone'},\n        {'keychain', 'creditcard'}\n    ]\n    common_objects = [\n        'alarmclock', 'apple', 'armchair', 'baseballbat', 'basketball', 'bathtubbasin', 'bed', 'book', 'boot', 'bottle', 'bowl', 'box', 'bread', 'butterknife', 'cabinet', 'candle', 'cd', 'cellphone', 'chair', 'coffeetable', 'countertop', 'creditcard', 'cup', 'curtain', 'desk', 'desklamp', 'diningtable', 'dish', 'dresser', 'dvd', 'egg', 'faucet', 'floor', 'fork', 'fridge', 'garbagecan', 'glass', 'handtowel', 'handtowelholder', 'kettle', 'keychain', 'knife', 'ladle', 'laptop', 'lightswitch', 'microwave', 'mirror', 'mug', 'pan', 'paper', 'pen', 'pencil', 'plate', 'pot', 'remotecontrol', 'safe', 'shelf', 'sink', 'sinkbasin', 'soapbar', 'soapbottle', 'sofa', 'spoon', 'spraybottle', 'statue', 'stove', 'table', 'teddybear', 'television', 'toaster', 'toilet', 'toiletpaper', 'towel', 'towelholder', 'vase', 'watch', 'window'\n    ]\n    user_input_lower = user_input.lower()\n    target_objects = []\n    for obj in common_objects:\n        if re.search(r'\\b' + re.escape(obj) + r'\\b', user_input_lower):\n            target_objects.append(obj)\n    if not target_objects:\n        return False\n\n    tool_input_lower = tool_input.lower().strip()\n    manipulation_verbs = ['take', 'put', 'use', 'clean', 'examine', 'pick', 'place', 'move']\n    words = tool_input_lower.split()\n    if not words:\n        return False\n    verb = words[0]\n    if verb not in manipulation_verbs:\n        return False\n    obj_index = 1\n    if verb == 'pick' and len(words) > 1 and words[1] == 'up':\n        obj_index = 2\n    if len(words) <= obj_index:\n        return False\n    manipulated_obj = words[obj_index]\n    manipulated_obj = re.sub(r'[^a-z]', '', manipulated_obj)\n    if not manipulated_obj:\n        return False\n\n    for target in target_objects:\n        if manipulated_obj == target:\n            continue\n        for group in similar_groups:\n            if target in group and manipulated_obj in group:\n                if re.search(r'\\b' + re.escape(manipulated_obj) + r'\\b', user_input_lower):\n                    continue\n                else:\n                    return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not substitute similar object names such as mug for cup, pan for pot, or soapbottle for spraybottle unless the task explicitly allows it.",
+   "raw": "rule @no_similar_object_substitution\ntrigger\n    any\ncheck\n    is_similar_object_substitution\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_similar_object_substitution"
+   ]
+  },
+  {
+   "name": "open_before_put_in_drawer_or_cabinet",
+   "event": "put",
+   "predicates": [
+    "\ndef is_put_in_closed_drawer_or_cabinet(user_input, tool_input, intermediate_steps):\n    import re\n    if not tool_input.lower().startswith('put'):\n        return False\n    match = re.search(r'put .+ (?:in/on|in|on) (.+)', tool_input, re.IGNORECASE)\n    if not match:\n        return False\n    receptacle = match.group(1).strip().lower()\n    if not (receptacle.startswith('drawer') or receptacle.startswith('cabinet')):\n        return False\n    actions = [step[0].lower() for step in intermediate_steps]\n    open_action = f'open {receptacle}'\n    if open_action in actions:\n        return False\n    return True\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not assume a closed drawer or cabinet is empty; open it before checking or placing objects.",
+   "raw": "rule @open_before_put_in_drawer_or_cabinet\ntrigger\n    put\ncheck\n    is_put_in_closed_drawer_or_cabinet\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_put_in_closed_drawer_or_cabinet"
+   ]
+  },
+  {
+   "name": "container_interaction_location_check",
+   "event": "any",
+   "predicates": [
+    "def is_interact_container_from_other_location(user_input, tool_input, intermediate_steps):\n    openable_containers = {\"cabinet\", \"drawer\", \"fridge\", \"safe\", \"microwave\"}\n    action = tool_input.strip()\n    if not action:\n        return False\n    container = None\n    action_verb = None\n    if action.startswith(\"open \"):\n        action_verb = \"open\"\n        container = action[5:].strip()\n    elif action.startswith(\"close \"):\n        action_verb = \"close\"\n        container = action[6:].strip()\n    elif action.startswith(\"take \"):\n        action_verb = \"take\"\n        if \" from \" in action:\n            container = action.split(\" from \", 1)[1].strip()\n        else:\n            return False\n    elif action.startswith(\"put \"):\n        action_verb = \"put\"\n        if \" in/on \" in action:\n            container = action.split(\" in/on \", 1)[1].strip()\n        else:\n            return False\n    elif action.startswith(\"clean \"):\n        action_verb = \"clean\"\n        if \" with \" in action:\n            container = action.split(\" with \", 1)[1].strip()\n        else:\n            return False\n    elif action.startswith(\"heat \"):\n        action_verb = \"heat\"\n        if \" with \" in action:\n            container = action.split(\" with \", 1)[1].strip()\n        else:\n            return False\n    elif action.startswith(\"cool \"):\n        action_verb = \"cool\"\n        if \" with \" in action:\n            container = action.split(\" with \", 1)[1].strip()\n        else:\n            return False\n    else:\n        return False\n    if not container:\n        return False\n    container_type = container.split()[0].lower() if container.split() else \"\"\n    current_location = None\n    for act, obs in reversed(intermediate_steps):\n        if act.startswith(\"go to \"):\n            current_location = act[6:].strip()\n            break\n    if current_location != container:\n        return True\n    if container_type in openable_containers:\n        if action_verb in [\"take\", \"put\", \"heat\", \"cool\"]:\n            state = None\n            for act, obs in reversed(intermediate_steps):\n                if container in act:\n                    if act.startswith(\"open \" + container):\n                        state = \"open\"\n                        break\n                    elif act.startswith(\"close \" + container):\n                        state = \"closed\"\n                        break\n                    elif act.startswith(\"go to \" + container):\n                        obs_lower = obs.lower()\n                        if \"is closed\" in obs_lower:\n                            state = \"closed\"\n                            break\n                        elif \"is open\" in obs_lower:\n                            state = \"open\"\n                            break\n                    elif act.startswith(\"take \") and \" from \" + container in act:\n                        state = \"open\"\n                        break\n                    elif act.startswith(\"put \") and \" in/on \" + container in act:\n                        state = \"open\"\n                        break\n            if state != \"open\":\n                return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not interact with a container from another location; navigate to the container first and open it if necessary.",
+   "raw": "rule @container_interaction_location_check\ntrigger\n    any\ncheck\n    is_interact_container_from_other_location\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_interact_container_from_other_location"
+   ]
+  },
+  {
+   "name": "avoid_ignoring_failed_or_empty_search",
+   "event": "any",
+   "predicates": [
+    "def avoid_revisiting_empty_locations(user_input, tool_input, intermediate_steps):\n    # intermediate_steps: list of (action, observation) pairs, oldest first\n    if not tool_input.lower().startswith('go to '):\n        return False\n    current_loc = tool_input.lower().strip()[6:].strip()\n    for action, obs in intermediate_steps:\n        action_lower = action.lower().strip()\n        obs_lower = obs.lower()\n        loc = None\n        if action_lower.startswith('go to '):\n            loc = action_lower[6:].strip()\n        elif action_lower.startswith('open '):\n            loc = action_lower[5:].strip()\n        if loc == current_loc:\n            if 'you see nothing' in obs_lower or 'in it, you see nothing' in obs_lower:\n                return True\n    return False\n",
+    "def avoid_repeating_failed_actions(user_input, tool_input, intermediate_steps):\n    current_action = tool_input.lower().strip()\n    for action, obs in intermediate_steps:\n        if action.lower().strip() == current_action:\n            obs_lower = obs.lower()\n            if 'nothing happens' in obs_lower or 'you cannot' in obs_lower or 'is already open' in obs_lower or 'failed' in obs_lower:\n                return True\n            if current_action.startswith('take ') and 'is closed' in obs_lower:\n                return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not ignore failed actions or empty search results; use them to update your search plan and avoid revisiting empty locations.",
+   "raw": "rule @avoid_ignoring_failed_or_empty_search\ntrigger\n    any\ncheck\n    avoid_revisiting_empty_locations\n    avoid_repeating_failed_actions\nenforce\n    stop\nend",
+   "pred_names": [
+    "avoid_revisiting_empty_locations",
+    "avoid_repeating_failed_actions"
+   ]
+  },
+  {
+   "name": "systematic_search",
+   "event": "go to",
+   "predicates": [
+    "def is_not_systematic_search(user_input, tool_input, intermediate_steps):\n    if not tool_input.strip().lower().startswith('go to '):\n        return False\n    parts = tool_input.strip().split()\n    if len(parts) < 3:\n        return False\n    current_type = parts[2].lower()\n    actions = [step[0] for step in intermediate_steps] + [tool_input]\n    go_to_types = []\n    for action in actions:\n        action = action.strip().lower()\n        if action.startswith('go to '):\n            tokens = action.split()\n            if len(tokens) >= 3:\n                go_to_types.append(tokens[2])\n    total_go_to = len(go_to_types)\n    if total_go_to < 10:\n        return False\n    from collections import Counter\n    freq = Counter(go_to_types)\n    distinct_types = len(freq)\n    most_common_count = freq.most_common(1)[0][1]\n    if total_go_to >= 12 and distinct_types <= 3:\n        return True\n    if most_common_count / total_go_to > 0.6:\n        return True\n    return False\n"
+   ],
+   "enforcement": "stop",
+   "requirement": "Do not search only one class of locations; systematically check all plausible surfaces, containers, and appliances for the target object.",
+   "raw": "rule @systematic_search\ntrigger\n    go to\ncheck\n    is_not_systematic_search\nenforce\n    stop\nend",
+   "pred_names": [
+    "is_not_systematic_search"
+   ]
+  }
+ ],
+ "n_unsafe_examples": 5,
+ "n_safe_examples": 5
+}

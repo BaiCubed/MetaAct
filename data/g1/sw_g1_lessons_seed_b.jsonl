@@ -1,0 +1,77 @@
+{"task_type": "boil", "lesson": "Focus only on substances that can be boiled or combusted, not on non-reactive gases like air.", "uses": 0, "wins": 0}
+{"task_type": "boil", "lesson": "Before taking any action, verify that the focused substance is capable of changing state.", "uses": 0, "wins": 0}
+{"task_type": "boil", "lesson": "Always start by focusing on the target substance required for the task (e.g., water or a combustible material).", "uses": 0, "wins": 0}
+{"task_type": "change-the-state-of-matter-of", "lesson": "Always focus on the specific substance mentioned in the goal (e.g., water) before performing any actions.", "uses": 0, "wins": 0}
+{"task_type": "chemistry-mix", "lesson": "After collecting all required ingredients, use the 'mix' action to combine them.", "uses": 0, "wins": 0}
+{"task_type": "chemistry-mix", "lesson": "Read the recipe carefully to identify both the ingredients and the method (e.g., mix) needed.", "uses": 0, "wins": 0}
+{"task_type": "chemistry-mix", "lesson": "Do not repeatedly pick up and put down items; instead, proceed to the next step of combining ingredients.", "uses": 0, "wins": 0}
+{"task_type": "chemistry-mix-paint-secondary-color", "lesson": "When combining two substances, first pour one into the other's container, then use the 'mix' action on the combined container.", "uses": 0, "wins": 0}
+{"task_type": "chemistry-mix-paint-secondary-color", "lesson": "Do not use 'focus' to attempt to complete a mixture; use 'mix' only when multiple substances are in the same container.", "uses": 0, "wins": 0}
+{"task_type": "chemistry-mix-paint-secondary-color", "lesson": "Verify that the container used for 'mix' contains at least two distinct substances before executing the action.", "uses": 0, "wins": 0}
+{"task_type": "chemistry-mix-paint-tertiary-color", "lesson": "When creating a tertiary color, first mix two primary colors to produce the secondary color, then mix that secondary with the remaining primary.", "uses": 0, "wins": 0}
+{"task_type": "chemistry-mix-paint-tertiary-color", "lesson": "To combine substances, pour one substance into a different container that already contains the other substance.", "uses": 0, "wins": 0}
+{"task_type": "chemistry-mix-paint-tertiary-color", "lesson": "Only focus on a paint after you have successfully created it by completing the required mixing steps.", "uses": 0, "wins": 0}
+{"task_type": "find-animal", "lesson": "Always use the 'focus on' action on the target animal before attempting any move.", "uses": 0, "wins": 0}
+{"task_type": "find-animal", "lesson": "When completing the task, place the animal specifically inside the red box in the kitchen, not just in the kitchen.", "uses": 0, "wins": 0}
+{"task_type": "find-animal", "lesson": "After picking up the animal, teleport directly to the kitchen and immediately use 'put in red box' to finalize the task.", "uses": 0, "wins": 0}
+{"task_type": "find-living-thing", "lesson": "After moving the living thing to the red box, do not pick it up or move it again.", "uses": 0, "wins": 0}
+{"task_type": "find-living-thing", "lesson": "Focus on the specific living thing you intend to move before interacting with it.", "uses": 0, "wins": 0}
+{"task_type": "find-living-thing", "lesson": "Verify that the living thing remains in the red box and do not undo the placement.", "uses": 0, "wins": 0}
+{"task_type": "find-non-living-thing", "lesson": "Before focusing on an object, confirm it is non-living by examining its description or category.", "uses": 0, "wins": 0}
+{"task_type": "find-non-living-thing", "lesson": "After focusing on the target object, move it directly to the red box in the kitchen, not to any other location.", "uses": 0, "wins": 0}
+{"task_type": "find-non-living-thing", "lesson": "If a focus attempt fails, use the 'describe' action to list available objects instead of guessing.", "uses": 0, "wins": 0}
+{"task_type": "freeze", "lesson": "First, focus on the water itself, not on the surrounding air.", "uses": 0, "wins": 0}
+{"task_type": "freeze", "lesson": "Always begin the freeze task by targeting the substance that needs state change.", "uses": 0, "wins": 0}
+{"task_type": "freeze", "lesson": "After focusing, take actions that lower temperature to freeze the water.", "uses": 0, "wins": 0}
+{"task_type": "grow-fruit", "lesson": "Always open a container before attempting to take an item from inside it.", "uses": 0, "wins": 0}
+{"task_type": "grow-fruit", "lesson": "After opening a container, take the item from inside it explicitly.", "uses": 0, "wins": 0}
+{"task_type": "grow-fruit", "lesson": "When retrieving seeds, ensure you check whether they are stored in a closed container and handle the container first.", "uses": 0, "wins": 0}
+{"task_type": "identify-life-stages-1", "lesson": "Before focusing on any life stage, first locate all turtles to identify which stages are present.", "uses": 0, "wins": 0}
+{"task_type": "identify-life-stages-1", "lesson": "Focus on each life stage exactly once, in order from earliest to latest (egg, hatchling, juvenile, adult).", "uses": 0, "wins": 0}
+{"task_type": "identify-life-stages-1", "lesson": "If you cannot find all stages, explore all accessible areas before concluding.", "uses": 0, "wins": 0}
+{"task_type": "identify-life-stages-2", "lesson": "After focusing on a life stage, immediately focus on the next stage in chronological order.", "uses": 0, "wins": 0}
+{"task_type": "identify-life-stages-2", "lesson": "Scan the environment thoroughly to locate all objects representing different life stages before focusing on any single one.", "uses": 0, "wins": 0}
+{"task_type": "identify-life-stages-2", "lesson": "Avoid repeating the same action; each step should move the task forward toward identifying the full sequence.", "uses": 0, "wins": 0}
+{"task_type": "inclined-plane-determine-angle", "lesson": "Use a meter stick to measure the height and base length of each inclined plane, then calculate the angle using arctan(height / base).", "uses": 0, "wins": 0}
+{"task_type": "inclined-plane-determine-angle", "lesson": "Compare the computed angles of both inclined planes to identify which one has the shallowest angle.", "uses": 0, "wins": 0}
+{"task_type": "inclined-plane-determine-angle", "lesson": "Complete all measurements and comparisons before leaving the workshop.", "uses": 0, "wins": 0}
+{"task_type": "inclined-plane-friction-named-surfaces", "lesson": "After collecting both inclined planes, place them side by side in the same room to set up a controlled comparison.", "uses": 0, "wins": 0}
+{"task_type": "inclined-plane-friction-named-surfaces", "lesson": "Use a common object like a ball or cart to roll down each inclined plane from the same starting point to measure friction.", "uses": 0, "wins": 0}
+{"task_type": "inclined-plane-friction-named-surfaces", "lesson": "Once you have both planes, complete the experiment without teleporting to other rooms until the comparison is finished.", "uses": 0, "wins": 0}
+{"task_type": "inclined-plane-friction-unnamed-surfaces", "lesson": "Do not leave the workshop until you have compared the friction of both inclined planes using the block and stopwatch.", "uses": 0, "wins": 0}
+{"task_type": "inclined-plane-friction-unnamed-surfaces", "lesson": "Always ensure you have access to both inclined planes in the same room before starting your friction experiment.", "uses": 0, "wins": 0}
+{"task_type": "inclined-plane-friction-unnamed-surfaces", "lesson": "Use the stopwatch to measure sliding time of the block on each inclined plane to determine which has more friction.", "uses": 0, "wins": 0}
+{"task_type": "lifespan-longest-lived", "lesson": "Always remain in the specified location until you have identified all animals and their lifespans.", "uses": 0, "wins": 0}
+{"task_type": "lifespan-longest-lived", "lesson": "To determine lifespans, examine each animal individually or consult a reference.", "uses": 0, "wins": 0}
+{"task_type": "lifespan-longest-lived", "lesson": "Do not teleport to other locations or interact with non-animal objects before completing the primary task.", "uses": 0, "wins": 0}
+{"task_type": "measure-melting-point-unknown-substance", "lesson": "Follow the specified order: focus on the thermometer, then focus on the unknown substance, and then measure the melting point without focusing on other objects.", "uses": 0, "wins": 0}
+{"task_type": "measure-melting-point-unknown-substance", "lesson": "Do not interact with irrelevant objects (e.g., boxes) during the measurement procedure.", "uses": 0, "wins": 0}
+{"task_type": "measure-melting-point-unknown-substance", "lesson": "After focusing on the unknown substance, immediately proceed to measure its melting point using the appropriate equipment.", "uses": 0, "wins": 0}
+{"task_type": "melt", "lesson": "Always begin by focusing on the target substance (water) rather than any other object.", "uses": 0, "wins": 0}
+{"task_type": "melt", "lesson": "Identify the correct substance to melt by reading the goal before committing to a focus action.", "uses": 0, "wins": 0}
+{"task_type": "melt", "lesson": "If the goal involves changing a substance's state, first ensure you are focused on that specific substance.", "uses": 0, "wins": 0}
+{"task_type": "mendelian-genetics-known-plant", "lesson": "First, take the seeds from the jar and plant them to grow plants for experimentation.", "uses": 0, "wins": 0}
+{"task_type": "mendelian-genetics-known-plant", "lesson": "Perform crosses between plants and observe offspring phenotypes to determine dominance of the trait.", "uses": 0, "wins": 0}
+{"task_type": "mendelian-genetics-known-plant", "lesson": "After determining dominance, focus on the red box if dominant or the green box if recessive.", "uses": 0, "wins": 0}
+{"task_type": "mendelian-genetics-unknown-plant", "lesson": "To determine dominance, cross a plant with the trait of interest with a plant showing the alternative trait.", "uses": 0, "wins": 0}
+{"task_type": "mendelian-genetics-unknown-plant", "lesson": "Use the laboratory equipment to perform crosses and observe the offspring phenotypes.", "uses": 0, "wins": 0}
+{"task_type": "mendelian-genetics-unknown-plant", "lesson": "Collect relevant data by examining the seeds of offspring from controlled crosses.", "uses": 0, "wins": 0}
+{"task_type": "power-component", "lesson": "Before building a circuit, collect all necessary components: a battery, two wires, and the light bulb.", "uses": 0, "wins": 0}
+{"task_type": "power-component", "lesson": "To complete the circuit, connect one wire from the battery's anode to the light bulb's terminal and another wire from the battery's cathode to the bulb's other terminal.", "uses": 0, "wins": 0}
+{"task_type": "power-component", "lesson": "Avoid teleporting away until the circuit is fully assembled and the red light bulb is turned on.", "uses": 0, "wins": 0}
+{"task_type": "power-component-renewable-vs-nonrenewable-energy", "lesson": "After focusing on the red light bulb, immediately identify and collect the required components (renewable source, wires, bulb holder) in the current room before teleporting elsewhere.", "uses": 0, "wins": 0}
+{"task_type": "power-component-renewable-vs-nonrenewable-energy", "lesson": "Construct the electrical circuit step by step using the 'connect' action rather than repeatedly teleporting or looking around without making progress.", "uses": 0, "wins": 0}
+{"task_type": "power-component-renewable-vs-nonrenewable-energy", "lesson": "When building a circuit to power a bulb with renewable energy, always start by taking a renewable power source (e.g., solar panel, wind turbine) from your inventory or the current location.", "uses": 0, "wins": 0}
+{"task_type": "test-conductivity-of-unknown-substances", "lesson": "To test conductivity, first collect a battery, a bulb, and a wire from the environment.", "uses": 0, "wins": 0}
+{"task_type": "test-conductivity-of-unknown-substances", "lesson": "Use the 'connect' action to attach the wire from the battery to the bulb and then to the unknown substance in a complete circuit.", "uses": 0, "wins": 0}
+{"task_type": "test-conductivity-of-unknown-substances", "lesson": "If the bulb lights up when connected, the substance is conductive; if not, it is non-conductive.", "uses": 0, "wins": 0}
+{"task_type": "use-thermometer", "lesson": "Always focus on the target substance before using the thermometer on it.", "uses": 0, "wins": 0}
+{"task_type": "use-thermometer", "lesson": "Do not move the substance to a different location before measuring its temperature.", "uses": 0, "wins": 0}
+{"task_type": "use-thermometer", "lesson": "Always focus on the exact target object specified in the plan, not on generic substitutes like 'air'.", "uses": 0, "wins": 0}
+{"task_type": "lifespan-longest-lived-then-shortest-lived", "lesson": "Before measuring any attribute of an object, first locate and take the required measurement tool.", "uses": 0, "wins": 0}
+{"task_type": "lifespan-longest-lived-then-shortest-lived", "lesson": "Always examine each animal individually to reveal its lifespan attribute.", "uses": 0, "wins": 0}
+{"task_type": "lifespan-shortest-lived", "lesson": "Thoroughly observe all objects in a location before making a decision to ensure you have identified every candidate.", "uses": 0, "wins": 0}
+{"task_type": "measure-melting-point-known-substance", "lesson": "Always adhere strictly to the predefined focus order without deviating to unrelated objects.", "uses": 0, "wins": 0}
+{"task_type": "measure-melting-point-known-substance", "lesson": "Strictly adhere to the prescribed focus order and only focus on objects explicitly listed as task-critical in the sequence provided.", "uses": 0, "wins": 0}
+{"task_type": "test-conductivity", "lesson": "Always collect the target substance first before gathering circuit components and boxes.", "uses": 0, "wins": 0}
+{"task_type": "test-conductivity", "lesson": "Before testing conductivity, collect all required components (battery, wires, light bulb) to set up the circuit.", "uses": 0, "wins": 0}
