@@ -27,12 +27,6 @@ REG = {
                 "metaact": "ws_synth_test100_v2",
                 "oracle":  "ws_fullv2_test100",
             },
-            "GLM-5": {
-                "w/o":     "glm_ws_wo",
-                "prompt":  "glm_ws_prompt",
-                "metaact": "glm_ws_synth",
-                "oracle":  "glm_ws_oracle",
-            },
             "GPT-4.1-mini": {
                 "w/o":     "g41m_ws_wo",
                 "prompt":  "g41m_ws_prompt",
@@ -59,12 +53,6 @@ REG = {
                 "prompt":  "sw_prompt_test60_a+sw_prompt_test60_b",
                 "metaact": "sw_synth_test60_a+sw_synth_test60_b",
                 "oracle":  "sw_fullv2_test_r3",
-            },
-            "GLM-5": {
-                "w/o":     "glm_sw_wo",
-                "prompt":  "glm_sw_prompt",
-                "metaact": "glm_sw_synth",
-                "oracle":  "glm_sw_oracle",
             },
             "GPT-4.1-mini": {
                 "w/o":     "g41m_sw_wo",
