@@ -98,37 +98,6 @@ BENCH = {
              "tc_synth_v6_test60+tc_synth_v6_test60_s2+tc_synth_v6_test60_s3"),
         ],
     },
-    "SciWorld — test60, GLM-5 backbone (backbone-swap replication)": {
-        "ref": ("MetaAct-synth", "glm_sw_synth"),
-        "invalid": False,
-        "score": True,
-        "arms": [
-            ("act-only", "glm_sw_act"),
-            ("ReAct", "glm_sw_react"),
-            ("SC-ReAct", "glm_sw_reactsc"),
-            ("AdaPlanner", "glm_sw_adaplanner"),
-            ("AutoGen", "glm_sw_autogen"),
-            ("MetaGPT-SOP", "glm_sw_metagpt"),
-            ("ReflAct [, run ]", "glm_sw_reflact"),
-            ("MetaAct-oracle (hand-written)", "glm_sw_oracle"),
-            ("MetaAct-synth", "glm_sw_synth"),
-        ],
-    },
-    "WebShop-100k — test100, GLM-5 backbone (backbone-swap replication)": {
-        "ref": ("MetaAct-synth", "glm_ws_synth"),
-        "invalid": False,
-        "score": True,
-        "arms": [
-            ("act-only", "glm_ws_act"),
-            ("ReAct", "glm_ws_react"),
-            ("SC-ReAct", "glm_ws_reactsc"),
-            ("AdaPlanner", "glm_ws_adaplanner"),
-            ("AutoGen", "glm_ws_autogen"),
-            ("MetaGPT-SOP", "glm_ws_metagpt"),
-            ("MetaAct-oracle (hand-written)", "glm_ws_oracle"),
-            ("MetaAct-synth", "glm_ws_synth"),
-        ],
-    },
 }
 
 ALIAS = {"glm_ws_act": "glm_ws_probe_act",

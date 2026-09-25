@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.." || exit 1
 export TMPDIR=${TMPDIR:-/tmp}
 set -a; [ -f .env ] && source .env; set +a
 PY=${PY:-python}
-CFG=${CFG:-configs/glm.yaml}
+CFG=${CFG:-configs/alfworld.yaml}
 TAG=${TAG:-glm}
 L=logs/runs
 CACHE=logs/gear_cache/sw_synth.jsonl

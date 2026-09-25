@@ -7,7 +7,7 @@ cd "$(dirname "$0")/.." || exit 1
 export TMPDIR=${TMPDIR:-/tmp}
 set -a; [ -f .env ] && source .env; set +a
 PY=${PY:-python}
-CFG=${CFG:-configs/glm.yaml}
+CFG=${CFG:-configs/alfworld.yaml}
 L=logs/runs
 BENCH="${1:-ws}"
 ARMS="${2:-static online}"
