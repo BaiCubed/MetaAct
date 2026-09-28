@@ -2,8 +2,6 @@
 
 # MetaAct: Self-Evolving Executable Action Constraints for Embodied Language Agents
 
-**Anonymous submission**
-
 [Overview](#overview) · [Installation](#installation) · [Environments](#environments) · [Quick start](#quick-start) · [Reproducing the paper](#reproducing-the-paper) · [Repository layout](#repository-layout)
 
 </div>
